@@ -7,5 +7,8 @@
   "scripts": {
     "start": "node monitor.mjs"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^3.7.0"
+  }
 }

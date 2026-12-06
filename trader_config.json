@@ -1,0 +1,9 @@
+{
+  "symbols": ["BTCUSDT", "BNBUSDT", "ETHUSDT", "SOLUSDT"],
+  "geminiModel": "gemini-2.5-flash",
+  "spikeThresholdPct": 1.5,
+  "cooldownMinutes": 15,
+  "liveTrading": false,
+  "minConfidence": 80,
+  "maxTradeUsd": 10
+}

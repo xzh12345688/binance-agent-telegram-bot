@@ -10,6 +10,12 @@ import fs from 'fs';
 import path from 'path';
 import { execSync } from 'child_process';
 import { checkPriceAlerts, fetchSpotPrice, loadAlerts } from './price_watcher.mjs';
+import {
+  analyzeWithGemini,
+  fetchBinanceMarketSnapshot,
+  loadTraderConfig,
+  runHighFreqScan
+} from './gemini_trader.mjs';
 
 // 加载本地 .env（云端 GitHub Actions 使用环境变量 Secrets）
 const envPath = path.resolve(process.cwd(), '.env');
@@ -312,6 +318,9 @@ async function handleHelp(chatId) {
 👉 <code>/price</code> 或 <b>价格</b>
 查看 BTC 实时价格与当前监控的价格提醒列表
 
+👉 <code>/ai BTC</code> 或 <b>分析 BNB</b>
+立刻调用 Gemini AI 分析指定币种的币安实时盘面
+
 👉 <code>/status</code> 或 <b>状态</b>
 查询 $LUMEN 在 PancakeSwap 的最新底池状态
 
@@ -319,6 +328,41 @@ async function handleHelp(chatId) {
 调出此指令菜单`;
 
   await sendTelegram(chatId, msg);
+}
+
+async function handleAiAnalyze(chatId, rawText) {
+  let sym = 'BTCUSDT';
+  const match = rawText.toUpperCase().match(/\b([A-Z]{2,10})(USDT)?\b/);
+  if (match && !['AI', 'ANALYZE'].includes(match[1])) {
+    sym = match[1].endsWith('USDT') ? match[1] : `${match[1]}USDT`;
+  } else {
+    const parts = rawText.trim().split(/\s+/);
+    if (parts.length > 1) {
+      const token = parts[1].toUpperCase();
+      sym = token.endsWith('USDT') ? token : `${token}USDT`;
+    }
+  }
+
+  await sendTelegram(chatId, `🤖 正在拉取币安 <code>${sym}</code> 实时盘面并请 Gemini AI 研判...`);
+  try {
+    const cfg = loadTraderConfig();
+    const snap = await fetchBinanceMarketSnapshot(sym);
+    const aiRes = await analyzeWithGemini(snap, cfg.geminiModel);
+    const emoji = aiRes.action === 'BUY' ? '🟢' : aiRes.action === 'SELL' ? '🔴' : '🟡';
+    const msg =
+`🤖 <b>【Gemini AI 实时盘面研判】</b>
+
+🪙 <b>标的</b>: <code>${snap.symbol}</code>
+💰 <b>当前价</b>: <b>$${snap.price.toLocaleString()}</b>
+📊 <b>波动</b>: 5m <b>${snap.change5m.toFixed(2)}%</b> | 15m <b>${snap.change15m.toFixed(2)}%</b> | 24h <b>${snap.change24h.toFixed(2)}%</b>
+
+${emoji} <b>操作建议</b>: <b>${aiRes.action}</b> (置信度: <b>${aiRes.confidence}%</b>)
+💡 <b>判断依据</b>: ${aiRes.reason}
+📝 <b>当前交易模式</b>: ${cfg.liveTrading ? '⚡ 实盘自动执行' : '🛡️ 模拟盘观察 (Paper Mode)'}`;
+    await sendTelegram(chatId, msg);
+  } catch (e) {
+    await sendTelegram(chatId, `❌ AI 研判失败: ${e.message}`);
+  }
 }
 
 async function handlePrice(chatId) {
@@ -383,6 +427,7 @@ async function startTelegramPoller() {
 
   setInterval(backgroundLiquidityCheck, 30000);
   setInterval(() => checkPriceAlerts(sendTelegram, ALLOWED_CHAT_ID), 30000);
+  setInterval(() => runHighFreqScan(sendTelegram, ALLOWED_CHAT_ID), 15000);
   setInterval(backgroundAutoClaim, 5 * 60 * 1000);
 
   while (true) {
@@ -413,6 +458,8 @@ async function startTelegramPoller() {
             await handleBalance(fromId);
           } else if (lower.startsWith('/status') || text.includes('状态') || text.includes('底池') || text.includes('进度')) {
             await handleStatus(fromId);
+          } else if (lower.startsWith('/ai') || text.includes('分析')) {
+            await handleAiAnalyze(fromId, text);
           } else if (lower.startsWith('/price') || text.includes('价格') || text.includes('btc')) {
             await handlePrice(fromId);
           } else if (lower.startsWith('/help') || text.includes('帮助') || text.includes('菜单') || lower.startsWith('/start')) {
