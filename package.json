@@ -1,0 +1,11 @@
+{
+  "name": "binance-agent-telegram-bot",
+  "version": "1.0.0",
+  "description": "7x24h Binance Agent ID Exclusive Launches Telegram Radar",
+  "main": "monitor.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node monitor.mjs"
+  },
+  "license": "MIT"
+}

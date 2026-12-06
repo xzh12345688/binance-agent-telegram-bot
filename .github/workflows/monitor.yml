@@ -1,0 +1,26 @@
+name: 7x24h Binance Agent ID Radar
+
+on:
+  schedule:
+    # 每 8 小时云端自动执行一次 (UTC 时间，标准 5 域 cron: 0 */8 * * *)
+    - cron: '0 */8 * * *'
+  # 允许在 GitHub 网页上随时手动点击 "Run workflow" 立即触发测试
+  workflow_dispatch:
+
+jobs:
+  scan-and-notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run Monitor & Push to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node monitor.mjs
