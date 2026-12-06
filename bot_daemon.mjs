@@ -16,6 +16,7 @@ import {
   loadTraderConfig,
   runHighFreqScan
 } from './gemini_trader.mjs';
+import { formatLedgerReport, runPaperStrategyTick } from './paper_trader.mjs';
 
 // 加载本地 .env（云端 GitHub Actions 使用环境变量 Secrets）
 const envPath = path.resolve(process.cwd(), '.env');
@@ -321,6 +322,9 @@ async function handleHelp(chatId) {
 👉 <code>/ai BTC</code> 或 <b>分析 BNB</b>
 立刻调用 Gemini AI 分析指定币种的币安实时盘面
 
+👉 <code>/pnl</code> 或 <b>模拟盘</b>
+查看 1,000 U 模拟盘账本、当前持仓与自动止盈止损状态
+
 👉 <code>/status</code> 或 <b>状态</b>
 查询 $LUMEN 在 PancakeSwap 的最新底池状态
 
@@ -428,7 +432,11 @@ async function startTelegramPoller() {
   setInterval(backgroundLiquidityCheck, 30000);
   setInterval(() => checkPriceAlerts(sendTelegram, ALLOWED_CHAT_ID), 30000);
   setInterval(() => runHighFreqScan(sendTelegram, ALLOWED_CHAT_ID), 15000);
+  setInterval(() => runPaperStrategyTick(sendTelegram, ALLOWED_CHAT_ID), 15000);
   setInterval(backgroundAutoClaim, 5 * 60 * 1000);
+
+  // 启动时立即跑一轮模拟盘策略扫描
+  runPaperStrategyTick(sendTelegram, ALLOWED_CHAT_ID).catch(() => {});
 
   while (true) {
     try {
@@ -460,6 +468,8 @@ async function startTelegramPoller() {
             await handleStatus(fromId);
           } else if (lower.startsWith('/ai') || text.includes('分析')) {
             await handleAiAnalyze(fromId, text);
+          } else if (lower.startsWith('/pnl') || text.includes('模拟盘') || text.includes('账本') || text.includes('盈亏')) {
+            await sendTelegram(fromId, await formatLedgerReport());
           } else if (lower.startsWith('/price') || text.includes('价格') || text.includes('btc')) {
             await handlePrice(fromId);
           } else if (lower.startsWith('/help') || text.includes('帮助') || text.includes('菜单') || lower.startsWith('/start')) {
