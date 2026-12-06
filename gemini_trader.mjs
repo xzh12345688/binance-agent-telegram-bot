@@ -27,7 +27,7 @@ export function loadTraderConfig() {
   } catch {
     return {
       symbols: ['BTCUSDT', 'BNBUSDT'],
-      geminiModel: 'gemini-2.5-flash',
+      geminiModel: 'gemini-3.5-flash-lite',
       spikeThresholdPct: 1.5,
       cooldownMinutes: 15,
       liveTrading: false,
@@ -86,7 +86,7 @@ export async function analyzeWithGemini(snapshot, customModel) {
   }
 
   const ai = new GoogleGenAI({ apiKey });
-  const model = customModel || 'gemini-2.5-flash';
+  const model = customModel || 'gemini-3.5-flash-lite';
 
   const prompt = `你是一个专业的加密货币短线量化交易员。请根据以下币安现货实时行情数据，给出简明客观的交易决策。
 标的: ${snapshot.symbol}

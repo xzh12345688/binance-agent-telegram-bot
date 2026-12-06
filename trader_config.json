@@ -1,6 +1,6 @@
 {
   "symbols": ["BTCUSDT", "BNBUSDT", "ETHUSDT", "SOLUSDT"],
-  "geminiModel": "gemini-2.5-flash",
+  "geminiModel": "gemini-3.5-flash-lite",
   "spikeThresholdPct": 1.5,
   "cooldownMinutes": 15,
   "liveTrading": false,
