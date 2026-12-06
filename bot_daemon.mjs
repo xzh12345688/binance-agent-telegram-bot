@@ -9,6 +9,7 @@
 import fs from 'fs';
 import path from 'path';
 import { execSync } from 'child_process';
+import { checkPriceAlerts, fetchSpotPrice, loadAlerts } from './price_watcher.mjs';
 
 // 加载本地 .env（云端 GitHub Actions 使用环境变量 Secrets）
 const envPath = path.resolve(process.cwd(), '.env');
@@ -308,6 +309,9 @@ async function handleHelp(chatId) {
 👉 <code>/balance</code> 或 <b>余额</b>
 查询钱包 BNB、LUMEN 余额、NFT 与登录状态
 
+👉 <code>/price</code> 或 <b>价格</b>
+查看 BTC 实时价格与当前监控的价格提醒列表
+
 👉 <code>/status</code> 或 <b>状态</b>
 查询 $LUMEN 在 PancakeSwap 的最新底池状态
 
@@ -315,6 +319,25 @@ async function handleHelp(chatId) {
 调出此指令菜单`;
 
   await sendTelegram(chatId, msg);
+}
+
+async function handlePrice(chatId) {
+  try {
+    const btcPrice = await fetchSpotPrice('BTCUSDT');
+    const alerts = loadAlerts();
+    const active = alerts.filter(a => !a.triggered);
+    const lines = active.map(a => `• <code>${a.symbol}</code> ${a.direction === 'below' ? '≤' : '≥'} <b>$${a.targetPrice.toLocaleString()}</b> (监控中)`);
+    const msg =
+`📈 <b>【现货行情与价格提醒看板】</b>
+
+🪙 <b>BTC/USDT 当前价</b>: <b>$${btcPrice.toLocaleString()}</b>
+
+🔔 <b>生效中的价格提醒</b>:
+${lines.length ? lines.join('\n') : '暂无生效中的价格提醒'}`;
+    await sendTelegram(chatId, msg);
+  } catch (e) {
+    await sendTelegram(chatId, `❌ 获取价格失败: ${e.message}`);
+  }
 }
 
 let notifiedPairs = new Set();
@@ -359,6 +382,7 @@ async function startTelegramPoller() {
   let offset = 0;
 
   setInterval(backgroundLiquidityCheck, 30000);
+  setInterval(() => checkPriceAlerts(sendTelegram, ALLOWED_CHAT_ID), 30000);
   setInterval(backgroundAutoClaim, 5 * 60 * 1000);
 
   while (true) {
@@ -389,6 +413,8 @@ async function startTelegramPoller() {
             await handleBalance(fromId);
           } else if (lower.startsWith('/status') || text.includes('状态') || text.includes('底池') || text.includes('进度')) {
             await handleStatus(fromId);
+          } else if (lower.startsWith('/price') || text.includes('价格') || text.includes('btc')) {
+            await handlePrice(fromId);
           } else if (lower.startsWith('/help') || text.includes('帮助') || text.includes('菜单') || lower.startsWith('/start')) {
             await handleHelp(fromId);
           } else {

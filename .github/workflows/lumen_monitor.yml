@@ -18,8 +18,10 @@ jobs:
         with:
           node-version: 20
 
-      - name: Run Lumen Liquidity Monitor
+      - name: Run Lumen Liquidity & Price Monitor
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: node lumen_watcher.mjs --once
+        run: |
+          node lumen_watcher.mjs --once
+          node price_watcher.mjs --once

@@ -1,0 +1,9 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "targetPrice": 35000,
+    "direction": "below",
+    "triggered": false,
+    "createdAt": "2026-12-06T23:55:00+08:00"
+  }
+]
