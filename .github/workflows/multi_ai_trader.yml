@@ -1,0 +1,40 @@
+name: 7x24h Multi-AI Binance Spot & Futures Trader
+
+on:
+  schedule:
+    # 每 30 分钟在云端自动执行一轮多 AI 协同巡检与模拟交易
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  multi-ai-trade:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Run 6-Agent Multi-AI System
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node cloud_multi_ai_runner.mjs
+
+      - name: Persist Paper Trading Ledger
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add multi_ai_ledger.json
+          git diff --cached --quiet || git commit -m "chore: update multi-AI paper ledger [skip ci]"
+          git push

@@ -356,6 +356,7 @@ async function handleMultiAi(chatId, rawText) {
 1️⃣ <b>专家并行分析</b>:
 • 📈 技术量化员 (${r.techView.bias}): ${r.techView.summary}
 • 📊 合约微观员 (${r.futuresView.bias}): ${r.futuresView.summary}
+• 🐋 聪明钱追踪 (${r.smartMoneyView?.bias || 'NEUTRAL'}): ${r.smartMoneyView?.summary || '大户多空比 ' + r.data.smartMoneyLongShortRatio.toFixed(2)}
 
 2️⃣ <b>多空对抗辩论</b>:
 • 🐂 多头辩手: ${r.bullCase.argument}

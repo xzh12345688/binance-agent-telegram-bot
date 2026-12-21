@@ -1,10 +1,9 @@
 /**
- * 币安现货 + 合约「混合多 AI 协同交易系统」(Hybrid Multi-AI Desk)
+ * 币安现货 + 合约「6-Agent 混合多 AI 协同交易系统」(含聪明钱分析)
  * 融合借鉴：
  *  - TauricResearch/TradingAgents (★126k): Bull vs Bear 多空对抗辩论机制
  *  - virattt/ai-hedge-fund (★65k): 独立风控否决 + 模拟盘账本
- *  - NoFxAiOS/nofx (★13k): 币安现货/U本位合约数据与 Frontier/Autopilot 双模执行
- *  - 用户架构图: 专业子 Agent 分工 + 主决策中心 + 独立风控
+ *  - NoFxAiOS/nofx (★13k): 币安现货/U本位合约数据与自动执行
  */
 
 import fs from 'fs';
@@ -17,9 +16,10 @@ export const RISK_LIMITS = {
   maxSpotPositionPct: 0.25,     // 现货单笔最大仓位 25%
   maxFuturesPositionPct: 0.15,  // 合约单笔保证金最大 15%
   maxLeverage: 3,               // 合约硬风控最大杠杆 3x
+  maxOpenPositions: 3,          // 最多同时持有 3 个仓位
   maxFundingRateAbs: 0.001,     // 资金费率绝对值超过 0.1% 禁止同向追单
-  defaultTpPct: 1.5,            // 止盈 +1.5%
-  defaultSlPct: -0.9,           // 止损 -0.9%
+  defaultTpPct: 1.8,            // 目标止盈 +1.8% (盈亏比 2:1)
+  defaultSlPct: -0.9,           // 目标止损 -0.9%
   minConfidence: 70             // 主AI最低开仓置信度
 };
 
@@ -29,25 +29,33 @@ export function loadMultiLedger() {
       initialBalanceUsdt: 1000,
       cashUsdt: 1000,
       positions: [],
-      history: []
+      history: [],
+      stats: { totalTrades: 0, wins: 0, losses: 0, realizedPnlUsdt: 0 },
+      lastDailySummaryDate: ''
     };
     fs.writeFileSync(MULTI_LEDGER_PATH, JSON.stringify(init, null, 2) + '\n', 'utf-8');
     return init;
   }
-  return JSON.parse(fs.readFileSync(MULTI_LEDGER_PATH, 'utf-8'));
+  const data = JSON.parse(fs.readFileSync(MULTI_LEDGER_PATH, 'utf-8'));
+  if (!data.stats) data.stats = { totalTrades: 0, wins: 0, losses: 0, realizedPnlUsdt: 0 };
+  if (!data.history) data.history = [];
+  if (!data.positions) data.positions = [];
+  return data;
 }
 
 export function saveMultiLedger(data) {
   fs.writeFileSync(MULTI_LEDGER_PATH, JSON.stringify(data, null, 2) + '\n', 'utf-8');
 }
 
-// Layer 0: 确定性量化数据引擎 ($0 成本，同时拉取币安现货 + U本位合约数据)
+// Layer 0: 确定性量化 + 聪明钱数据引擎 ($0 成本，币安现货 + U本位合约 + 大户多空比)
 export async function fetchBinanceSpotAndFuturesData(symbol = 'BTCUSDT') {
-  const [spotTicker, spotKlines, premiumIdx, openInterest] = await Promise.all([
+  const [spotTicker, spotKlines, premiumIdx, openInterest, topPosRes, takerRes] = await Promise.all([
     fetch(`https://api.binance.com/api/v3/ticker/24hr?symbol=${symbol}`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()),
     fetch(`https://api.binance.com/api/v3/klines?symbol=${symbol}&interval=15m&limit=20`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()),
     fetch(`https://fapi.binance.com/fapi/v1/premiumIndex?symbol=${symbol}`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()),
-    fetch(`https://fapi.binance.com/fapi/v1/openInterest?symbol=${symbol}`, { signal: AbortSignal.timeout(5000) }).then(r => r.json())
+    fetch(`https://fapi.binance.com/fapi/v1/openInterest?symbol=${symbol}`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()),
+    fetch(`https://fapi.binance.com/futures/data/topLongShortPositionRatio?symbol=${symbol}&period=15m&limit=3`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()).catch(() => []),
+    fetch(`https://fapi.binance.com/futures/data/takerlongshortRatio?symbol=${symbol}&period=15m&limit=3`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()).catch(() => [])
   ]);
 
   const spotPrice = parseFloat(spotTicker.lastPrice);
@@ -59,6 +67,14 @@ export async function fetchBinanceSpotAndFuturesData(symbol = 'BTCUSDT') {
   const devMa20Pct = ((spotPrice - ma20) / ma20) * 100;
   const basisPct = ((markPrice - spotPrice) / spotPrice) * 100;
 
+  // 聪明钱指标：币安大户持仓多空比 & 主动买卖量比
+  const latestTopPos = Array.isArray(topPosRes) && topPosRes.length > 0 ? topPosRes[topPosRes.length - 1] : null;
+  const smartMoneyLongShortRatio = latestTopPos ? parseFloat(latestTopPos.longShortRatio) : 1.0;
+  const smartMoneyLongAccountPct = latestTopPos ? parseFloat(latestTopPos.longAccount) * 100 : 50;
+
+  const latestTaker = Array.isArray(takerRes) && takerRes.length > 0 ? takerRes[takerRes.length - 1] : null;
+  const takerBuySellRatio = latestTaker ? parseFloat(latestTaker.buySellRatio) : 1.0;
+
   return {
     symbol,
     spotPrice,
@@ -69,7 +85,10 @@ export async function fetchBinanceSpotAndFuturesData(symbol = 'BTCUSDT') {
     change24hPct: parseFloat(spotTicker.priceChangePercent),
     volume24hUsdt: parseFloat(spotTicker.quoteVolume),
     ma20,
-    devMa20Pct
+    devMa20Pct,
+    smartMoneyLongShortRatio,
+    smartMoneyLongAccountPct,
+    takerBuySellRatio
   };
 }
 
@@ -82,7 +101,7 @@ async function callGeminiJson(ai, model, systemRole, prompt) {
   return JSON.parse(res.text);
 }
 
-// 运行完整的多 AI 协同决策流水线
+// 运行完整的 6-Agent 多 AI 协同决策流水线 (含聪明钱分析)
 export async function runMultiAiPipeline(symbol = 'BTCUSDT', autoPaperExecute = true) {
   const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
   if (!apiKey) throw new Error('缺少 GEMINI_API_KEY');
@@ -97,10 +116,12 @@ export async function runMultiAiPipeline(symbol = 'BTCUSDT', autoPaperExecute = 
 现货价: $${data.spotPrice} | 合约标记价: $${data.markPrice} (期现基差: ${data.basisPct.toFixed(4)}%)
 24h涨跌幅: ${data.change24hPct.toFixed(2)}% | 24h成交额: $${Math.round(data.volume24hUsdt).toLocaleString()}
 15m 20周期均线(MA20): $${data.ma20.toFixed(2)} (偏离: ${data.devMa20Pct.toFixed(2)}%)
-合约资金费率: ${(data.fundingRate * 100).toFixed(4)}% | 当前合约持仓量(OI): ${data.openInterest.toLocaleString()} 币`;
+合约资金费率: ${(data.fundingRate * 100).toFixed(4)}% | 合约持仓量(OI): ${data.openInterest.toLocaleString()}
+聪明钱数据(币安大户持仓多空比): ${data.smartMoneyLongShortRatio.toFixed(2)} (大户多头占比 ${data.smartMoneyLongAccountPct.toFixed(1)}%)
+主动买/卖成交量比(Taker Ratio): ${data.takerBuySellRatio.toFixed(2)}`;
 
-  // Step 1: 两个并行专家 Agent (技术量化 + 合约微观结构)
-  const [techView, futuresView] = await Promise.all([
+  // Step 1: 3个并行专家 Agent (技术量化 + 合约微观结构 + 聪明钱追踪)
+  const [techView, futuresView, smartMoneyView] = await Promise.all([
     callGeminiJson(
       ai,
       model,
@@ -112,22 +133,29 @@ export async function runMultiAiPipeline(symbol = 'BTCUSDT', autoPaperExecute = 
       model,
       'Futures Microstructure Agent（合约资金费率与OI微观分析师）',
       `分析资金费率、基差与OI拥挤度并输出JSON: { "bias": "BULL"|"BEAR"|"NEUTRAL", "summary": "35字内合约结构结论" }\n${marketContext}`
+    ),
+    callGeminiJson(
+      ai,
+      model,
+      'Smart Money Agent（聪明钱与大户资金流向分析师）',
+      `分析币安大户持仓多空比与主动买卖比，判断聪明钱是否在吸筹或派发，输出JSON: { "bias": "BULL"|"BEAR"|"NEUTRAL", "summary": "35字内聪明钱结论" }\n${marketContext}`
     )
   ]);
 
   // Step 2: Bull vs Bear 对抗辩论层 (借鉴 TauricResearch/TradingAgents)
+  const expertSummary = `技术面:${techView.summary}\n合约面:${futuresView.summary}\n聪明钱:${smartMoneyView.summary}`;
   const [bullCase, bearCase] = await Promise.all([
     callGeminiJson(
       ai,
       model,
       'Bull Researcher（多头辩手）',
-      `基于行情与专家报告，找出最强看多做多理由，输出JSON: { "argument": "45字内核心看多论据" }\n${marketContext}\n技术面:${techView.summary}\n合约面:${futuresView.summary}`
+      `基于行情与3位专家报告，找出最强看多做多理由，输出JSON: { "argument": "45字内核心看多论据" }\n${marketContext}\n${expertSummary}`
     ),
     callGeminiJson(
       ai,
       model,
       'Bear Researcher（空头辩手）',
-      `基于行情与专家报告，找出最大风险与看空理由，输出JSON: { "argument": "45字内核心看空/风险论据" }\n${marketContext}\n技术面:${techView.summary}\n合约面:${futuresView.summary}`
+      `基于行情与3位专家报告，找出最大风险与看空理由，输出JSON: { "argument": "45字内核心看空/风险论据" }\n${marketContext}\n${expertSummary}`
     )
   ]);
 
@@ -136,7 +164,7 @@ export async function runMultiAiPipeline(symbol = 'BTCUSDT', autoPaperExecute = 
     ai,
     model,
     'Portfolio Manager（主AI决策中心）',
-    `综合正反双方辩论，决定币安现货或合约操作，输出JSON:
+    `综合3位专家与正反双方辩论，决定币安现货或合约操作，输出JSON:
 {
   "marketType": "SPOT" | "FUTURES" | "NONE",
   "action": "LONG" | "SHORT" | "HOLD",
@@ -154,11 +182,15 @@ ${marketContext}
   if (decision.action !== 'HOLD') {
     if (decision.confidence < RISK_LIMITS.minConfidence) {
       riskCheck.passed = false;
-      riskCheck.notes.push(`置信度 ${decision.confidence}% 低于风控门槛 ${RISK_LIMITS.minConfidence}%`);
+      riskCheck.notes.push(`置信度 ${decision.confidence}% < 门槛 ${RISK_LIMITS.minConfidence}%`);
+    }
+    if (decision.marketType === 'SPOT' && decision.action === 'SHORT') {
+      riskCheck.passed = false;
+      riskCheck.notes.push('现货不支持做空');
     }
     if (decision.marketType === 'FUTURES' && decision.leverage > RISK_LIMITS.maxLeverage) {
       decision.leverage = RISK_LIMITS.maxLeverage;
-      riskCheck.notes.push(`杠杆已由硬风控强制限制为 ${RISK_LIMITS.maxLeverage}x`);
+      riskCheck.notes.push(`杠杆已硬限制为 ${RISK_LIMITS.maxLeverage}x`);
     }
     if (decision.action === 'LONG' && data.fundingRate > RISK_LIMITS.maxFundingRateAbs) {
       riskCheck.passed = false;
@@ -174,27 +206,36 @@ ${marketContext}
   let execResult = '观望 / 风控拦截，未开仓';
   if (autoPaperExecute && decision.action !== 'HOLD' && riskCheck.passed) {
     const ledger = loadMultiLedger();
-    const isFutures = decision.marketType === 'FUTURES';
-    const marginUsd = Math.min(
-      ledger.cashUsdt,
-      ledger.initialBalanceUsdt * (isFutures ? RISK_LIMITS.maxFuturesPositionPct : RISK_LIMITS.maxSpotPositionPct)
-    );
-    if (marginUsd >= 20) {
-      const lev = isFutures ? (decision.leverage || 2) : 1;
-      ledger.cashUsdt -= marginUsd;
-      ledger.positions.push({
-        symbol: data.symbol,
-        marketType: decision.marketType,
-        action: decision.action,
-        leverage: lev,
-        marginUsd,
-        notionalUsd: marginUsd * lev,
-        entryPrice: data.spotPrice,
-        reason: decision.reason,
-        openedAt: new Date().toISOString()
-      });
-      saveMultiLedger(ledger);
-      execResult = `✅ 已自动模拟开仓 (${decision.marketType} ${decision.action} ${lev}x, 保证金 $${marginUsd.toFixed(0)})`;
+    const alreadyOpen = ledger.positions.some(p => p.symbol === data.symbol);
+    if (alreadyOpen) {
+      execResult = `已有 ${data.symbol} 持仓，跳过重复开仓`;
+    } else if (ledger.positions.length >= RISK_LIMITS.maxOpenPositions) {
+      execResult = `持仓数量已达上限 (${RISK_LIMITS.maxOpenPositions})`;
+    } else {
+      const isFutures = decision.marketType === 'FUTURES';
+      const marginUsd = Math.min(
+        ledger.cashUsdt,
+        ledger.initialBalanceUsdt * (isFutures ? RISK_LIMITS.maxFuturesPositionPct : RISK_LIMITS.maxSpotPositionPct)
+      );
+      if (marginUsd >= 20) {
+        const lev = isFutures ? (decision.leverage || 2) : 1;
+        ledger.cashUsdt -= marginUsd;
+        ledger.positions.push({
+          symbol: data.symbol,
+          marketType: decision.marketType,
+          action: decision.action,
+          leverage: lev,
+          marginUsd,
+          notionalUsd: marginUsd * lev,
+          entryPrice: data.spotPrice,
+          tpPct: RISK_LIMITS.defaultTpPct,
+          slPct: RISK_LIMITS.defaultSlPct,
+          reason: decision.reason,
+          openedAt: new Date().toISOString()
+        });
+        saveMultiLedger(ledger);
+        execResult = `✅ 已自动模拟开仓 (${decision.marketType} ${decision.action} ${lev}x, 保证金 $${marginUsd.toFixed(0)})`;
+      }
     }
   }
 
@@ -202,6 +243,7 @@ ${marketContext}
     data,
     techView,
     futuresView,
+    smartMoneyView,
     bullCase,
     bearCase,
     decision,
