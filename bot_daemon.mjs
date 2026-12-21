@@ -17,6 +17,7 @@ import {
   runHighFreqScan
 } from './gemini_trader.mjs';
 import { formatLedgerReport, runPaperStrategyTick } from './paper_trader.mjs';
+import { runMultiAiPipeline } from './multi_ai_system.mjs';
 
 // 加载本地 .env（云端 GitHub Actions 使用环境变量 Secrets）
 const envPath = path.resolve(process.cwd(), '.env');
@@ -325,6 +326,9 @@ async function handleHelp(chatId) {
 👉 <code>/pnl</code> 或 <b>模拟盘</b>
 查看 1,000 U 模拟盘账本、当前持仓与自动止盈止损状态
 
+👉 <code>/multi BTC</code> 或 <b>多AI协同</b>
+启动 5-Agent 多AI协同研判（现货+合约+多空辩论+硬风控）
+
 👉 <code>/status</code> 或 <b>状态</b>
 查询 $LUMEN 在 PancakeSwap 的最新底池状态
 
@@ -332,6 +336,40 @@ async function handleHelp(chatId) {
 调出此指令菜单`;
 
   await sendTelegram(chatId, msg);
+}
+
+async function handleMultiAi(chatId, rawText) {
+  let sym = 'BTCUSDT';
+  const match = rawText.toUpperCase().match(/\b([A-Z]{2,10})(USDT)?\b/);
+  if (match && !['MULTI', 'AI'].includes(match[1])) {
+    sym = match[1].endsWith('USDT') ? match[1] : `${match[1]}USDT`;
+  }
+  await sendTelegram(chatId, `🧠 正在召集 <b>5-Agent 多AI协同团队</b>（现货+合约+多空辩论）会诊 <code>${sym}</code>...`);
+  try {
+    const r = await runMultiAiPipeline(sym, true);
+    const d = r.decision;
+    const msg =
+`🏛️ <b>【币安现货+合约 多AI协同会诊报告】</b>
+
+🪙 <b>标的</b>: <code>${r.data.symbol}</code> | 现货 <b>$${r.data.spotPrice.toLocaleString()}</b> | 合约费率 <b>${(r.data.fundingRate * 100).toFixed(4)}%</b>
+
+1️⃣ <b>专家并行分析</b>:
+• 📈 技术量化员 (${r.techView.bias}): ${r.techView.summary}
+• 📊 合约微观员 (${r.futuresView.bias}): ${r.futuresView.summary}
+
+2️⃣ <b>多空对抗辩论</b>:
+• 🐂 多头辩手: ${r.bullCase.argument}
+• 🐻 空头辩手: ${r.bearCase.argument}
+
+3️⃣ <b>主AI裁决 & 硬风控</b>:
+• 🎯 最终决策: <b>${d.marketType} ${d.action} ${d.leverage}x</b> (置信度 <b>${d.confidence}%</b>)
+• 💡 裁决理由: ${d.reason}
+• 🛡️ 硬风控检查: ${r.riskCheck.passed ? '🟢 通过' : '🔴 拦截'} ${r.riskCheck.notes.join('; ')}
+• ⚡ 执行结果: <b>${r.execResult}</b>`;
+    await sendTelegram(chatId, msg);
+  } catch (e) {
+    await sendTelegram(chatId, `❌ 多AI会诊失败: ${e.message}`);
+  }
 }
 
 async function handleAiAnalyze(chatId, rawText) {
@@ -466,6 +504,8 @@ async function startTelegramPoller() {
             await handleBalance(fromId);
           } else if (lower.startsWith('/status') || text.includes('状态') || text.includes('底池') || text.includes('进度')) {
             await handleStatus(fromId);
+          } else if (lower.startsWith('/multi') || text.includes('多ai') || text.includes('多AI') || text.includes('协同')) {
+            await handleMultiAi(fromId, text);
           } else if (lower.startsWith('/ai') || text.includes('分析')) {
             await handleAiAnalyze(fromId, text);
           } else if (lower.startsWith('/pnl') || text.includes('模拟盘') || text.includes('账本') || text.includes('盈亏')) {

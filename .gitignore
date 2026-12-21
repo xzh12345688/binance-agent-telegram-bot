@@ -2,3 +2,4 @@
 node_modules/
 *.log
 paper_ledger.json
+multi_ai_ledger.json
