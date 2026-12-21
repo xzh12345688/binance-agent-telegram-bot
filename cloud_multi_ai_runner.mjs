@@ -29,7 +29,8 @@ if (fs.existsSync(envPath)) {
   }
 }
 
-const SYMBOLS = ['BTCUSDT', 'BNBUSDT', 'ETHUSDT', 'SOLUSDT'];
+const SYMBOLS = ['BTCUSDT', 'ETHUSDT', 'ZECUSDT', 'HYPERUSDT'];
+const AI_COOLDOWN_MS = 30 * 60 * 1000; // 同币种 AI 研判冷却 30 分钟，保障 10m 频率下不超免费每日额度
 
 async function sendTelegram(text) {
   const token = process.env.TELEGRAM_BOT_TOKEN || '';
@@ -122,19 +123,27 @@ async function main() {
   await checkOpenPositionsTpSl(ledger);
   saveMultiLedger(ledger);
 
-  // 2. Layer 0 免费扫描，符合条件才唤醒 6-Agent（静默执行，不发 Telegram）
+  // 2. Layer 0 免费扫描，符合条件且不在冷却期才唤醒 6-Agent（静默执行，不发 Telegram）
+  if (!ledger.lastAiAnalyzedAt) ledger.lastAiAnalyzedAt = {};
   for (const sym of SYMBOLS) {
     const currentLedger = loadMultiLedger();
+    if (!currentLedger.lastAiAnalyzedAt) currentLedger.lastAiAnalyzedAt = {};
     if (currentLedger.positions.length >= RISK_LIMITS.maxOpenPositions) break;
     if (currentLedger.positions.some(p => p.symbol === sym)) continue;
+
+    const lastRunTs = currentLedger.lastAiAnalyzedAt[sym] || 0;
+    if (Date.now() - lastRunTs < AI_COOLDOWN_MS) {
+      console.log(`⏳ [${sym}] AI 冷却中（每 30 分钟最多研判 1 次），跳过 AI 调用。`);
+      continue;
+    }
 
     try {
       const snap = await fetchBinanceSpotAndFuturesData(sym);
       const shouldWakeAi =
-        Math.abs(snap.devMa20Pct) >= 0.25 ||
-        snap.smartMoneyLongShortRatio >= 1.35 ||
-        snap.smartMoneyLongShortRatio <= 0.75 ||
-        Math.abs(snap.fundingRate) >= 0.0001;
+        Math.abs(snap.devMa20Pct) >= 0.5 ||
+        snap.smartMoneyLongShortRatio >= 1.45 ||
+        snap.smartMoneyLongShortRatio <= 0.70 ||
+        Math.abs(snap.fundingRate) >= 0.0002;
 
       if (!shouldWakeAi) {
         console.log(`ℹ️ [${sym}] 行情平稳 (MA20偏离 ${snap.devMa20Pct.toFixed(2)}%, 大户多空比 ${snap.smartMoneyLongShortRatio.toFixed(2)})，Layer 0 跳过 AI 调用。`);
@@ -143,6 +152,10 @@ async function main() {
 
       console.log(`🧠 [${sym}] 触发筛选条件，唤醒 6-Agent 多 AI 协同研判...`);
       const res = await runMultiAiPipeline(sym, true);
+      const updated = loadMultiLedger();
+      if (!updated.lastAiAnalyzedAt) updated.lastAiAnalyzedAt = {};
+      updated.lastAiAnalyzedAt[sym] = Date.now();
+      saveMultiLedger(updated);
       console.log(`   👉 决策: ${res.decision.marketType} ${res.decision.action} ${res.decision.leverage}x (${res.decision.confidence}%) | ${res.execResult}`);
       // 免费版 Gemini API 限制 15 RPM，每个币种消耗 6 次请求，间隔 26 秒防止触碰每分钟限流
       await new Promise(r => setTimeout(r, 26000));
