@@ -13,7 +13,9 @@
   "lastAiAnalyzedAt": {
     "ZECUSDT": 1797863471854,
     "ETHUSDT": 1798099023762,
-    "BTCUSDT": 1798125154445
+    "BTCUSDT": 1798125154445,
+    "ENAUSDT": 1798144822199,
+    "ARUSDT": 1798144857876
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -27,9 +29,57 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-24T15:12:34.445Z"
+    },
+    "ENAUSDT": {
+      "symbol": "ENAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空力量极致均衡，大户多空比为1，且成交清淡，缺乏明确方向指引，建议观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-24T20:40:22.198Z"
+    },
+    "ARUSDT": {
+      "symbol": "ARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "价格跌破MA20且成交量低迷，市场缺乏明确动能，多空比中性，建议观望等待缩量回调结束。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-24T20:40:57.876Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "价格跌破MA20且成交量低迷，市场缺乏明确动能，多空比中性，建议观望等待缩量回调结束。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-24T20:40:57.876Z"
+    },
+    {
+      "symbol": "ENAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空力量极致均衡，大户多空比为1，且成交清淡，缺乏明确方向指引，建议观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-24T20:40:22.198Z"
+    },
     {
       "symbol": "BTCUSDT",
       "marketType": "SPOT",
