@@ -31,7 +31,10 @@ export function loadMultiLedger() {
       positions: [],
       history: [],
       stats: { totalTrades: 0, wins: 0, losses: 0, realizedPnlUsdt: 0 },
-      lastDailySummaryDate: ''
+      lastDailySummaryDate: '',
+      lastAiAnalyzedAt: {},
+      lastDecisions: {},
+      recentDecisions: []
     };
     fs.writeFileSync(MULTI_LEDGER_PATH, JSON.stringify(init, null, 2) + '\n', 'utf-8');
     return init;
@@ -40,7 +43,92 @@ export function loadMultiLedger() {
   if (!data.stats) data.stats = { totalTrades: 0, wins: 0, losses: 0, realizedPnlUsdt: 0 };
   if (!data.history) data.history = [];
   if (!data.positions) data.positions = [];
+  if (!data.lastAiAnalyzedAt) data.lastAiAnalyzedAt = {};
+  if (!data.lastDecisions) data.lastDecisions = {};
+  if (!data.recentDecisions) data.recentDecisions = [];
   return data;
+}
+
+export function beijingDateOf(isoOrDate = new Date()) {
+  const fmt = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Shanghai',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  });
+  return fmt.format(new Date(isoOrDate));
+}
+
+function recordPipelineDecision(symbol, decision, riskCheck, execResult) {
+  const ledger = loadMultiLedger();
+  const entry = {
+    symbol,
+    marketType: decision.marketType,
+    action: decision.action,
+    leverage: decision.leverage || 1,
+    confidence: decision.confidence,
+    reason: decision.reason,
+    riskPassed: !!riskCheck.passed,
+    riskNotes: riskCheck.notes || [],
+    execResult,
+    at: new Date().toISOString()
+  };
+  ledger.lastDecisions[symbol] = entry;
+  ledger.recentDecisions.unshift(entry);
+  ledger.recentDecisions = ledger.recentDecisions.slice(0, 40);
+  saveMultiLedger(ledger);
+}
+
+export async function formatMultiAiLedgerReport() {
+  const ledger = loadMultiLedger();
+  let unrealizedTotal = 0;
+  const posLines = [];
+
+  for (const pos of ledger.positions) {
+    try {
+      const snap = await fetchBinanceSpotAndFuturesData(pos.symbol);
+      const price = snap.spotPrice;
+      const rawPct = pos.action === 'SHORT'
+        ? ((pos.entryPrice - price) / pos.entryPrice) * 100
+        : ((price - pos.entryPrice) / pos.entryPrice) * 100;
+      const roePct = rawPct * (pos.leverage || 1);
+      const uPnl = (pos.marginUsd * roePct) / 100;
+      unrealizedTotal += uPnl;
+      posLines.push(
+        `• <code>${pos.symbol}</code> (${pos.marketType} ${pos.action} ${pos.leverage}x)\n` +
+        `  开仓 $${pos.entryPrice.toLocaleString()} → 现价 $${price.toLocaleString()}\n` +
+        `  浮盈: <b>${uPnl >= 0 ? '+' : ''}$${uPnl.toFixed(2)} (${roePct >= 0 ? '+' : ''}${roePct.toFixed(2)}% ROE)</b>\n` +
+        `  止盈 +${pos.tpPct}% / 止损 ${pos.slPct}%`
+      );
+    } catch {
+      posLines.push(`• <code>${pos.symbol}</code> | 保证金 $${(pos.marginUsd || 0).toFixed(0)}`);
+    }
+  }
+
+  const marginLocked = ledger.positions.reduce((s, p) => s + (p.marginUsd || 0), 0);
+  const totalEquity = ledger.cashUsdt + marginLocked + unrealizedTotal;
+  const totalReturnPct = ((totalEquity - ledger.initialBalanceUsdt) / ledger.initialBalanceUsdt) * 100;
+  const winRate = ledger.stats.totalTrades > 0
+    ? ((ledger.stats.wins / ledger.stats.totalTrades) * 100).toFixed(1)
+    : '0.0';
+
+  const decisionLines = Object.values(ledger.lastDecisions || {})
+    .sort((a, b) => new Date(b.at) - new Date(a.at))
+    .slice(0, 6)
+    .map(d =>
+      `• <code>${d.symbol}</code> ${d.marketType} ${d.action} ${d.leverage}x (${d.confidence}%) — ${d.execResult}`
+    );
+
+  return (
+    `📊 <b>【6-Agent 多AI模拟盘账本】</b>\n\n` +
+    `💎 <b>账户总权益</b>: <b>$${totalEquity.toFixed(2)} USDT</b> (${totalReturnPct >= 0 ? '+' : ''}${totalReturnPct.toFixed(2)}%)\n` +
+    `💵 <b>可用现金</b>: $${ledger.cashUsdt.toFixed(2)} | <b>占用保证金</b>: $${marginLocked.toFixed(2)}\n` +
+    `📈 <b>已实现盈亏</b>: <b>${ledger.stats.realizedPnlUsdt >= 0 ? '+' : ''}$${ledger.stats.realizedPnlUsdt.toFixed(2)}</b> | 胜率: <b>${winRate}%</b> (${ledger.stats.wins}胜/${ledger.stats.losses}负)\n\n` +
+    `📦 <b>当前持仓 (${posLines.length}/${RISK_LIMITS.maxOpenPositions})</b>:\n` +
+    (posLines.length ? posLines.join('\n') : '<i>当前空仓，等待 Layer 0 触发后由 6-Agent 开仓</i>') +
+    `\n\n🧠 <b>最近研判</b>:\n` +
+    (decisionLines.length ? decisionLines.join('\n') : '<i>暂无研判记录</i>')
+  );
 }
 
 export function saveMultiLedger(data) {
@@ -69,7 +157,31 @@ export async function fetchBinanceSpotAndFuturesData(symbol = 'BTCUSDT') {
   }
 
   if (!spotTicker || !spotKlines) {
-    throw new Error(`无法获取 ${symbol} 现货行情（可能受节点网络限制）`);
+    // 兜底：部分仅在币安合约上线的币种（如 VVVUSDT），使用 OKX 全球公开现货与K线接口
+    const baseCoin = symbol.replace('USDT', '');
+    try {
+      const [okxT, okxK] = await Promise.all([
+        fetch(`https://www.okx.com/api/v5/market/ticker?instId=${baseCoin}-USDT`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()),
+        fetch(`https://www.okx.com/api/v5/market/candles?instId=${baseCoin}-USDT&bar=15m&limit=20`, { signal: AbortSignal.timeout(5000) }).then(r => r.json())
+      ]);
+      const td = okxT?.data?.[0];
+      const kd = okxK?.data;
+      if (td?.last && Array.isArray(kd) && kd.length >= 2) {
+        const last = parseFloat(td.last);
+        const open24 = parseFloat(td.open24h || last);
+        spotTicker = {
+          lastPrice: td.last,
+          priceChangePercent: (((last - open24) / open24) * 100).toString(),
+          quoteVolume: td.volCcy24h || '0'
+        };
+        // OKX candles 倒序返回，[4] 为收盘价
+        spotKlines = kd.slice().reverse();
+      }
+    } catch (_) {}
+  }
+
+  if (!spotTicker || !spotKlines) {
+    throw new Error(`无法获取 ${symbol} 行情（可能受节点网络限制或未上线）`);
   }
 
   const spotPrice = parseFloat(spotTicker.lastPrice);
@@ -293,6 +405,8 @@ ${marketContext}
       }
     }
   }
+
+  recordPipelineDecision(data.symbol, decision, riskCheck, execResult);
 
   return {
     data,

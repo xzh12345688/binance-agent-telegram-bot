@@ -21,7 +21,7 @@
 | 文件名 | 作用说明 |
 | :--- | :--- |
 | `multi_ai_system.mjs` | **6-Agent 协同核心引擎**：<br>1. **Layer 0**（$0 成本）：优先从 `data-api.binance.vision` 拉取现货行情与 MA20；合约费率/OI/聪明钱大户多空比优先读 `fapi.binance.com`，若在 GitHub 美区节点被屏蔽则自动切换 **OKX 全球公开合约 API**。<br>2. **Layer 1**（3 并行专家）：Technical & Quant Agent、Futures Microstructure Agent、Smart Money Agent。<br>3. **Layer 2**（多空对抗辩论）：Bull Researcher vs Bear Researcher。<br>4. **Layer 3**（主 AI 决策 + 硬风控）：Portfolio Manager 输出决策，Deterministic Risk Guard 代码级拦截（置信度 `<70%` 拦截、合约杠杆硬锁 `≤3x`、资金费率极端值一票否决）。 |
-| `cloud_multi_ai_runner.mjs` | **GitHub Actions 云端定时入口**：<br>• 监控币种：`BTCUSDT`, `ETHUSDT`, `ZECUSDT`, `HYPERUSDT`<br>• 先检查持仓止盈（`+1.8%`）/ 止损（`-0.9%`），盈亏比 `2:1`。<br>• Layer 0 筛选后才唤醒 6-Agent（单币种冷却 `30 分钟`，每次调用间隔 `26 秒` 适配 Gemini 免费版 `15 RPM` 限制）。<br>• 每日汇总推送到 Telegram。 |
+| `cloud_multi_ai_runner.mjs` | **GitHub Actions 云端定时入口**：<br>• 监控币种（14 个）：`BTC, ETH, ZEC, AR, AAVE, NEAR, HYPE, VVV, INJ, UNI, ENA, TAO, LTC, LINK`<br>• 先检查持仓止盈（`+1.8%`）/ 止损（`-0.9%`），盈亏比 `2:1`。<br>• Layer 0 免费扫完 14 个币后按异动得分排序，**每轮优中选优只唤醒 Top 2** 进入 6-Agent 研判（单币种冷却 `60 分钟`，调用间隔 `26 秒` 适配 Gemini 免费版 `15 RPM` 限制）。<br>• 每日汇总推送到 Telegram。 |
 | `.github/workflows/multi_ai_trader.yml` | **云端调度工作流**：配置 `cron: '*/10 * * * *'`（受 GitHub 免费公共队列调度影响，实际约每 1~5 小时触发一轮），带 `contents: write` 权限自动将 `multi_ai_ledger.json` commit 回 `main`。 |
 | `multi_ai_ledger.json` | **1,000 USDT 模拟盘账本**：持久化保存现金余额、当前持仓、历史平仓、胜率、`lastDailySummaryDate` 及 `lastAiAnalyzedAt`。 |
 | `bot_daemon.mjs` / `paper_trader.mjs` / `gemini_trader.mjs` | 本地交互守护进程及早期本地单 AI 模块（仅本机开机运行 `node bot_daemon.mjs` 时生效，支持 Telegram `/multi`、`/pnl`、`/ai`、`/price` 指令）。 |

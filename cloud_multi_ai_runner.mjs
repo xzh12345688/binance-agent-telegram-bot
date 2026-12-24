@@ -10,6 +10,7 @@ import fs from 'fs';
 import path from 'path';
 import {
   RISK_LIMITS,
+  beijingDateOf,
   fetchBinanceSpotAndFuturesData,
   loadMultiLedger,
   runMultiAiPipeline,
@@ -29,8 +30,13 @@ if (fs.existsSync(envPath)) {
   }
 }
 
-const SYMBOLS = ['BTCUSDT', 'ETHUSDT', 'ZECUSDT', 'HYPERUSDT'];
-const AI_COOLDOWN_MS = 30 * 60 * 1000; // 同币种 AI 研判冷却 30 分钟，保障 10m 频率下不超免费每日额度
+const SYMBOLS = [
+  'BTCUSDT', 'ETHUSDT', 'ZECUSDT', 'ARUSDT', 'AAVEUSDT',
+  'NEARUSDT', 'HYPEUSDT', 'VVVUSDT', 'INJUSDT', 'UNIUSDT',
+  'ENAUSDT', 'TAOUSDT', 'LTCUSDT', 'LINKUSDT'
+];
+const AI_COOLDOWN_MS = 60 * 60 * 1000; // 同币种 AI 研判冷却 60 分钟
+const MAX_AI_PER_ROUND = 2;            // 优中选优：每轮最多只唤醒异动最显著的 Top 2 币种
 
 async function sendTelegram(text) {
   const token = process.env.TELEGRAM_BOT_TOKEN || '';
@@ -123,44 +129,64 @@ async function main() {
   await checkOpenPositionsTpSl(ledger);
   saveMultiLedger(ledger);
 
-  // 2. Layer 0 免费扫描，符合条件且不在冷却期才唤醒 6-Agent（静默执行，不发 Telegram）
+  // 2. Layer 0 免费扫描全部 14 个币种，筛选异动候选并按可能性得分排序，每轮仅研判 Top 2
   if (!ledger.lastAiAnalyzedAt) ledger.lastAiAnalyzedAt = {};
-  for (const sym of SYMBOLS) {
-    const currentLedger = loadMultiLedger();
-    if (!currentLedger.lastAiAnalyzedAt) currentLedger.lastAiAnalyzedAt = {};
-    if (currentLedger.positions.length >= RISK_LIMITS.maxOpenPositions) break;
-    if (currentLedger.positions.some(p => p.symbol === sym)) continue;
+  const currentLedger = loadMultiLedger();
+  if (!currentLedger.lastAiAnalyzedAt) currentLedger.lastAiAnalyzedAt = {};
 
-    const lastRunTs = currentLedger.lastAiAnalyzedAt[sym] || 0;
-    if (Date.now() - lastRunTs < AI_COOLDOWN_MS) {
-      console.log(`⏳ [${sym}] AI 冷却中（每 30 分钟最多研判 1 次），跳过 AI 调用。`);
-      continue;
+  if (currentLedger.positions.length < RISK_LIMITS.maxOpenPositions) {
+    const candidates = [];
+    for (const sym of SYMBOLS) {
+      if (currentLedger.positions.some(p => p.symbol === sym)) continue;
+      const lastRunTs = currentLedger.lastAiAnalyzedAt[sym] || 0;
+      if (Date.now() - lastRunTs < AI_COOLDOWN_MS) continue;
+
+      try {
+        const snap = await fetchBinanceSpotAndFuturesData(sym);
+        const isTriggered =
+          Math.abs(snap.devMa20Pct) >= 0.5 ||
+          snap.smartMoneyLongShortRatio >= 1.45 ||
+          snap.smartMoneyLongShortRatio <= 0.70 ||
+          Math.abs(snap.fundingRate) >= 0.0002;
+
+        if (!isTriggered) continue;
+
+        // 综合异动可能性评分：均线偏离度 + 聪明钱大户多空失衡度 + 资金费率异常度
+        const score =
+          Math.abs(snap.devMa20Pct) +
+          Math.abs(snap.smartMoneyLongShortRatio - 1) * 1.5 +
+          Math.abs(snap.fundingRate) * 2000;
+
+        candidates.push({ sym, snap, score });
+      } catch (e) {
+        console.error(`Layer 0 扫描 ${sym} 异常:`, e.message);
+      }
     }
 
-    try {
-      const snap = await fetchBinanceSpotAndFuturesData(sym);
-      const shouldWakeAi =
-        Math.abs(snap.devMa20Pct) >= 0.5 ||
-        snap.smartMoneyLongShortRatio >= 1.45 ||
-        snap.smartMoneyLongShortRatio <= 0.70 ||
-        Math.abs(snap.fundingRate) >= 0.0002;
+    candidates.sort((a, b) => b.score - a.score);
+    const topCandidates = candidates.slice(0, MAX_AI_PER_ROUND);
+    console.log(`🔍 Layer 0 扫描完成：${candidates.length} 个币种达标，优中选优取 Top ${topCandidates.length}: [${topCandidates.map(c => `${c.sym}(${c.score.toFixed(2)})`).join(', ')}]`);
 
-      if (!shouldWakeAi) {
-        console.log(`ℹ️ [${sym}] 行情平稳 (MA20偏离 ${snap.devMa20Pct.toFixed(2)}%, 大户多空比 ${snap.smartMoneyLongShortRatio.toFixed(2)})，Layer 0 跳过 AI 调用。`);
-        continue;
+    for (let i = 0; i < topCandidates.length; i++) {
+      const { sym } = topCandidates[i];
+      const latestLedger = loadMultiLedger();
+      if (latestLedger.positions.length >= RISK_LIMITS.maxOpenPositions) break;
+
+      try {
+        console.log(`🧠 [${sym}] 唤醒 6-Agent 多 AI 协同研判...`);
+        const res = await runMultiAiPipeline(sym, true);
+        const updated = loadMultiLedger();
+        if (!updated.lastAiAnalyzedAt) updated.lastAiAnalyzedAt = {};
+        updated.lastAiAnalyzedAt[sym] = Date.now();
+        saveMultiLedger(updated);
+        console.log(`   👉 决策: ${res.decision.marketType} ${res.decision.action} ${res.decision.leverage}x (${res.decision.confidence}%) | ${res.execResult}`);
+        // 免费版 Gemini API 限制 15 RPM，间隔 26 秒防止触碰每分钟限流
+        if (i < topCandidates.length - 1) {
+          await new Promise(r => setTimeout(r, 26000));
+        }
+      } catch (e) {
+        console.error(`研判 ${sym} 异常:`, e.message);
       }
-
-      console.log(`🧠 [${sym}] 触发筛选条件，唤醒 6-Agent 多 AI 协同研判...`);
-      const res = await runMultiAiPipeline(sym, true);
-      const updated = loadMultiLedger();
-      if (!updated.lastAiAnalyzedAt) updated.lastAiAnalyzedAt = {};
-      updated.lastAiAnalyzedAt[sym] = Date.now();
-      saveMultiLedger(updated);
-      console.log(`   👉 决策: ${res.decision.marketType} ${res.decision.action} ${res.decision.leverage}x (${res.decision.confidence}%) | ${res.execResult}`);
-      // 免费版 Gemini API 限制 15 RPM，每个币种消耗 6 次请求，间隔 26 秒防止触碰每分钟限流
-      await new Promise(r => setTimeout(r, 26000));
-    } catch (e) {
-      console.error(`扫描 ${sym} 异常:`, e.message);
     }
   }
 
@@ -177,9 +203,13 @@ async function main() {
       ? ((finalLedger.stats.wins / finalLedger.stats.totalTrades) * 100).toFixed(1)
       : '0.0';
 
-    const todayTrades = finalLedger.history.filter(t => t.closedAt && t.closedAt.startsWith(dateStr));
+    const todayTrades = (finalLedger.history || []).filter(t => t.closedAt && beijingDateOf(t.closedAt) === dateStr);
+    const todayDecisions = (finalLedger.recentDecisions || []).filter(d => d.at && beijingDateOf(d.at) === dateStr);
     const posLines = finalLedger.positions.map(p =>
       `• <code>${p.symbol}</code> (${p.marketType} ${p.action} ${p.leverage}x) | 开仓 $${p.entryPrice.toLocaleString()} | 浮盈 ${(p.unrealizedPnlUsdt || 0) >= 0 ? '+' : ''}$${(p.unrealizedPnlUsdt || 0).toFixed(2)}`
+    );
+    const decisionLines = todayDecisions.slice(0, 8).map(d =>
+      `• <code>${d.symbol}</code> ${d.marketType} ${d.action} ${d.confidence}% — ${d.execResult}`
     );
 
     const summaryMsg =
@@ -190,10 +220,13 @@ async function main() {
 💵 <b>可用余额</b>: $${finalLedger.cashUsdt.toFixed(2)} | <b>占用保证金</b>: $${marginLocked.toFixed(2)}
 📈 <b>累计已实现盈亏</b>: <b>${finalLedger.stats.realizedPnlUsdt >= 0 ? '+' : ''}$${finalLedger.stats.realizedPnlUsdt.toFixed(2)}</b>
 🏆 <b>总胜率</b>: <b>${winRate}%</b> (${finalLedger.stats.wins}胜 / ${finalLedger.stats.losses}负)
-📝 <b>今日平仓笔数</b>: ${todayTrades.length} 笔
+📝 <b>今日平仓笔数</b>: ${todayTrades.length} 笔 | <b>今日研判</b>: ${todayDecisions.length} 次
 
 📦 <b>当前持仓 (${finalLedger.positions.length}/${RISK_LIMITS.maxOpenPositions})</b>:
-${posLines.length ? posLines.join('\n') : '<i>当前空仓等待下一个高胜率信号</i>'}`;
+${posLines.length ? posLines.join('\n') : '<i>当前空仓等待下一个高胜率信号</i>'}
+
+🧠 <b>今日 6-Agent 研判</b>:
+${decisionLines.length ? decisionLines.join('\n') : '<i>今日 Layer 0 未唤醒 AI（行情未达筛选阈值）</i>'}`;
 
     const sent = await sendTelegram(summaryMsg);
     if (sent) {
