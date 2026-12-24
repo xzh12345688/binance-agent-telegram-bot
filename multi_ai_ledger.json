@@ -9,8 +9,9 @@
     "losses": 0,
     "realizedPnlUsdt": 0
   },
-  "lastDailySummaryDate": "2026-12-21",
+  "lastDailySummaryDate": "2026-12-24",
   "lastAiAnalyzedAt": {
-    "ZECUSDT": 1797863471854
+    "ZECUSDT": 1797863471854,
+    "ETHUSDT": 1798099023762
   }
 }
