@@ -164,9 +164,9 @@ async function main() {
     }
   }
 
-  // 3. 每天总结一次交易情况并发送到 Telegram（北京时间 20:00 后触发当天汇总）
+  // 3. 每天总结一次交易情况并发送到 Telegram（每天只要日期变化或到了20点且当天未发，必发1次，防止云端调度延迟漏发）
   const finalLedger = loadMultiLedger();
-  const shouldSendDaily = forceSummary || (hour >= 20 && finalLedger.lastDailySummaryDate !== dateStr);
+  const shouldSendDaily = forceSummary || (finalLedger.lastDailySummaryDate !== dateStr && hour >= 8);
 
   if (shouldSendDaily) {
     const unrealizedTotal = finalLedger.positions.reduce((s, p) => s + (p.unrealizedPnlUsdt || 0), 0);

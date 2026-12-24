@@ -47,33 +47,88 @@ export function saveMultiLedger(data) {
   fs.writeFileSync(MULTI_LEDGER_PATH, JSON.stringify(data, null, 2) + '\n', 'utf-8');
 }
 
-// Layer 0: 确定性量化 + 聪明钱数据引擎 ($0 成本，币安现货 + U本位合约 + 大户多空比)
+// Layer 0: 确定性量化 + 聪明钱数据引擎 ($0 成本，兼容海外云端 IP 与本地网络)
 export async function fetchBinanceSpotAndFuturesData(symbol = 'BTCUSDT') {
-  const [spotTicker, spotKlines, premiumIdx, openInterest, topPosRes, takerRes] = await Promise.all([
-    fetch(`https://api.binance.com/api/v3/ticker/24hr?symbol=${symbol}`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()),
-    fetch(`https://api.binance.com/api/v3/klines?symbol=${symbol}&interval=15m&limit=20`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()),
-    fetch(`https://fapi.binance.com/fapi/v1/premiumIndex?symbol=${symbol}`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()),
-    fetch(`https://fapi.binance.com/fapi/v1/openInterest?symbol=${symbol}`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()),
-    fetch(`https://fapi.binance.com/futures/data/topLongShortPositionRatio?symbol=${symbol}&period=15m&limit=3`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()).catch(() => []),
-    fetch(`https://fapi.binance.com/futures/data/takerlongshortRatio?symbol=${symbol}&period=15m&limit=3`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()).catch(() => [])
-  ]);
+  // 1. 现货行情：优先使用无地区限制的 Binance 官方行情节点 data-api.binance.vision，备用 api.binance.com
+  let spotTicker = null;
+  let spotKlines = null;
+  for (const base of ['https://data-api.binance.vision', 'https://api.binance.com']) {
+    try {
+      const [tRes, kRes] = await Promise.all([
+        fetch(`${base}/api/v3/ticker/24hr?symbol=${symbol}`, { signal: AbortSignal.timeout(5000) }),
+        fetch(`${base}/api/v3/klines?symbol=${symbol}&interval=15m&limit=20`, { signal: AbortSignal.timeout(5000) })
+      ]);
+      const tJson = await tRes.json();
+      const kJson = await kRes.json();
+      if (tJson?.lastPrice && Array.isArray(kJson) && kJson.length >= 2) {
+        spotTicker = tJson;
+        spotKlines = kJson;
+        break;
+      }
+    } catch (_) {}
+  }
+
+  if (!spotTicker || !spotKlines) {
+    throw new Error(`无法获取 ${symbol} 现货行情（可能受节点网络限制）`);
+  }
 
   const spotPrice = parseFloat(spotTicker.lastPrice);
-  const markPrice = parseFloat(premiumIdx.markPrice || spotPrice);
-  const fundingRate = parseFloat(premiumIdx.lastFundingRate || 0);
-  const oi = parseFloat(openInterest.openInterest || 0);
-  const closes = Array.isArray(spotKlines) ? spotKlines.map(k => parseFloat(k[4])) : [spotPrice];
+  const closes = spotKlines.map(k => parseFloat(k[4]));
   const ma20 = closes.reduce((a, b) => a + b, 0) / closes.length;
   const devMa20Pct = ((spotPrice - ma20) / ma20) * 100;
+
+  // 2. 合约费率、OI 与聪明钱大户多空比：优先 fapi.binance.com，若被美区 IP 拦截则自动切换 OKX 全球公开合约接口
+  let markPrice = spotPrice;
+  let fundingRate = 0;
+  let oi = 0;
+  let smartMoneyLongShortRatio = 1.0;
+  let smartMoneyLongAccountPct = 50;
+  let takerBuySellRatio = 1.0;
+
+  let binanceFuturesOk = false;
+  try {
+    const [premiumIdx, openInterest, topPosRes, takerRes] = await Promise.all([
+      fetch(`https://fapi.binance.com/fapi/v1/premiumIndex?symbol=${symbol}`, { signal: AbortSignal.timeout(4000) }).then(r => r.json()),
+      fetch(`https://fapi.binance.com/fapi/v1/openInterest?symbol=${symbol}`, { signal: AbortSignal.timeout(4000) }).then(r => r.json()),
+      fetch(`https://fapi.binance.com/futures/data/topLongShortPositionRatio?symbol=${symbol}&period=15m&limit=3`, { signal: AbortSignal.timeout(4000) }).then(r => r.json()).catch(() => []),
+      fetch(`https://fapi.binance.com/futures/data/takerlongshortRatio?symbol=${symbol}&period=15m&limit=3`, { signal: AbortSignal.timeout(4000) }).then(r => r.json()).catch(() => [])
+    ]);
+    if (premiumIdx?.markPrice) {
+      binanceFuturesOk = true;
+      markPrice = parseFloat(premiumIdx.markPrice);
+      fundingRate = parseFloat(premiumIdx.lastFundingRate || 0);
+      oi = parseFloat(openInterest?.openInterest || 0);
+      const latestTopPos = Array.isArray(topPosRes) && topPosRes.length > 0 ? topPosRes[topPosRes.length - 1] : null;
+      if (latestTopPos) {
+        smartMoneyLongShortRatio = parseFloat(latestTopPos.longShortRatio);
+        smartMoneyLongAccountPct = parseFloat(latestTopPos.longAccount) * 100;
+      }
+      const latestTaker = Array.isArray(takerRes) && takerRes.length > 0 ? takerRes[takerRes.length - 1] : null;
+      if (latestTaker) {
+        takerBuySellRatio = parseFloat(latestTaker.buySellRatio);
+      }
+    }
+  } catch (_) {}
+
+  if (!binanceFuturesOk) {
+    const baseCoin = symbol.replace('USDT', '');
+    const instId = `${baseCoin}-USDT-SWAP`;
+    try {
+      const [frRes, oiRes, lsRes] = await Promise.all([
+        fetch(`https://www.okx.com/api/v5/public/funding-rate?instId=${instId}`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()),
+        fetch(`https://www.okx.com/api/v5/public/open-interest?instId=${instId}`, { signal: AbortSignal.timeout(5000) }).then(r => r.json()),
+        fetch(`https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio?ccy=${baseCoin}&period=15m`, { signal: AbortSignal.timeout(5000) }).then(r => r.json())
+      ]);
+      if (frRes?.data?.[0]?.fundingRate) fundingRate = parseFloat(frRes.data[0].fundingRate);
+      if (oiRes?.data?.[0]?.oiCcy) oi = parseFloat(oiRes.data[0].oiCcy);
+      if (lsRes?.data?.[0]?.[1]) {
+        smartMoneyLongShortRatio = parseFloat(lsRes.data[0][1]);
+        smartMoneyLongAccountPct = (smartMoneyLongShortRatio / (1 + smartMoneyLongShortRatio)) * 100;
+      }
+    } catch (_) {}
+  }
+
   const basisPct = ((markPrice - spotPrice) / spotPrice) * 100;
-
-  // 聪明钱指标：币安大户持仓多空比 & 主动买卖量比
-  const latestTopPos = Array.isArray(topPosRes) && topPosRes.length > 0 ? topPosRes[topPosRes.length - 1] : null;
-  const smartMoneyLongShortRatio = latestTopPos ? parseFloat(latestTopPos.longShortRatio) : 1.0;
-  const smartMoneyLongAccountPct = latestTopPos ? parseFloat(latestTopPos.longAccount) * 100 : 50;
-
-  const latestTaker = Array.isArray(takerRes) && takerRes.length > 0 ? takerRes[takerRes.length - 1] : null;
-  const takerBuySellRatio = latestTaker ? parseFloat(latestTaker.buySellRatio) : 1.0;
 
   return {
     symbol,
