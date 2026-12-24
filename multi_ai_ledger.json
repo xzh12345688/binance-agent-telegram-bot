@@ -12,8 +12,35 @@
   "lastDailySummaryDate": "2026-12-24",
   "lastAiAnalyzedAt": {
     "ZECUSDT": 1797863471854,
-    "ETHUSDT": 1798099023762
+    "ETHUSDT": 1798099023762,
+    "BTCUSDT": 1798125154445
   },
-  "lastDecisions": {},
-  "recentDecisions": []
+  "lastDecisions": {
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "价格短线偏离MA20达2.73%面临回调压力，大户多空比平衡且追高动能不足，建议暂持币观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-24T15:12:34.445Z"
+    }
+  },
+  "recentDecisions": [
+    {
+      "symbol": "BTCUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "价格短线偏离MA20达2.73%面临回调压力，大户多空比平衡且追高动能不足，建议暂持币观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-24T15:12:34.445Z"
+    }
+  ]
 }
