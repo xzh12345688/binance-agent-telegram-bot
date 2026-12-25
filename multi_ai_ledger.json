@@ -14,8 +14,9 @@
     "ZECUSDT": 1798159443795,
     "ETHUSDT": 1798099023762,
     "BTCUSDT": 1798125154445,
-    "ENAUSDT": 1798144822199,
-    "ARUSDT": 1798144857876
+    "ENAUSDT": 1798209683854,
+    "ARUSDT": 1798144857876,
+    "AAVEUSDT": 1798209645107
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -35,12 +36,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空力量极致均衡，大户多空比为1，且成交清淡，缺乏明确方向指引，建议观望等待变盘。",
+      "confidence": 50,
+      "reason": "多空力量绝对均衡，成交量萎缩且大户观望，缺乏明确方向指引，暂无操作价值。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-24T20:40:22.198Z"
+      "at": "2026-12-25T14:41:23.854Z"
     },
     "ARUSDT": {
       "symbol": "ARUSDT",
@@ -65,9 +66,49 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-25T00:44:03.794Z"
+    },
+    "AAVEUSDT": {
+      "symbol": "AAVEUSDT",
+      "marketType": "SPOT",
+      "action": "LONG",
+      "leverage": 1,
+      "confidence": 65,
+      "reason": "价格跌破MA20达2.9%且资金费率微负，多空胶着下轻仓捕捉均值回归反弹。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-25T14:40:45.107Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ENAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量绝对均衡，成交量萎缩且大户观望，缺乏明确方向指引，暂无操作价值。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-25T14:41:23.854Z"
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "marketType": "SPOT",
+      "action": "LONG",
+      "leverage": 1,
+      "confidence": 65,
+      "reason": "价格跌破MA20达2.9%且资金费率微负，多空胶着下轻仓捕捉均值回归反弹。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-25T14:40:45.107Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "NONE",
