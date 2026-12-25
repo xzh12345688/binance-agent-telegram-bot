@@ -14,7 +14,7 @@
     "ZECUSDT": 1798159443795,
     "ETHUSDT": 1798099023762,
     "BTCUSDT": 1798125154445,
-    "ENAUSDT": 1798209683854,
+    "ENAUSDT": 1798229567894,
     "ARUSDT": 1798144857876,
     "AAVEUSDT": 1798209645107
   },
@@ -37,11 +37,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空力量绝对均衡，成交量萎缩且大户观望，缺乏明确方向指引，暂无操作价值。",
+      "reason": "多空力量绝对均衡，成交量清淡且缺乏增量资金，短期维持窄幅震荡，暂无明确交易机会。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-25T14:41:23.854Z"
+      "at": "2026-12-25T20:12:47.894Z"
     },
     "ARUSDT": {
       "symbol": "ARUSDT",
@@ -83,6 +83,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ENAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量绝对均衡，成交量清淡且缺乏增量资金，短期维持窄幅震荡，暂无明确交易机会。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-25T20:12:47.894Z"
+    },
     {
       "symbol": "ENAUSDT",
       "marketType": "NONE",
