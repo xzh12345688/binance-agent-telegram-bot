@@ -9,9 +9,9 @@
     "losses": 0,
     "realizedPnlUsdt": 0
   },
-  "lastDailySummaryDate": "2026-12-24",
+  "lastDailySummaryDate": "2026-12-25",
   "lastAiAnalyzedAt": {
-    "ZECUSDT": 1797863471854,
+    "ZECUSDT": 1798159443795,
     "ETHUSDT": 1798099023762,
     "BTCUSDT": 1798125154445,
     "ENAUSDT": 1798144822199,
@@ -53,9 +53,33 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-24T20:40:57.876Z"
+    },
+    "ZECUSDT": {
+      "symbol": "ZECUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "涨幅过大且偏离均线，短线回调风险较高，多空观望为宜。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-25T00:44:03.794Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ZECUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "涨幅过大且偏离均线，短线回调风险较高，多空观望为宜。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-25T00:44:03.794Z"
+    },
     {
       "symbol": "ARUSDT",
       "marketType": "NONE",
