@@ -38,12 +38,12 @@
     "ENAUSDT": 1798314042949,
     "ARUSDT": 1798320651050,
     "AAVEUSDT": 1798320047902,
-    "TAOUSDT": 1798317640299,
+    "TAOUSDT": 1798321838935,
     "UNIUSDT": 1798318244263,
     "INJUSDT": 1798305842454,
     "LTCUSDT": 1798317674553,
     "HYPEUSDT": 1798321238211,
-    "VVVUSDT": 1798313500176
+    "VVVUSDT": 1798321871788
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -111,12 +111,12 @@
       "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "TAOUSDT短线放量上涨但已偏离均线约3%，且大户多空比持平、追高动能存疑，观望为宜。",
+      "confidence": 50,
+      "reason": "多空分歧明显且成交量偏低，聪明钱持仓均衡，缺乏方向性爆发动能，建议观望等待。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T20:40:40.298Z"
+      "at": "2026-12-26T21:50:38.934Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -172,14 +172,38 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "成交清淡，多空持仓比均衡，价格略低于MA20短均，缺乏明确方向，建议观望。",
+      "reason": "多空分歧明显，价格受压于MA20且大户持仓均衡，短线缺乏爆发动能，建议观望等待。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T19:31:40.176Z"
+      "at": "2026-12-26T21:51:11.787Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "VVVUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧明显，价格受压于MA20且大户持仓均衡，短线缺乏爆发动能，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T21:51:11.787Z"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显且成交量偏低，聪明钱持仓均衡，缺乏方向性爆发动能，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T21:50:38.934Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "NONE",
