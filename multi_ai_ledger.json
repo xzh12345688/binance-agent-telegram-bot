@@ -13,7 +13,9 @@
       "tpPct": 1.8,
       "slPct": -0.9,
       "reason": "大户多头占优且主动买盘强劲，价格稳居MA20上方，短线动能充沛，顺势轻仓做多。",
-      "openedAt": "2026-12-26T17:31:03.299Z"
+      "openedAt": "2026-12-26T17:31:03.299Z",
+      "lastPrice": 70.07,
+      "unrealizedPnlUsdt": -0.3848346636260123
     }
   ],
   "history": [],
@@ -25,7 +27,7 @@
   },
   "lastDailySummaryDate": "2026-12-26",
   "lastAiAnalyzedAt": {
-    "ZECUSDT": 1798159443795,
+    "ZECUSDT": 1798306848580,
     "ETHUSDT": 1798099023762,
     "BTCUSDT": 1798125154445,
     "ENAUSDT": 1798243256302,
@@ -79,12 +81,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "涨幅过大且偏离均线，短线回调风险较高，多空观望为宜。",
+      "confidence": 30,
+      "reason": "期现基差归零，资金费率中性，大户多空比为1，各项指标极度均衡，缺乏单边驱动，建议观望等待变盘。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-25T00:44:03.794Z"
+      "at": "2026-12-26T17:40:48.579Z"
     },
     "AAVEUSDT": {
       "symbol": "AAVEUSDT",
@@ -162,6 +164,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ZECUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 30,
+      "reason": "期现基差归零，资金费率中性，大户多空比为1，各项指标极度均衡，缺乏单边驱动，建议观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T17:40:48.579Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "FUTURES",
