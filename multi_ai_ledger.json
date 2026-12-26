@@ -1,7 +1,21 @@
 {
   "initialBalanceUsdt": 1000,
-  "cashUsdt": 1000,
-  "positions": [],
+  "cashUsdt": 850,
+  "positions": [
+    {
+      "symbol": "HYPEUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "marginUsd": 150,
+      "notionalUsd": 300,
+      "entryPrice": 70.16,
+      "tpPct": 1.8,
+      "slPct": -0.9,
+      "reason": "大户多头占优且主动买盘强劲，价格稳居MA20上方，短线动能充沛，顺势轻仓做多。",
+      "openedAt": "2026-12-26T17:31:03.299Z"
+    }
+  ],
   "history": [],
   "stats": {
     "totalTrades": 0,
@@ -20,7 +34,8 @@
     "TAOUSDT": 1798260910044,
     "UNIUSDT": 1798304122095,
     "INJUSDT": 1798305842454,
-    "LTCUSDT": 1798284110298
+    "LTCUSDT": 1798284110298,
+    "HYPEUSDT": 1798306263300
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -132,9 +147,33 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T11:21:50.298Z"
+    },
+    "HYPEUSDT": {
+      "symbol": "HYPEUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 75,
+      "reason": "大户多头占优且主动买盘强劲，价格稳居MA20上方，短线动能充沛，顺势轻仓做多。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
+      "at": "2026-12-26T17:31:03.299Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "HYPEUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 75,
+      "reason": "大户多头占优且主动买盘强劲，价格稳居MA20上方，短线动能充沛，顺势轻仓做多。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
+      "at": "2026-12-26T17:31:03.299Z"
+    },
     {
       "symbol": "INJUSDT",
       "marketType": "NONE",
