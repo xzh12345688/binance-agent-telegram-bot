@@ -14,8 +14,8 @@
       "slPct": -0.9,
       "reason": "大户多头占优且主动买盘强劲，价格稳居MA20上方，短线动能充沛，顺势轻仓做多。",
       "openedAt": "2026-12-26T17:31:03.299Z",
-      "lastPrice": 70.34,
-      "unrealizedPnlUsdt": 0.7696693272520246
+      "lastPrice": 70.21,
+      "unrealizedPnlUsdt": 0.21379703534776437
     }
   ],
   "history": [],
@@ -29,7 +29,7 @@
   "lastAiAnalyzedAt": {
     "ZECUSDT": 1798306848580,
     "ETHUSDT": 1798099023762,
-    "BTCUSDT": 1798125154445,
+    "BTCUSDT": 1798309253555,
     "ENAUSDT": 1798243256302,
     "ARUSDT": 1798144857876,
     "AAVEUSDT": 1798308646620,
@@ -46,12 +46,12 @@
       "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "价格短线偏离MA20达2.73%面临回调压力，大户多空比平衡且追高动能不足，建议暂持币观望。",
+      "confidence": 45,
+      "reason": "多空分歧显著且成交清淡，大户持仓均衡，缺乏明确方向性动能，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-24T15:12:34.445Z"
+      "at": "2026-12-26T18:20:53.554Z"
     },
     "ENAUSDT": {
       "symbol": "ENAUSDT",
@@ -175,6 +175,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "BTCUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空分歧显著且成交清淡，大户持仓均衡，缺乏明确方向性动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T18:20:53.554Z"
+    },
     {
       "symbol": "UNIUSDT",
       "marketType": "NONE",
