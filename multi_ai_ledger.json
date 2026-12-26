@@ -9,14 +9,15 @@
     "losses": 0,
     "realizedPnlUsdt": 0
   },
-  "lastDailySummaryDate": "2026-12-25",
+  "lastDailySummaryDate": "2026-12-26",
   "lastAiAnalyzedAt": {
     "ZECUSDT": 1798159443795,
     "ETHUSDT": 1798099023762,
     "BTCUSDT": 1798125154445,
-    "ENAUSDT": 1798229567894,
+    "ENAUSDT": 1798243256302,
     "ARUSDT": 1798144857876,
-    "AAVEUSDT": 1798209645107
+    "AAVEUSDT": 1798209645107,
+    "TAOUSDT": 1798243220726
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -37,11 +38,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空力量绝对均衡，成交量清淡且缺乏增量资金，短期维持窄幅震荡，暂无明确交易机会。",
+      "reason": "多空持仓及大户多空比均呈均衡状态，期现基差归零，缺乏明确催化剂，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-25T20:12:47.894Z"
+      "at": "2026-12-26T00:00:56.302Z"
     },
     "ARUSDT": {
       "symbol": "ARUSDT",
@@ -80,9 +81,45 @@
       ],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-25T14:40:45.107Z"
+    },
+    "TAOUSDT": {
+      "symbol": "TAOUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "成交量偏低且资金费率为负，多空持仓均势缺乏动能，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T00:00:20.708Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ENAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空持仓及大户多空比均呈均衡状态，期现基差归零，缺乏明确催化剂，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T00:00:56.302Z"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "成交量偏低且资金费率为负，多空持仓均势缺乏动能，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T00:00:20.708Z"
+    },
     {
       "symbol": "ENAUSDT",
       "marketType": "NONE",
