@@ -30,7 +30,7 @@
     "ZECUSDT": 1798306848580,
     "ETHUSDT": 1798099023762,
     "BTCUSDT": 1798309253555,
-    "ENAUSDT": 1798243256302,
+    "ENAUSDT": 1798314042949,
     "ARUSDT": 1798144857876,
     "AAVEUSDT": 1798308646620,
     "TAOUSDT": 1798313470970,
@@ -59,11 +59,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空持仓及大户多空比均呈均衡状态，期现基差归零，缺乏明确催化剂，建议观望。",
+      "reason": "多空分歧大，期现基差归零且聪明钱观望，缺乏催化剂，建议保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T00:00:56.302Z"
+      "at": "2026-12-26T19:40:42.949Z"
     },
     "ARUSDT": {
       "symbol": "ARUSDT",
@@ -175,6 +175,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ENAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧大，期现基差归零且聪明钱观望，缺乏催化剂，建议保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T19:40:42.949Z"
+    },
     {
       "symbol": "VVVUSDT",
       "marketType": "NONE",
