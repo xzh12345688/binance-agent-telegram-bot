@@ -14,8 +14,8 @@
       "slPct": -0.9,
       "reason": "大户多头占优且主动买盘强劲，价格稳居MA20上方，短线动能充沛，顺势轻仓做多。",
       "openedAt": "2026-12-26T17:31:03.299Z",
-      "lastPrice": 70.07,
-      "unrealizedPnlUsdt": -0.3848346636260123
+      "lastPrice": 69.97,
+      "unrealizedPnlUsdt": -0.812428734321541
     }
   ],
   "history": [],
@@ -37,7 +37,8 @@
     "UNIUSDT": 1798304122095,
     "INJUSDT": 1798305842454,
     "LTCUSDT": 1798284110298,
-    "HYPEUSDT": 1798306263300
+    "HYPEUSDT": 1798306263300,
+    "VVVUSDT": 1798307444898
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -161,9 +162,33 @@
       "riskNotes": [],
       "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
       "at": "2026-12-26T17:31:03.299Z"
+    },
+    "VVVUSDT": {
+      "symbol": "VVVUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "成交额偏低且大户多空比持平，缺乏增量资金推动，维持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T17:50:44.897Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "VVVUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "成交额偏低且大户多空比持平，缺乏增量资金推动，维持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T17:50:44.897Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "NONE",
