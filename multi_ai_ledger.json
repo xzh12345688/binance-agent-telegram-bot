@@ -17,7 +17,8 @@
     "ENAUSDT": 1798243256302,
     "ARUSDT": 1798144857876,
     "AAVEUSDT": 1798209645107,
-    "TAOUSDT": 1798243220726
+    "TAOUSDT": 1798260910044,
+    "UNIUSDT": 1798260946164
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -87,15 +88,51 @@
       "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "成交量偏低且资金费率为负，多空持仓均势缺乏动能，暂保持观望。",
+      "confidence": 50,
+      "reason": "多空分歧明显，价格虽偏离短均线但成交量与持仓未见异动，建议观望等待方向明确。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T00:00:20.708Z"
+      "at": "2026-12-26T04:55:10.044Z"
+    },
+    "UNIUSDT": {
+      "symbol": "UNIUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显且大户无明显倾向，成交量低迷，缺乏方向性突破动能，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T04:55:46.164Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "UNIUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显且大户无明显倾向，成交量低迷，缺乏方向性突破动能，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T04:55:46.164Z"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显，价格虽偏离短均线但成交量与持仓未见异动，建议观望等待方向明确。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T04:55:10.044Z"
+    },
     {
       "symbol": "ENAUSDT",
       "marketType": "NONE",
