@@ -43,7 +43,8 @@
     "INJUSDT": 1798305842454,
     "LTCUSDT": 1798317674553,
     "HYPEUSDT": 1798321238211,
-    "VVVUSDT": 1798321871788
+    "VVVUSDT": 1798321871788,
+    "NEARUSDT": 1798323037580
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -177,9 +178,33 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T21:51:11.787Z"
+    },
+    "NEARUSDT": {
+      "symbol": "NEARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空博弈陷入僵局，大户持仓持平且主动买卖比均衡，缺乏趋势性爆发动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T22:10:37.579Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "NEARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空博弈陷入僵局，大户持仓持平且主动买卖比均衡，缺乏趋势性爆发动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T22:10:37.579Z"
+    },
     {
       "symbol": "VVVUSDT",
       "marketType": "NONE",
