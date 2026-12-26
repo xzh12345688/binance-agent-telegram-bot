@@ -19,7 +19,7 @@
     "AAVEUSDT": 1798209645107,
     "TAOUSDT": 1798260910044,
     "UNIUSDT": 1798304122095,
-    "INJUSDT": 1798284081628,
+    "INJUSDT": 1798305842454,
     "LTCUSDT": 1798284110298
   },
   "lastDecisions": {
@@ -115,11 +115,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空力量均衡，价格跌破短均线且成交量疲软，缺乏明确上涨动能，建议暂时观望。",
+      "reason": "成交量低迷且多空力量均衡，缺乏明确催化剂，维持观望等待变盘。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T11:21:21.627Z"
+      "at": "2026-12-26T17:24:02.453Z"
     },
     "LTCUSDT": {
       "symbol": "LTCUSDT",
@@ -135,6 +135,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "INJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "成交量低迷且多空力量均衡，缺乏明确催化剂，维持观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T17:24:02.453Z"
+    },
     {
       "symbol": "UNIUSDT",
       "marketType": "SPOT",
