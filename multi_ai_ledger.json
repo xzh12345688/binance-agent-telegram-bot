@@ -14,8 +14,8 @@
       "slPct": -0.9,
       "reason": "大户多头占优且主动买盘强劲，价格稳居MA20上方，短线动能充沛，顺势轻仓做多。",
       "openedAt": "2026-12-26T17:31:03.299Z",
-      "lastPrice": 70,
-      "unrealizedPnlUsdt": -0.6841505131128703
+      "lastPrice": 69.92,
+      "unrealizedPnlUsdt": -1.0262257696693053
     }
   ],
   "history": [],
@@ -34,7 +34,7 @@
     "ARUSDT": 1798144857876,
     "AAVEUSDT": 1798308646620,
     "TAOUSDT": 1798309852412,
-    "UNIUSDT": 1798308689274,
+    "UNIUSDT": 1798312845885,
     "INJUSDT": 1798305842454,
     "LTCUSDT": 1798284110298,
     "HYPEUSDT": 1798306263300,
@@ -118,12 +118,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空持仓与Taker比率极致平衡，缺乏明确方向驱动，建议保持观望。",
+      "confidence": 45,
+      "reason": "多空分歧明显，大户多空比平衡且成交额偏低，缺乏突破动能，建议暂时观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T18:11:29.273Z"
+      "at": "2026-12-26T19:20:45.885Z"
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -175,6 +175,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "UNIUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空分歧明显，大户多空比平衡且成交额偏低，缺乏突破动能，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T19:20:45.885Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "SPOT",
