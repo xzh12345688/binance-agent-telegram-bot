@@ -38,7 +38,7 @@
     "ENAUSDT": 1798326062308,
     "ARUSDT": 1798320651050,
     "AAVEUSDT": 1798320047902,
-    "TAOUSDT": 1798321838935,
+    "TAOUSDT": 1798326644030,
     "UNIUSDT": 1798325438914,
     "INJUSDT": 1798305842454,
     "LTCUSDT": 1798317674553,
@@ -112,12 +112,12 @@
       "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显且成交量偏低，聪明钱持仓均衡，缺乏方向性爆发动能，建议观望等待。",
+      "confidence": 60,
+      "reason": "大涨超8%后多空分歧加剧，主力观望情绪浓厚且Taker比均衡，暂无明确方向，建议持币观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T21:50:38.934Z"
+      "at": "2026-12-26T23:10:44.029Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -193,6 +193,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "大涨超8%后多空分歧加剧，主力观望情绪浓厚且Taker比均衡，暂无明确方向，建议持币观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T23:10:44.029Z"
+    },
     {
       "symbol": "ENAUSDT",
       "marketType": "NONE",
