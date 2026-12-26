@@ -18,7 +18,9 @@
     "ARUSDT": 1798144857876,
     "AAVEUSDT": 1798209645107,
     "TAOUSDT": 1798260910044,
-    "UNIUSDT": 1798260946164
+    "UNIUSDT": 1798260946164,
+    "INJUSDT": 1798284081628,
+    "LTCUSDT": 1798284110298
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -106,9 +108,57 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T04:55:46.164Z"
+    },
+    "INJUSDT": {
+      "symbol": "INJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量均衡，价格跌破短均线且成交量疲软，缺乏明确上涨动能，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T11:21:21.627Z"
+    },
+    "LTCUSDT": {
+      "symbol": "LTCUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "期现基差为零且多空力量极致均衡，聪明钱持观望态度，缺乏增量资金，建议保持观望等待突破方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T11:21:50.298Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "LTCUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "期现基差为零且多空力量极致均衡，聪明钱持观望态度，缺乏增量资金，建议保持观望等待突破方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T11:21:50.298Z"
+    },
+    {
+      "symbol": "INJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量均衡，价格跌破短均线且成交量疲软，缺乏明确上涨动能，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T11:21:21.627Z"
+    },
     {
       "symbol": "UNIUSDT",
       "marketType": "NONE",
