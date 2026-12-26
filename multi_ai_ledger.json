@@ -14,8 +14,8 @@
       "slPct": -0.9,
       "reason": "大户多头占优且主动买盘强劲，价格稳居MA20上方，短线动能充沛，顺势轻仓做多。",
       "openedAt": "2026-12-26T17:31:03.299Z",
-      "lastPrice": 69.75,
-      "unrealizedPnlUsdt": -1.753135689851753
+      "lastPrice": 69.68,
+      "unrealizedPnlUsdt": -2.0524515393386107
     }
   ],
   "history": [],
@@ -32,7 +32,7 @@
     "BTCUSDT": 1798309253555,
     "ENAUSDT": 1798314042949,
     "ARUSDT": 1798144857876,
-    "AAVEUSDT": 1798308646620,
+    "AAVEUSDT": 1798320047902,
     "TAOUSDT": 1798317640299,
     "UNIUSDT": 1798318244263,
     "INJUSDT": 1798305842454,
@@ -94,12 +94,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "成交量低迷且多空持仓均衡，缺乏明确方向驱动，建议保持观望。",
+      "confidence": 50,
+      "reason": "多空力量极度均衡，成交清淡无明显动能，资金费率微负，建议观望等待变盘方向。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T18:10:46.620Z"
+      "at": "2026-12-26T21:20:47.901Z"
     },
     "TAOUSDT": {
       "symbol": "TAOUSDT",
@@ -175,6 +175,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "AAVEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量极度均衡，成交清淡无明显动能，资金费率微负，建议观望等待变盘方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-26T21:20:47.901Z"
+    },
     {
       "symbol": "UNIUSDT",
       "marketType": "SPOT",
