@@ -39,7 +39,7 @@
     "ARUSDT": 1798338041944,
     "AAVEUSDT": 1798329666947,
     "TAOUSDT": 1798339869889,
-    "UNIUSDT": 1798329494188,
+    "UNIUSDT": 1798340452632,
     "INJUSDT": 1798337444518,
     "LTCUSDT": 1798337475117,
     "HYPEUSDT": 1798321238211,
@@ -125,11 +125,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "多空力量高度均衡且成交量偏低，缺乏增量资金推动，暂无明确方向，选择观望。",
+      "reason": "多空持仓及Taker比率均呈1:00绝对平衡，缺乏趋势指引，建议观望等待方向明确。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T23:58:14.188Z"
+      "at": "2026-12-27T03:00:52.632Z"
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -193,6 +193,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "UNIUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空持仓及Taker比率均呈1:00绝对平衡，缺乏趋势指引，建议观望等待方向明确。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T03:00:52.632Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "NONE",
@@ -660,18 +672,6 @@
       "riskNotes": [],
       "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
       "at": "2026-12-26T17:31:03.299Z"
-    },
-    {
-      "symbol": "INJUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "成交量低迷且多空力量均衡，缺乏明确催化剂，维持观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T17:24:02.453Z"
     }
   ]
 }
