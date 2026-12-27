@@ -43,7 +43,7 @@
     "INJUSDT": 1798360248866,
     "LTCUSDT": 1798360277824,
     "HYPEUSDT": 1798351853575,
-    "VVVUSDT": 1798345875629,
+    "VVVUSDT": 1798364463984,
     "NEARUSDT": 1798338070415,
     "LINKUSDT": 1798362052265
   },
@@ -175,12 +175,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "成交量极低且多空均衡，缺乏突破动能，建议持币观望。",
+      "confidence": 40,
+      "reason": "成交额低迷且聪明钱持仓均衡，缺乏方向性爆发动能，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T04:31:15.573Z"
+      "at": "2026-12-27T09:41:03.983Z"
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "VVVUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "成交额低迷且聪明钱持仓均衡，缺乏方向性爆发动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T09:41:03.983Z"
+    },
     {
       "symbol": "LINKUSDT",
       "marketType": "SPOT",
@@ -689,18 +701,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T23:58:14.188Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "大涨超8%后多空分歧加剧，主力观望情绪浓厚且Taker比均衡，暂无明确方向，建议持币观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T23:10:44.029Z"
     }
   ]
 }
