@@ -151,7 +151,15 @@ async function main() {
 
         if (!isTriggered) continue;
 
-        // 综合异动可能性评分：均线偏离度 + 聪明钱大户多空失衡度 + 资金费率异常度
+        // 防追高过滤：若现价已大幅高于 MA20 (+1.2%以上) 且大户并非明显看空，跳过避免高位接盘
+        const isOverextendedHigh = snap.devMa20Pct > RISK_LIMITS.maxChaseLongPct && snap.smartMoneyLongShortRatio >= 0.85;
+        const isOverextendedLow = snap.devMa20Pct < RISK_LIMITS.maxChaseShortPct && snap.smartMoneyLongShortRatio <= 1.25;
+        if (isOverextendedHigh || isOverextendedLow) {
+          console.log(`🛡️ [${sym}] 触发防追高/追空过滤 (MA20偏离 ${snap.devMa20Pct.toFixed(2)}%)，跳过`);
+          continue;
+        }
+
+        // 综合异动可能性评分：优先处于健康启动/回踩区间的异动标的
         const score =
           Math.abs(snap.devMa20Pct) +
           Math.abs(snap.smartMoneyLongShortRatio - 1) * 1.5 +

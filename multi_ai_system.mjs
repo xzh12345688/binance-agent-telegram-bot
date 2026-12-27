@@ -20,7 +20,9 @@ export const RISK_LIMITS = {
   maxFundingRateAbs: 0.001,     // 资金费率绝对值超过 0.1% 禁止同向追单
   defaultTpPct: 1.8,            // 目标止盈 +1.8% (盈亏比 2:1)
   defaultSlPct: -0.9,           // 目标止损 -0.9%
-  minConfidence: 70             // 主AI最低开仓置信度
+  minConfidence: 70,            // 主AI最低开仓置信度
+  maxChaseLongPct: 1.2,         // 防追高：高于 MA20 超过 +1.2% 禁止做多
+  maxChaseShortPct: -1.2        // 防追空：低于 MA20 超过 -1.2% 禁止做空
 };
 
 export function loadMultiLedger() {
@@ -366,6 +368,14 @@ ${marketContext}
     if (decision.action === 'SHORT' && data.fundingRate < -RISK_LIMITS.maxFundingRateAbs) {
       riskCheck.passed = false;
       riskCheck.notes.push(`负费率过深(${(data.fundingRate * 100).toFixed(3)}%)，一票否决追空`);
+    }
+    if (decision.action === 'LONG' && data.devMa20Pct > RISK_LIMITS.maxChaseLongPct) {
+      riskCheck.passed = false;
+      riskCheck.notes.push(`防追高拦截: 现价已高于MA20 +${data.devMa20Pct.toFixed(2)}% (上限 +${RISK_LIMITS.maxChaseLongPct}%)`);
+    }
+    if (decision.action === 'SHORT' && data.devMa20Pct < RISK_LIMITS.maxChaseShortPct) {
+      riskCheck.passed = false;
+      riskCheck.notes.push(`防追空拦截: 现价已低于MA20 ${data.devMa20Pct.toFixed(2)}% (下限 ${RISK_LIMITS.maxChaseShortPct}%)`);
     }
   }
 
