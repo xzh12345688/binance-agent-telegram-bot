@@ -35,8 +35,8 @@
     "ZECUSDT": 1798348846017,
     "ETHUSDT": 1798099023762,
     "BTCUSDT": 1798309253555,
-    "ENAUSDT": 1798339841161,
-    "ARUSDT": 1798338041944,
+    "ENAUSDT": 1798350070836,
+    "ARUSDT": 1798350037060,
     "AAVEUSDT": 1798329666947,
     "TAOUSDT": 1798347672955,
     "UNIUSDT": 1798347042032,
@@ -64,24 +64,24 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "多空持仓均衡，聪明钱观望，期现基差归零且无明显动能，建议暂时观望等待方向明确。",
+      "confidence": 50,
+      "reason": "多空分歧明显，成交额偏低且多空比均衡，缺乏方向性突破动能，建议暂观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T02:50:41.158Z"
+      "at": "2026-12-27T05:41:10.836Z"
     },
     "ARUSDT": {
       "symbol": "ARUSDT",
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "成交量低迷且跌破MA20，多空力量均衡缺乏方向，建议观望。",
+      "confidence": 30,
+      "reason": "成交量低迷且多空极度均衡，缺乏明确方向与上行催化剂，建议保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T02:20:41.943Z"
+      "at": "2026-12-27T05:40:37.060Z"
     },
     "ZECUSDT": {
       "symbol": "ZECUSDT",
@@ -193,6 +193,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ENAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显，成交额偏低且多空比均衡，缺乏方向性突破动能，建议暂观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T05:41:10.836Z"
+    },
+    {
+      "symbol": "ARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 30,
+      "reason": "成交量低迷且多空极度均衡，缺乏明确方向与上行催化剂，建议保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T05:40:37.060Z"
+    },
     {
       "symbol": "INJUSDT",
       "marketType": "SPOT",
@@ -648,30 +672,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T20:41:14.552Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "TAOUSDT短线放量上涨但已偏离均线约3%，且大户多空比持平、追高动能存疑，观望为宜。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T20:40:40.298Z"
-    },
-    {
-      "symbol": "ENAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧大，期现基差归零且聪明钱观望，缺乏催化剂，建议保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T19:40:42.949Z"
     }
   ]
 }
