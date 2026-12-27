@@ -30,14 +30,14 @@
     "losses": 1,
     "realizedPnlUsdt": -3.292474344355741
   },
-  "lastDailySummaryDate": "2026-12-26",
+  "lastDailySummaryDate": "2026-12-27",
   "lastAiAnalyzedAt": {
     "ZECUSDT": 1798320681244,
     "ETHUSDT": 1798099023762,
     "BTCUSDT": 1798309253555,
     "ENAUSDT": 1798326062308,
     "ARUSDT": 1798320651050,
-    "AAVEUSDT": 1798320047902,
+    "AAVEUSDT": 1798329666947,
     "TAOUSDT": 1798326644030,
     "UNIUSDT": 1798329494188,
     "INJUSDT": 1798305842454,
@@ -100,12 +100,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量极度均衡，成交清淡无明显动能，资金费率微负，建议观望等待变盘方向。",
+      "confidence": 40,
+      "reason": "多空极度均衡，基差归零且成交量低迷，缺乏增量资金，盘面胶着等待方向选择，暂不操作。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T21:20:47.901Z"
+      "at": "2026-12-27T00:01:06.947Z"
     },
     "TAOUSDT": {
       "symbol": "TAOUSDT",
@@ -193,6 +193,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "AAVEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空极度均衡，基差归零且成交量低迷，缺乏增量资金，盘面胶着等待方向选择，暂不操作。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T00:01:06.947Z"
+    },
     {
       "symbol": "NEARUSDT",
       "marketType": "NONE",
@@ -662,18 +674,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-24T20:40:57.876Z"
-    },
-    {
-      "symbol": "ENAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空力量极致均衡，大户多空比为1，且成交清淡，缺乏明确方向指引，建议观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-24T20:40:22.198Z"
     }
   ]
 }
