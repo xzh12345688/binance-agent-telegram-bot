@@ -41,7 +41,7 @@
     "TAOUSDT": 1798365051539,
     "UNIUSDT": 1798366267016,
     "INJUSDT": 1798360248866,
-    "LTCUSDT": 1798365089786,
+    "LTCUSDT": 1798369479048,
     "HYPEUSDT": 1798351853575,
     "VVVUSDT": 1798368640699,
     "NEARUSDT": 1798338070415,
@@ -152,11 +152,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "期现无基差，大户多空均衡且Taker比率中性，缺乏明确方向驱动，建议观望。",
+      "reason": "成交量极低且多空指标均衡，缺乏明确趋势动能，建议观望等待变盘方向。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T09:51:29.786Z"
+      "at": "2026-12-27T11:04:39.047Z"
     },
     "HYPEUSDT": {
       "symbol": "HYPEUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "LTCUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "成交量极低且多空指标均衡，缺乏明确趋势动能，建议观望等待变盘方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T11:04:39.047Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "NONE",
@@ -689,18 +701,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T02:00:53.461Z"
-    },
-    {
-      "symbol": "ENAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空持仓均衡，成交缩量且无明显动能，观望情绪浓厚，暂不适宜开仓。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T01:30:59.797Z"
     }
   ]
 }
