@@ -33,7 +33,7 @@
   "lastDailySummaryDate": "2026-12-27",
   "lastAiAnalyzedAt": {
     "ZECUSDT": 1798348846017,
-    "ETHUSDT": 1798099023762,
+    "ETHUSDT": 1798360847059,
     "BTCUSDT": 1798359648138,
     "ENAUSDT": 1798350070836,
     "ARUSDT": 1798350037060,
@@ -192,9 +192,33 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T02:21:10.415Z"
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空多项指标均衡，大户持仓持平且无明显主动成交动能，建议观望等待方向明确。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T08:40:47.058Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ETHUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空多项指标均衡，大户持仓持平且无明显主动成交动能，建议观望等待方向明确。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T08:40:47.058Z"
+    },
     {
       "symbol": "LTCUSDT",
       "marketType": "NONE",
@@ -664,18 +688,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T22:50:38.914Z"
-    },
-    {
-      "symbol": "NEARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空博弈陷入僵局，大户持仓持平且主动买卖比均衡，缺乏趋势性爆发动能，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T22:10:37.579Z"
     }
   ]
 }
