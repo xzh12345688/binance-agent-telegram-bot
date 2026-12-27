@@ -44,7 +44,7 @@
     "LTCUSDT": 1798381857713,
     "HYPEUSDT": 1798386076665,
     "VVVUSDT": 1798380671222,
-    "NEARUSDT": 1798382472740,
+    "NEARUSDT": 1798386646673,
     "LINKUSDT": 1798362052265
   },
   "lastDecisions": {
@@ -187,12 +187,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空均衡且基差归零，成交萎缩缺乏动能，暂无明确方向，建议观望等待变盘。",
+      "confidence": 40,
+      "reason": "现价跌破短期均线且多空力量均衡，大户持仓持平，缺乏明确趋势，建议观望等待。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T14:41:12.739Z"
+      "at": "2026-12-27T15:50:46.672Z"
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "NEARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "现价跌破短期均线且多空力量均衡，大户持仓持平，缺乏明确趋势，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T15:50:46.672Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "NONE",
@@ -691,18 +703,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T08:10:41.297Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "TAO短线居MA20上方但成交量偏低，且大户多空比持平，缺乏增量资金，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T08:00:58.483Z"
     }
   ]
 }
