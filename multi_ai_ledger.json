@@ -32,7 +32,7 @@
   },
   "lastDailySummaryDate": "2026-12-27",
   "lastAiAnalyzedAt": {
-    "ZECUSDT": 1798344638789,
+    "ZECUSDT": 1798348846017,
     "ETHUSDT": 1798099023762,
     "BTCUSDT": 1798309253555,
     "ENAUSDT": 1798339841161,
@@ -89,11 +89,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "多空指标极端均衡，基差归零且成交量平淡，缺乏方向性驱动，暂持币观望。",
+      "reason": "多空博弈均衡且成交量偏低，市场缺乏增量资金驱动，观望为宜。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T04:10:38.789Z"
+      "at": "2026-12-27T05:20:46.016Z"
     },
     "AAVEUSDT": {
       "symbol": "AAVEUSDT",
@@ -193,6 +193,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ZECUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空博弈均衡且成交量偏低，市场缺乏增量资金驱动，观望为宜。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T05:20:46.016Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "NONE",
@@ -660,18 +672,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T19:31:40.176Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 65,
-      "reason": "TAOUSDT短线大涨超11%并偏离MA20达4.41%，面临技术性回调风险，建议暂持币观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T19:31:10.970Z"
     }
   ]
 }
