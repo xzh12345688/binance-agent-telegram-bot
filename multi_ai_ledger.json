@@ -40,8 +40,8 @@
     "AAVEUSDT": 1798359073286,
     "TAOUSDT": 1798358458484,
     "UNIUSDT": 1798359041298,
-    "INJUSDT": 1798349455633,
-    "LTCUSDT": 1798345846337,
+    "INJUSDT": 1798360248866,
+    "LTCUSDT": 1798360277824,
     "HYPEUSDT": 1798351853575,
     "VVVUSDT": 1798345875629,
     "NEARUSDT": 1798338070415
@@ -135,15 +135,15 @@
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
-      "marketType": "SPOT",
+      "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空博弈均衡且成交量低迷，大户多空比持平，缺乏明确单边驱动，建议观望等待。",
+      "confidence": 40,
+      "reason": "成交量低迷且大户多空比持平，缺乏明确方向，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T05:30:55.633Z"
+      "at": "2026-12-27T08:30:48.866Z"
     },
     "LTCUSDT": {
       "symbol": "LTCUSDT",
@@ -151,11 +151,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空力量极致均衡，成交额萎缩且缺乏突破动能，建议暂时观望。",
+      "reason": "多空分歧较大，大户多空比持平且资金费率为负，缺乏明确上攻动能，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T04:30:46.336Z"
+      "at": "2026-12-27T08:31:17.823Z"
     },
     "HYPEUSDT": {
       "symbol": "HYPEUSDT",
@@ -195,6 +195,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "LTCUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧较大，大户多空比持平且资金费率为负，缺乏明确上攻动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T08:31:17.823Z"
+    },
+    {
+      "symbol": "INJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "成交量低迷且大户多空比持平，缺乏明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T08:30:48.866Z"
+    },
     {
       "symbol": "BTCUSDT",
       "marketType": "SPOT",
@@ -652,30 +676,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T22:10:37.579Z"
-    },
-    {
-      "symbol": "VVVUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧明显，价格受压于MA20且大户持仓均衡，短线缺乏爆发动能，建议观望等待。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T21:51:11.787Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显且成交量偏低，聪明钱持仓均衡，缺乏方向性爆发动能，建议观望等待。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T21:50:38.934Z"
     }
   ]
 }
