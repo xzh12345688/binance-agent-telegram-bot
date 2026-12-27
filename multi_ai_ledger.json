@@ -44,7 +44,8 @@
     "LTCUSDT": 1798360277824,
     "HYPEUSDT": 1798351853575,
     "VVVUSDT": 1798345875629,
-    "NEARUSDT": 1798338070415
+    "NEARUSDT": 1798338070415,
+    "LINKUSDT": 1798362052265
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -204,9 +205,33 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T08:40:47.058Z"
+    },
+    "LINKUSDT": {
+      "symbol": "LINKUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "成交量偏低且多空力量均衡，缺乏明确动能，建议观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T09:00:52.265Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "LINKUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "成交量偏低且多空力量均衡，缺乏明确动能，建议观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T09:00:52.265Z"
+    },
     {
       "symbol": "ARUSDT",
       "marketType": "SPOT",
@@ -676,18 +701,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T23:10:44.029Z"
-    },
-    {
-      "symbol": "ENAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 0,
-      "reason": "多空持仓均衡且聪明钱观望，市场处于变盘胶着期，暂无明确方向。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T23:01:02.307Z"
     }
   ]
 }
