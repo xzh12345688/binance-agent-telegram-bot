@@ -35,7 +35,7 @@
     "ZECUSDT": 1798382439600,
     "ETHUSDT": 1798360847059,
     "BTCUSDT": 1798372248895,
-    "ENAUSDT": 1798379441764,
+    "ENAUSDT": 1798384267991,
     "ARUSDT": 1798383064551,
     "AAVEUSDT": 1798371642709,
     "TAOUSDT": 1798377068621,
@@ -68,11 +68,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空持仓均衡且成交额低迷，技术面承压于MA20，缺乏增量资金，短期面临变盘风险，建议观望。",
+      "reason": "市场多空高度均衡，交投低迷缺乏催化剂，期现基差归零，暂无明显方向性优势，维持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T13:50:41.764Z"
+      "at": "2026-12-27T15:11:07.991Z"
     },
     "ARUSDT": {
       "symbol": "ARUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ENAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "市场多空高度均衡，交投低迷缺乏催化剂，期现基差归零，暂无明显方向性优势，维持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T15:11:07.991Z"
+    },
     {
       "symbol": "ARUSDT",
       "marketType": "NONE",
@@ -691,18 +703,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T05:41:10.836Z"
-    },
-    {
-      "symbol": "ARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 30,
-      "reason": "成交量低迷且多空极度均衡，缺乏明确方向与上行催化剂，建议保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T05:40:37.060Z"
     }
   ]
 }
