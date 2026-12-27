@@ -39,7 +39,7 @@
     "ARUSDT": 1798338041944,
     "AAVEUSDT": 1798329666947,
     "TAOUSDT": 1798344055489,
-    "UNIUSDT": 1798340452632,
+    "UNIUSDT": 1798347042032,
     "INJUSDT": 1798341670304,
     "LTCUSDT": 1798345846337,
     "HYPEUSDT": 1798321238211,
@@ -125,11 +125,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "多空持仓及Taker比率均呈1:00绝对平衡，缺乏趋势指引，建议观望等待方向明确。",
+      "reason": "多空情绪极度平衡，成交量与持仓量偏低，缺乏明确突破动能，建议观望等待变盘。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T03:00:52.632Z"
+      "at": "2026-12-27T04:50:42.031Z"
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -193,6 +193,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "UNIUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空情绪极度平衡，成交量与持仓量偏低，缺乏明确突破动能，建议观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T04:50:42.031Z"
+    },
     {
       "symbol": "VVVUSDT",
       "marketType": "NONE",
@@ -660,18 +672,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T19:20:45.885Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "TAOUSDT短线放量上涨但大户持仓均衡且无主动买盘增量，多空动能交织，暂且观望以防回调。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T18:30:52.412Z"
     }
   ]
 }
