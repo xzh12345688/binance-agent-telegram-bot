@@ -38,7 +38,7 @@
     "ENAUSDT": 1798366840937,
     "ARUSDT": 1798374037563,
     "AAVEUSDT": 1798371642709,
-    "TAOUSDT": 1798373444708,
+    "TAOUSDT": 1798377068621,
     "UNIUSDT": 1798366267016,
     "INJUSDT": 1798360248866,
     "LTCUSDT": 1798373473510,
@@ -115,12 +115,12 @@
       "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "多空动能均衡且聪明钱观望，缺乏增量资金，建议观望等待明确方向。",
+      "confidence": 45,
+      "reason": "多空分歧显著，聪明钱持仓与Taker比均持平，缺乏增量资金驱动，建议观望等待明确信号。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T12:10:44.708Z"
+      "at": "2026-12-27T13:11:08.621Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空分歧显著，聪明钱持仓与Taker比均持平，缺乏增量资金驱动，建议观望等待明确信号。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T13:11:08.621Z"
+    },
     {
       "symbol": "ARUSDT",
       "marketType": "NONE",
@@ -691,18 +703,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T03:20:41.720Z"
-    },
-    {
-      "symbol": "UNIUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空持仓及Taker比率均呈1:00绝对平衡，缺乏趋势指引，建议观望等待方向明确。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T03:00:52.632Z"
     }
   ]
 }
