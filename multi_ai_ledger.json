@@ -35,10 +35,10 @@
     "ZECUSDT": 1798320681244,
     "ETHUSDT": 1798099023762,
     "BTCUSDT": 1798309253555,
-    "ENAUSDT": 1798335059797,
+    "ENAUSDT": 1798339841161,
     "ARUSDT": 1798338041944,
     "AAVEUSDT": 1798329666947,
-    "TAOUSDT": 1798334446673,
+    "TAOUSDT": 1798339869889,
     "UNIUSDT": 1798329494188,
     "INJUSDT": 1798337444518,
     "LTCUSDT": 1798337475117,
@@ -64,12 +64,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空持仓均衡，成交缩量且无明显动能，观望情绪浓厚，暂不适宜开仓。",
+      "confidence": 60,
+      "reason": "多空持仓均衡，聪明钱观望，期现基差归零且无明显动能，建议暂时观望等待方向明确。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T01:30:59.797Z"
+      "at": "2026-12-27T02:50:41.158Z"
     },
     "ARUSDT": {
       "symbol": "ARUSDT",
@@ -112,12 +112,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "多空持仓均衡，价格承压于均线下方，市场多空胶着缺乏明确动能，暂且观望。",
+      "confidence": 40,
+      "reason": "价格跌破MA20且多空筹码均衡无明显趋势，成交量清淡缺乏动能，暂保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T01:20:46.672Z"
+      "at": "2026-12-27T02:51:09.886Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -193,6 +193,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "价格跌破MA20且多空筹码均衡无明显趋势，成交量清淡缺乏动能，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T02:51:09.886Z"
+    },
+    {
+      "symbol": "ENAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "多空持仓均衡，聪明钱观望，期现基差归零且无明显动能，建议暂时观望等待方向明确。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T02:50:41.158Z"
+    },
     {
       "symbol": "NEARUSDT",
       "marketType": "NONE",
@@ -648,30 +672,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T17:24:02.453Z"
-    },
-    {
-      "symbol": "UNIUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，大户持仓平衡且成交量比中性，期现基差归零，市场呈窄幅震荡，暂无明确方向。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T16:55:22.095Z"
-    },
-    {
-      "symbol": "LTCUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "期现基差为零且多空力量极致均衡，聪明钱持观望态度，缺乏增量资金，建议保持观望等待突破方向。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T11:21:50.298Z"
     }
   ]
 }
