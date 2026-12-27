@@ -34,7 +34,7 @@
   "lastAiAnalyzedAt": {
     "ZECUSDT": 1798348846017,
     "ETHUSDT": 1798099023762,
-    "BTCUSDT": 1798309253555,
+    "BTCUSDT": 1798359648138,
     "ENAUSDT": 1798350070836,
     "ARUSDT": 1798350037060,
     "AAVEUSDT": 1798359073286,
@@ -50,14 +50,16 @@
     "BTCUSDT": {
       "symbol": "BTCUSDT",
       "marketType": "SPOT",
-      "action": "HOLD",
+      "action": "LONG",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "多空分歧显著且成交清淡，大户持仓均衡，缺乏明确方向性动能，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
+      "confidence": 65,
+      "reason": "价格稳居MA20上方且资金费率为正，显示多头占优，逢低轻仓试多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T18:20:53.554Z"
+      "at": "2026-12-27T08:20:48.137Z"
     },
     "ENAUSDT": {
       "symbol": "ENAUSDT",
@@ -193,6 +195,20 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "BTCUSDT",
+      "marketType": "SPOT",
+      "action": "LONG",
+      "leverage": 1,
+      "confidence": 65,
+      "reason": "价格稳居MA20上方且资金费率为正，显示多头占优，逢低轻仓试多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-27T08:20:48.137Z"
+    },
     {
       "symbol": "AAVEUSDT",
       "marketType": "SPOT",
@@ -660,18 +676,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-26T21:50:38.934Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧明显，期现基差归零且成交量低迷，缺乏明确趋势，建议观望等待方向选择。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-26T21:40:38.211Z"
     }
   ]
 }
