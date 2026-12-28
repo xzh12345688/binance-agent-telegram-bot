@@ -41,7 +41,7 @@
     "TAOUSDT": 1798445466111,
     "UNIUSDT": 1798395638795,
     "INJUSDT": 1798446068363,
-    "LTCUSDT": 1798448457076,
+    "LTCUSDT": 1798453249684,
     "HYPEUSDT": 1798446679379,
     "VVVUSDT": 1798452063226,
     "NEARUSDT": 1798393841632,
@@ -151,12 +151,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧显著且成交量偏低，均线压制下缺乏明确方向，选择观望等待变盘。",
+      "confidence": 50,
+      "reason": "LTC现货下挫后多空力量均衡，资金面缺乏明确方向，大户持仓持观望态度，建议暂不操作以规避破位风险。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T09:00:57.075Z"
+      "at": "2026-12-28T10:20:49.683Z"
     },
     "HYPEUSDT": {
       "symbol": "HYPEUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "LTCUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "LTC现货下挫后多空力量均衡，资金面缺乏明确方向，大户持仓持观望态度，建议暂不操作以规避破位风险。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-28T10:20:49.683Z"
+    },
     {
       "symbol": "ENAUSDT",
       "marketType": "NONE",
@@ -689,18 +701,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T14:11:11.221Z"
-    },
-    {
-      "symbol": "UNIUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，价格跌破MA20但24h逆势上涨，大户多空比均衡，缺乏明确方向，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T14:10:41.741Z"
     }
   ]
 }
