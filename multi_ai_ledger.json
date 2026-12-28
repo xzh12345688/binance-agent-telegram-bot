@@ -44,7 +44,7 @@
     "LTCUSDT": 1798459844212,
     "HYPEUSDT": 1798464069973,
     "VVVUSDT": 1798471262090,
-    "NEARUSDT": 1798456839408,
+    "NEARUSDT": 1798471858457,
     "LINKUSDT": 1798447088522
   },
   "lastDecisions": {
@@ -187,12 +187,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空力量极端均衡，成交清淡无方向，资金费率与持仓无明显驱动，建议观望等待变盘信号。",
+      "confidence": 50,
+      "reason": "多空力量极度均衡，持仓与Taker比无明显倾向，缺乏方向性动能，建议观望等待变盘。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T11:20:39.407Z"
+      "at": "2026-12-28T15:30:58.456Z"
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "NEARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量极度均衡，持仓与Taker比无明显倾向，缺乏方向性动能，建议观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-28T15:30:58.456Z"
+    },
     {
       "symbol": "VVVUSDT",
       "marketType": "NONE",
@@ -689,18 +701,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T17:01:04.974Z"
-    },
-    {
-      "symbol": "VVVUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 0,
-      "reason": "多空极度均衡且缩量震荡，缺乏明确方向指引，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T16:31:23.351Z"
     }
   ]
 }
