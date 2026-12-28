@@ -36,7 +36,7 @@
     "ETHUSDT": 1798446650154,
     "BTCUSDT": 1798372248895,
     "ENAUSDT": 1798445520030,
-    "ARUSDT": 1798402242410,
+    "ARUSDT": 1798447842570,
     "AAVEUSDT": 1798394490830,
     "TAOUSDT": 1798445466111,
     "UNIUSDT": 1798395638795,
@@ -79,12 +79,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "成交量偏低且多空力量均衡，缺乏明确突破动能，建议观望。",
+      "confidence": 30,
+      "reason": "成交额低迷且多空博弈均衡，缺乏趋势性动能，暂不适合开仓。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T20:10:42.409Z"
+      "at": "2026-12-28T08:50:42.569Z"
     },
     "ZECUSDT": {
       "symbol": "ZECUSDT",
@@ -222,6 +222,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 30,
+      "reason": "成交额低迷且多空博弈均衡，缺乏趋势性动能，暂不适合开仓。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-28T08:50:42.569Z"
+    },
     {
       "symbol": "VVVUSDT",
       "marketType": "NONE",
@@ -691,18 +703,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T12:11:13.509Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "多空动能均衡且聪明钱观望，缺乏增量资金，建议观望等待明确方向。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T12:10:44.708Z"
     }
   ]
 }
