@@ -42,7 +42,7 @@
     "UNIUSDT": 1798395638795,
     "INJUSDT": 1798456237267,
     "LTCUSDT": 1798459844212,
-    "HYPEUSDT": 1798446679379,
+    "HYPEUSDT": 1798464069973,
     "VVVUSDT": 1798457449380,
     "NEARUSDT": 1798456839408,
     "LINKUSDT": 1798447088522
@@ -163,12 +163,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显且成交量低迷，价格跌破均线但抛压衰竭，缺乏单边驱动，建议暂时观望。",
+      "confidence": 40,
+      "reason": "成交量低迷且多空均衡，缺乏上攻动能，维持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T08:31:19.268Z"
+      "at": "2026-12-28T13:21:09.972Z"
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "HYPEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "成交量低迷且多空均衡，缺乏上攻动能，维持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-28T13:21:09.972Z"
+    },
     {
       "symbol": "ENAUSDT",
       "marketType": "NONE",
@@ -689,18 +701,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T15:20:49.214Z"
-    },
-    {
-      "symbol": "ENAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "市场多空高度均衡，交投低迷缺乏催化剂，期现基差归零，暂无明显方向性优势，维持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T15:11:07.991Z"
     }
   ]
 }
