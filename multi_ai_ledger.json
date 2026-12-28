@@ -37,7 +37,7 @@
     "BTCUSDT": 1798372248895,
     "ENAUSDT": 1798452692790,
     "ARUSDT": 1798452659701,
-    "AAVEUSDT": 1798450249128,
+    "AAVEUSDT": 1798454439041,
     "TAOUSDT": 1798445466111,
     "UNIUSDT": 1798395638795,
     "INJUSDT": 1798446068363,
@@ -103,12 +103,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 0,
-      "reason": "多空数据完全均衡，Taker比1.00，大户多空比1.00，无明确方向，建议观望。",
+      "confidence": 40,
+      "reason": "多空分歧明显，大户多空比持平且主动买卖比均衡，成交量低迷缺乏趋势动能，选择观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T09:30:49.127Z"
+      "at": "2026-12-28T10:40:39.041Z"
     },
     "TAOUSDT": {
       "symbol": "TAOUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "AAVEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧明显，大户多空比持平且主动买卖比均衡，成交量低迷缺乏趋势动能，选择观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-28T10:40:39.041Z"
+    },
     {
       "symbol": "LTCUSDT",
       "marketType": "NONE",
@@ -689,18 +701,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T14:20:42.214Z"
-    },
-    {
-      "symbol": "VVVUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空力量均衡，价格弱势运行于MA20下方，缺乏明确方向驱动，建议保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T14:11:11.221Z"
     }
   ]
 }
