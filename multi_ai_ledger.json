@@ -37,7 +37,7 @@
     "BTCUSDT": 1798372248895,
     "ENAUSDT": 1798461650892,
     "ARUSDT": 1798452659701,
-    "AAVEUSDT": 1798454439041,
+    "AAVEUSDT": 1798467072032,
     "TAOUSDT": 1798445466111,
     "UNIUSDT": 1798464656989,
     "INJUSDT": 1798456237267,
@@ -104,11 +104,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "多空分歧明显，大户多空比持平且主动买卖比均衡，成交量低迷缺乏趋势动能，选择观望。",
+      "reason": "成交额低迷且多空均衡，缺乏明确方向，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T10:40:39.041Z"
+      "at": "2026-12-28T14:11:12.027Z"
     },
     "TAOUSDT": {
       "symbol": "TAOUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "AAVEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "成交额低迷且多空均衡，缺乏明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-28T14:11:12.027Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "NONE",
@@ -689,18 +701,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T15:50:46.672Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空力量极度均衡，大户与主动买卖比均无明显倾向，缺乏催化剂，建议观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T15:41:16.664Z"
     }
   ]
 }
