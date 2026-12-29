@@ -42,9 +42,9 @@
     "UNIUSDT": 1798476661005,
     "INJUSDT": 1798468849847,
     "LTCUSDT": 1798459844212,
-    "HYPEUSDT": 1798464069973,
+    "HYPEUSDT": 1798531294130,
     "VVVUSDT": 1798471262090,
-    "NEARUSDT": 1798471858457,
+    "NEARUSDT": 1798531265672,
     "LINKUSDT": 1798447088522
   },
   "lastDecisions": {
@@ -163,12 +163,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "成交量低迷且多空均衡，缺乏上攻动能，维持观望。",
+      "confidence": 50,
+      "reason": "多空持仓均衡，大户观望，资金费率中性且缺乏上攻动能，建议暂时观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T13:21:09.972Z"
+      "at": "2026-12-29T08:01:34.130Z"
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
@@ -188,11 +188,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空力量极度均衡，持仓与Taker比无明显倾向，缺乏方向性动能，建议观望等待变盘。",
+      "reason": "多空力量极度均衡，持仓与成交比无明显倾向，缺乏单边突破驱动，建议观望等待。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T15:30:58.456Z"
+      "at": "2026-12-29T08:01:05.671Z"
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
@@ -220,6 +220,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "HYPEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空持仓均衡，大户观望，资金费率中性且缺乏上攻动能，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-29T08:01:34.130Z"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量极度均衡，持仓与成交比无明显倾向，缺乏单边突破驱动，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-29T08:01:05.671Z"
+    },
     {
       "symbol": "UNIUSDT",
       "marketType": "NONE",
@@ -675,32 +699,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-27T18:10:44.908Z"
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "marketType": "SPOT",
-      "action": "LONG",
-      "leverage": 1,
-      "confidence": 55,
-      "reason": "价格稳居MA20上方呈温和反弹态势，但成交量与持仓较低，以现货轻仓试多为主。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 55% < 门槛 70%"
-      ],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T18:01:30.829Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "多空博弈均衡，大户持仓持平且主动买卖比中性，缺乏单边驱动，建议观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-27T18:00:57.471Z"
     }
   ]
 }
