@@ -39,7 +39,7 @@
     "ARUSDT": 1798557056319,
     "AAVEUSDT": 1798548680457,
     "TAOUSDT": 1798545673482,
-    "UNIUSDT": 1798559505895,
+    "UNIUSDT": 1798565976649,
     "INJUSDT": 1798557658261,
     "LTCUSDT": 1798565462944,
     "HYPEUSDT": 1798559459573,
@@ -126,11 +126,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空分歧明显，多空比及Taker比均为1.00，成交量偏低缺乏方向，暂持币观望。",
+      "reason": "多空力量极致均衡，基差归零且各项指标无明显倾向，缺乏趋势驱动，暂保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T15:51:45.895Z"
+      "at": "2026-12-29T17:39:36.649Z"
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -218,6 +218,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "UNIUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量极致均衡，基差归零且各项指标无明显倾向，缺乏趋势驱动，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-29T17:39:36.649Z"
+    },
     {
       "symbol": "LTCUSDT",
       "marketType": "NONE",
@@ -687,18 +699,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-28T15:21:02.089Z"
-    },
-    {
-      "symbol": "ARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "成交额低迷，多空力量均衡且观望情绪浓厚，缺乏明确催化剂，建议暂持币观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T14:50:56.997Z"
     }
   ]
 }
