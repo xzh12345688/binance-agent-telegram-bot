@@ -39,7 +39,7 @@
     "ARUSDT": 1798469456998,
     "AAVEUSDT": 1798467072032,
     "TAOUSDT": 1798534239995,
-    "UNIUSDT": 1798476661005,
+    "UNIUSDT": 1798534868024,
     "INJUSDT": 1798533657784,
     "LTCUSDT": 1798459844212,
     "HYPEUSDT": 1798531294130,
@@ -124,15 +124,15 @@
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
-      "marketType": "NONE",
+      "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧大且成交量低迷，大户多空比持平，缺乏明确单边动能，建议观望。",
+      "confidence": 45,
+      "reason": "多空力量均衡且聪明钱观望，Taker Ratio为1无明显方向驱动，建议观望等待变盘。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T16:51:01.004Z"
+      "at": "2026-12-29T09:01:08.024Z"
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "UNIUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空力量均衡且聪明钱观望，Taker Ratio为1无明显方向驱动，建议观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-29T09:01:08.024Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "NONE",
@@ -687,18 +699,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-28T08:30:50.153Z"
-    },
-    {
-      "symbol": "INJUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，价格跌破MA20但负资金费率暗示空头衰竭，观望为宜。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T08:21:08.362Z"
     }
   ]
 }
