@@ -42,7 +42,7 @@
     "UNIUSDT": 1798539057924,
     "INJUSDT": 1798533657784,
     "LTCUSDT": 1798459844212,
-    "HYPEUSDT": 1798537851760,
+    "HYPEUSDT": 1798547455605,
     "VVVUSDT": 1798536050235,
     "NEARUSDT": 1798531265672,
     "LINKUSDT": 1798541439889
@@ -162,11 +162,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空力量完全均衡，聪明钱与成交量均显观望，缺乏明确上攻动能，建议暂时观望。",
+      "reason": "多空极度均衡，基差为零且成交量低迷，缺乏明确方向，建议观望等待变盘。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T09:50:51.760Z"
+      "at": "2026-12-29T12:30:55.604Z"
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "HYPEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空极度均衡，基差为零且成交量低迷，缺乏明确方向，建议观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-29T12:30:55.604Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "NONE",
@@ -689,18 +701,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-28T10:20:49.683Z"
-    },
-    {
-      "symbol": "ENAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧明显且成交量萎缩，大户多空比平衡，缺乏明确催化剂，建议观望等待方向选择。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T10:11:32.789Z"
     }
   ]
 }
