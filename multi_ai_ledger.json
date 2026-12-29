@@ -44,7 +44,7 @@
     "LTCUSDT": 1798459844212,
     "HYPEUSDT": 1798547455605,
     "VVVUSDT": 1798536050235,
-    "NEARUSDT": 1798531265672,
+    "NEARUSDT": 1798548046135,
     "LINKUSDT": 1798541439889
   },
   "lastDecisions": {
@@ -188,11 +188,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空力量极度均衡，持仓与成交比无明显倾向，缺乏单边突破驱动，建议观望等待。",
+      "reason": "多空分歧明显，大户多空比持平且缺乏持续成交动能，建议暂时观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T08:01:05.671Z"
+      "at": "2026-12-29T12:40:46.134Z"
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
@@ -220,6 +220,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "NEARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显，大户多空比持平且缺乏持续成交动能，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-29T12:40:46.134Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "NONE",
@@ -689,18 +701,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-28T10:40:39.041Z"
-    },
-    {
-      "symbol": "LTCUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "LTC现货下挫后多空力量均衡，资金面缺乏明确方向，大户持仓持观望态度，建议暂不操作以规避破位风险。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T10:20:49.683Z"
     }
   ]
 }
