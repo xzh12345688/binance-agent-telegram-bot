@@ -45,7 +45,7 @@
     "HYPEUSDT": 1798537851760,
     "VVVUSDT": 1798536050235,
     "NEARUSDT": 1798531265672,
-    "LINKUSDT": 1798537248719
+    "LINKUSDT": 1798541439889
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -213,15 +213,27 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均势，Taker与持仓量平稳，期现基差为零且承压均线下方，缺乏趋势驱动，建议观望。",
+      "confidence": 40,
+      "reason": "多空胶着于支撑位，Taker比与大户多空比均平衡，缺乏明确方向，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T09:40:48.718Z"
+      "at": "2026-12-29T10:50:39.889Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "LINKUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空胶着于支撑位，Taker比与大户多空比均平衡，缺乏明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-29T10:50:39.889Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "NONE",
@@ -691,18 +703,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-28T09:30:49.127Z"
-    },
-    {
-      "symbol": "LTCUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧显著且成交量偏低，均线压制下缺乏明确方向，选择观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T09:00:57.075Z"
     }
   ]
 }
