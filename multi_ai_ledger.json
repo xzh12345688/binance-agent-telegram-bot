@@ -43,7 +43,7 @@
     "INJUSDT": 1798533657784,
     "LTCUSDT": 1798459844212,
     "HYPEUSDT": 1798531294130,
-    "VVVUSDT": 1798531892916,
+    "VVVUSDT": 1798536050235,
     "NEARUSDT": 1798531265672,
     "LINKUSDT": 1798532439457
   },
@@ -172,15 +172,17 @@
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "大涨后高位蓄势，多空力量均衡，追高风险较大，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "价格稳居MA20上方且资金费率负向，存在潜在逼空动能，回调顺势做多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T08:11:32.916Z"
+      "at": "2026-12-29T09:20:50.234Z"
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
@@ -220,6 +222,20 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "VVVUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "价格稳居MA20上方且资金费率负向，存在潜在逼空动能，回调顺势做多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-29T09:20:50.234Z"
+    },
     {
       "symbol": "UNIUSDT",
       "marketType": "SPOT",
@@ -687,18 +703,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-28T08:31:19.268Z"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "价格跌破MA20但持仓与资金费率均显示多空平衡，缺乏方向性驱动，暂持币观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-28T08:30:50.153Z"
     }
   ]
 }
