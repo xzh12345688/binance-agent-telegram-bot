@@ -40,7 +40,7 @@
     "AAVEUSDT": 1798625467049,
     "TAOUSDT": 1798545673482,
     "UNIUSDT": 1798619536219,
-    "INJUSDT": 1798557658261,
+    "INJUSDT": 1798632076158,
     "LTCUSDT": 1798570248492,
     "HYPEUSDT": 1798629653983,
     "VVVUSDT": 1798625495766,
@@ -138,11 +138,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空力量极度均衡，成交量低迷且基差归零，缺乏方向性突破动能，建议观望等待变盘。",
+      "reason": "多空力量均衡，期现基差为零且大户多空比1.0，缺乏明确方向，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T15:20:58.261Z"
+      "at": "2026-12-30T12:01:16.158Z"
     },
     "LTCUSDT": {
       "symbol": "LTCUSDT",
@@ -218,6 +218,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "INJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量均衡，期现基差为零且大户多空比1.0，缺乏明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T12:01:16.158Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "NONE",
@@ -685,18 +697,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-29T10:10:57.923Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量完全均衡，聪明钱与成交量均显观望，缺乏明确上攻动能，建议暂时观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T09:50:51.760Z"
     }
   ]
 }
