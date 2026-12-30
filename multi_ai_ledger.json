@@ -1,7 +1,21 @@
 {
   "initialBalanceUsdt": 1000,
-  "cashUsdt": 996.7075256556443,
-  "positions": [],
+  "cashUsdt": 846.7075256556443,
+  "positions": [
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "marginUsd": 150,
+      "notionalUsd": 300,
+      "entryPrice": 157,
+      "tpPct": 1.8,
+      "slPct": -0.9,
+      "reason": "TAOUSDT深跌超10%，资金费率极度负值（-0.1979%），空头极度拥挤，具备均值回归反弹动能。",
+      "openedAt": "2026-12-30T13:51:09.575Z"
+    }
+  ],
   "history": [
     {
       "symbol": "HYPEUSDT",
@@ -38,13 +52,13 @@
     "ENAUSDT": 1798533054188,
     "ARUSDT": 1798624242536,
     "AAVEUSDT": 1798625467049,
-    "TAOUSDT": 1798545673482,
+    "TAOUSDT": 1798638669577,
     "UNIUSDT": 1798619536219,
     "INJUSDT": 1798632076158,
     "LTCUSDT": 1798632651336,
     "HYPEUSDT": 1798636282600,
     "VVVUSDT": 1798625495766,
-    "NEARUSDT": 1798624900054,
+    "NEARUSDT": 1798638712528,
     "LINKUSDT": 1798630261253
   },
   "lastDecisions": {
@@ -110,15 +124,15 @@
     },
     "TAOUSDT": {
       "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量极度均衡，成交清淡且缺乏增量资金，建议保持观望等待方向明确。",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 75,
+      "reason": "TAOUSDT深跌超10%，资金费率极度负值（-0.1979%），空头极度拥挤，具备均值回归反弹动能。",
       "riskPassed": true,
       "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T12:01:13.481Z"
+      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
+      "at": "2026-12-30T13:51:09.576Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -185,12 +199,12 @@
       "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均衡且缺乏上攻催化剂，虽站稳MA20但动能转弱，建议观望。",
+      "confidence": 60,
+      "reason": "24小时大涨10%但大户多空比与基差均均衡，短线追高风险较大，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T10:01:40.054Z"
+      "at": "2026-12-30T13:51:52.527Z"
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
@@ -218,6 +232,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "NEARUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "24小时大涨10%但大户多空比与基差均均衡，短线追高风险较大，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T13:51:52.527Z"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 75,
+      "reason": "TAOUSDT深跌超10%，资金费率极度负值（-0.1979%），空头极度拥挤，具备均值回归反弹动能。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
+      "at": "2026-12-30T13:51:09.576Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "SPOT",
@@ -673,30 +711,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-29T12:01:13.481Z"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧大，基差与资金费率均极低，市场处于无方向弱势震荡，暂无明确交易机会。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T11:40:46.367Z"
-    },
-    {
-      "symbol": "ARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "成交量偏低且均线承压，多空博弈均衡，暂无明显单边机会，建议保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T11:00:57.555Z"
     }
   ]
 }
