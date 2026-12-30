@@ -32,7 +32,7 @@
   },
   "lastDailySummaryDate": "2026-12-30",
   "lastAiAnalyzedAt": {
-    "ZECUSDT": 1798624863361,
+    "ZECUSDT": 1798630848592,
     "ETHUSDT": 1798620657344,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798533054188,
@@ -89,12 +89,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "单日大涨13%后高位震荡，多空力量均衡且跌破15分钟均线，短期面临均值回归风险，暂不宜开仓。",
+      "confidence": 60,
+      "reason": "大涨后基差归零且多空力量均衡，追高风险较大，暂观望回调企稳信号。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T10:01:03.361Z"
+      "at": "2026-12-30T11:40:48.591Z"
     },
     "AAVEUSDT": {
       "symbol": "AAVEUSDT",
@@ -218,6 +218,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ZECUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "大涨后基差归零且多空力量均衡，追高风险较大，暂观望回调企稳信号。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T11:40:48.591Z"
+    },
     {
       "symbol": "LINKUSDT",
       "marketType": "NONE",
@@ -685,18 +697,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-29T09:50:51.760Z"
-    },
-    {
-      "symbol": "LINKUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均势，Taker与持仓量平稳，期现基差为零且承压均线下方，缺乏趋势驱动，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T09:40:48.718Z"
     }
   ]
 }
