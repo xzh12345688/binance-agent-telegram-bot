@@ -32,7 +32,7 @@
   },
   "lastDailySummaryDate": "2026-12-30",
   "lastAiAnalyzedAt": {
-    "ZECUSDT": 1798630848592,
+    "ZECUSDT": 1798636245633,
     "ETHUSDT": 1798620657344,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798533054188,
@@ -42,7 +42,7 @@
     "UNIUSDT": 1798619536219,
     "INJUSDT": 1798632076158,
     "LTCUSDT": 1798632651336,
-    "HYPEUSDT": 1798629653983,
+    "HYPEUSDT": 1798636282600,
     "VVVUSDT": 1798625495766,
     "NEARUSDT": 1798624900054,
     "LINKUSDT": 1798630261253
@@ -89,12 +89,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "大涨后基差归零且多空力量均衡，追高风险较大，暂观望回调企稳信号。",
+      "confidence": 50,
+      "reason": "单日暴涨超16%后多空分歧加剧，大户持仓比与Taker比均均衡，追高风险较大，暂不操作。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T11:40:48.591Z"
+      "at": "2026-12-30T13:10:45.632Z"
     },
     "AAVEUSDT": {
       "symbol": "AAVEUSDT",
@@ -158,15 +158,15 @@
     },
     "HYPEUSDT": {
       "symbol": "HYPEUSDT",
-      "marketType": "NONE",
+      "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧明显，大户持仓平衡且成交量低迷，缺乏清晰方向，建议观望。",
+      "confidence": 60,
+      "reason": "多空分歧明显，多头坚守MA20但大户持仓均衡，短期缺乏强动能，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T11:20:53.982Z"
+      "at": "2026-12-30T13:11:22.599Z"
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
@@ -218,6 +218,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "HYPEUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "多空分歧明显，多头坚守MA20但大户持仓均衡，短期缺乏强动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T13:11:22.599Z"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "单日暴涨超16%后多空分歧加剧，大户持仓比与Taker比均均衡，追高风险较大，暂不操作。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T13:10:45.632Z"
+    },
     {
       "symbol": "LTCUSDT",
       "marketType": "SPOT",
@@ -673,30 +697,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-29T11:00:57.555Z"
-    },
-    {
-      "symbol": "LINKUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空胶着于支撑位，Taker比与大户多空比均平衡，缺乏明确方向，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T10:50:39.889Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空博弈胶着，资金费率与大户持仓均极度平衡，缺乏增量资金与方向驱动，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T10:30:57.761Z"
     }
   ]
 }
