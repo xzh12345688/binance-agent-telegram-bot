@@ -14,8 +14,8 @@
       "slPct": -0.9,
       "reason": "TAOUSDT深跌超10%，资金费率极度负值（-0.1979%），空头极度拥挤，具备均值回归反弹动能。",
       "openedAt": "2026-12-30T13:51:09.575Z",
-      "lastPrice": 159,
-      "unrealizedPnlUsdt": 3.821656050955414
+      "lastPrice": 158.4,
+      "unrealizedPnlUsdt": 2.6751592356688008
     }
   ],
   "history": [
@@ -59,7 +59,7 @@
     "INJUSDT": 1798632076158,
     "LTCUSDT": 1798632651336,
     "HYPEUSDT": 1798641091257,
-    "VVVUSDT": 1798625495766,
+    "VVVUSDT": 1798643444434,
     "NEARUSDT": 1798638712528,
     "LINKUSDT": 1798630261253
   },
@@ -190,11 +190,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "成交量偏低且多空数据均衡，市场处于胶着观望状态，缺乏明确上攻动能，暂不操作。",
+      "reason": "多空力量暂时平衡，大户观望情绪浓厚，缺乏明确趋势信号，建议暂保持仓观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T10:11:35.766Z"
+      "at": "2026-12-30T15:10:44.433Z"
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
@@ -234,6 +234,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "VVVUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空力量暂时平衡，大户观望情绪浓厚，缺乏明确趋势信号，建议暂保持仓观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T15:10:44.433Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "NONE",
@@ -701,18 +713,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-29T12:51:20.456Z"
-    },
-    {
-      "symbol": "VVVUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "涨幅近19%但成交额偏低，聪明钱观望且多空比均衡，追高风险较大，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T12:50:51.554Z"
     }
   ]
 }
