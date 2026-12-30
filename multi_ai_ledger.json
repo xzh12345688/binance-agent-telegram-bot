@@ -14,8 +14,8 @@
       "slPct": -0.9,
       "reason": "TAOUSDT深跌超10%，资金费率极度负值（-0.1979%），空头极度拥挤，具备均值回归反弹动能。",
       "openedAt": "2026-12-30T13:51:09.575Z",
-      "lastPrice": 157,
-      "unrealizedPnlUsdt": 0
+      "lastPrice": 156,
+      "unrealizedPnlUsdt": -1.910828025477707
     }
   ],
   "history": [
@@ -61,7 +61,7 @@
     "HYPEUSDT": 1798641091257,
     "VVVUSDT": 1798643444434,
     "NEARUSDT": 1798638712528,
-    "LINKUSDT": 1798630261253
+    "LINKUSDT": 1798645252684
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -226,14 +226,26 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "多空力量极度均衡，基差归零且主动买卖比持平，市场观望情绪浓厚缺乏方向指引，建议保持观望。",
+      "reason": "价格跌破短期均线，多空力量均衡且大户观望，缺乏明确上攻动能，维持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T11:31:01.252Z"
+      "at": "2026-12-30T15:40:52.681Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "LINKUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "价格跌破短期均线，多空力量均衡且大户观望，缺乏明确上攻动能，维持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T15:40:52.681Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "SPOT",
@@ -701,18 +713,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-29T13:40:49.445Z"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，成交量偏低且聪明钱持仓均衡，缺乏增量资金，暂不操作。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T13:30:59.863Z"
     }
   ]
 }
