@@ -1,7 +1,8 @@
 {
   "initialBalanceUsdt": 1000,
-  "cashUsdt": 846.7075256556443,
-  "positions": [
+  "cashUsdt": 993.2680352097844,
+  "positions": [],
+  "history": [
     {
       "symbol": "TAOUSDT",
       "marketType": "FUTURES",
@@ -15,10 +16,13 @@
       "reason": "TAOUSDT深跌超10%，资金费率极度负值（-0.1979%），空头极度拥挤，具备均值回归反弹动能。",
       "openedAt": "2026-12-30T13:51:09.575Z",
       "lastPrice": 155.9,
-      "unrealizedPnlUsdt": -2.101910828025467
-    }
-  ],
-  "history": [
+      "unrealizedPnlUsdt": -2.101910828025467,
+      "exitPrice": 155.2,
+      "pnlUsdt": -3.4394904458598945,
+      "roePct": -2.292993630573263,
+      "closeType": "STOP_LOSS",
+      "closedAt": "2026-12-30T16:40:53.564Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "FUTURES",
@@ -41,20 +45,20 @@
     }
   ],
   "stats": {
-    "totalTrades": 1,
+    "totalTrades": 2,
     "wins": 0,
-    "losses": 1,
-    "realizedPnlUsdt": -3.292474344355741
+    "losses": 2,
+    "realizedPnlUsdt": -6.731964790215636
   },
   "lastDailySummaryDate": "2026-12-30",
   "lastAiAnalyzedAt": {
     "ZECUSDT": 1798644053408,
     "ETHUSDT": 1798620657344,
     "BTCUSDT": 1798544446368,
-    "ENAUSDT": 1798639868043,
+    "ENAUSDT": 1798648889293,
     "ARUSDT": 1798648285324,
     "AAVEUSDT": 1798645855942,
-    "TAOUSDT": 1798638669577,
+    "TAOUSDT": 1798648859783,
     "UNIUSDT": 1798648254006,
     "INJUSDT": 1798647048609,
     "LTCUSDT": 1798632651336,
@@ -82,11 +86,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "多空力量均衡，资金费率中性且成交低迷，缺乏明确趋势驱动，建议保持观望。",
+      "reason": "多空力量均衡，价格承压于MA20且成交量偏低，缺乏突破动能，建议观望等待。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T14:11:08.042Z"
+      "at": "2026-12-30T16:41:29.293Z"
     },
     "ARUSDT": {
       "symbol": "ARUSDT",
@@ -129,12 +133,14 @@
       "marketType": "FUTURES",
       "action": "LONG",
       "leverage": 2,
-      "confidence": 75,
-      "reason": "TAOUSDT深跌超10%，资金费率极度负值（-0.1979%），空头极度拥挤，具备均值回归反弹动能。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
-      "at": "2026-12-30T13:51:09.576Z"
+      "confidence": 65,
+      "reason": "TAOUSDT深跌后资金费率极端负值，空头拥挤暗藏逼空及均值回归反弹动能。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T16:40:59.782Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -234,6 +240,32 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ENAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空力量均衡，价格承压于MA20且成交量偏低，缺乏突破动能，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T16:41:29.293Z"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "TAOUSDT深跌后资金费率极端负值，空头拥挤暗藏逼空及均值回归反弹动能。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T16:40:59.782Z"
+    },
     {
       "symbol": "ARUSDT",
       "marketType": "NONE",
@@ -689,30 +721,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-29T16:31:11.093Z"
-    },
-    {
-      "symbol": "UNIUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，多空比及Taker比均为1.00，成交量偏低缺乏方向，暂持币观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T15:51:45.895Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空力量均衡，持仓与Taker比无明显倾向，期现基差为零且缺乏突破动能，建议观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T15:50:59.573Z"
     }
   ]
 }
