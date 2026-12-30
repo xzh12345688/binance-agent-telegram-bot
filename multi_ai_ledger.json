@@ -33,7 +33,7 @@
   "lastDailySummaryDate": "2026-12-30",
   "lastAiAnalyzedAt": {
     "ZECUSDT": 1798551059864,
-    "ETHUSDT": 1798532468350,
+    "ETHUSDT": 1798620657344,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798533054188,
     "ARUSDT": 1798618869758,
@@ -194,15 +194,15 @@
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
-      "marketType": "SPOT",
+      "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "多空分歧明显，价格跌破MA20但大户持仓平衡，缺乏明确动能，建议观望等待。",
+      "confidence": 50,
+      "reason": "多空力量均势，Taker与持仓比中性，缺乏增量资金，维持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T08:21:08.350Z"
+      "at": "2026-12-30T08:50:57.343Z"
     },
     "LINKUSDT": {
       "symbol": "LINKUSDT",
@@ -218,6 +218,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ETHUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量均势，Taker与持仓比中性，缺乏增量资金，维持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T08:50:57.343Z"
+    },
     {
       "symbol": "UNIUSDT",
       "marketType": "NONE",
@@ -687,18 +699,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-29T08:20:39.456Z"
-    },
-    {
-      "symbol": "VVVUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "大涨后高位蓄势，多空力量均衡，追高风险较大，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T08:11:32.916Z"
     }
   ]
 }
