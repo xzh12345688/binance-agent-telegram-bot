@@ -14,8 +14,8 @@
       "slPct": -0.9,
       "reason": "TAOUSDT深跌超10%，资金费率极度负值（-0.1979%），空头极度拥挤，具备均值回归反弹动能。",
       "openedAt": "2026-12-30T13:51:09.575Z",
-      "lastPrice": 158.4,
-      "unrealizedPnlUsdt": 2.6751592356688008
+      "lastPrice": 157.1,
+      "unrealizedPnlUsdt": 0.19108280254775983
     }
   ],
   "history": [
@@ -48,7 +48,7 @@
   },
   "lastDailySummaryDate": "2026-12-30",
   "lastAiAnalyzedAt": {
-    "ZECUSDT": 1798636245633,
+    "ZECUSDT": 1798644053408,
     "ETHUSDT": 1798620657344,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798639868043,
@@ -102,15 +102,15 @@
     },
     "ZECUSDT": {
       "symbol": "ZECUSDT",
-      "marketType": "NONE",
+      "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "单日暴涨超16%后多空分歧加剧，大户持仓比与Taker比均均衡，追高风险较大，暂不操作。",
+      "confidence": 45,
+      "reason": "单日大涨15%且有技术性偏离，多空分歧较大，短期存在回调风险，暂不盲目追多。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T13:10:45.632Z"
+      "at": "2026-12-30T15:20:53.407Z"
     },
     "AAVEUSDT": {
       "symbol": "AAVEUSDT",
@@ -234,6 +234,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ZECUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "单日大涨15%且有技术性偏离，多空分歧较大，短期存在回调风险，暂不盲目追多。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T15:20:53.407Z"
+    },
     {
       "symbol": "VVVUSDT",
       "marketType": "NONE",
@@ -701,18 +713,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-29T13:30:59.863Z"
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均衡，价格跌破15m均线但94美元有支撑，无明确方向，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T12:51:20.456Z"
     }
   ]
 }
