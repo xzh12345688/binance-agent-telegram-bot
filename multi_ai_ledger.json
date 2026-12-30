@@ -45,7 +45,7 @@
     "HYPEUSDT": 1798629653983,
     "VVVUSDT": 1798625495766,
     "NEARUSDT": 1798624900054,
-    "LINKUSDT": 1798618280229
+    "LINKUSDT": 1798630261253
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -210,14 +210,26 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "多空力量完全均衡，成交量低迷且无方向性指引，建议保持观望以规避变盘风险。",
+      "reason": "多空力量极度均衡，基差归零且主动买卖比持平，市场观望情绪浓厚缺乏方向指引，建议保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T08:11:20.228Z"
+      "at": "2026-12-30T11:31:01.252Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "LINKUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空力量极度均衡，基差归零且主动买卖比持平，市场观望情绪浓厚缺乏方向指引，建议保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-30T11:31:01.252Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "NONE",
@@ -685,20 +697,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-29T09:40:48.718Z"
-    },
-    {
-      "symbol": "VVVUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 65,
-      "reason": "价格稳居MA20上方且资金费率负向，存在潜在逼空动能，回调顺势做多。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 65% < 门槛 70%"
-      ],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T09:20:50.234Z"
     }
   ]
 }
