@@ -63,7 +63,7 @@
     "INJUSDT": 1798651252243,
     "LTCUSDT": 1798705876414,
     "HYPEUSDT": 1798708269727,
-    "VVVUSDT": 1798705847845,
+    "VVVUSDT": 1798711265707,
     "NEARUSDT": 1798706448999,
     "LINKUSDT": 1798708239250
   },
@@ -190,15 +190,15 @@
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
-      "marketType": "NONE",
+      "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空博弈胶着，大户多空比与Taker比均中性，缺乏明确方向驱动，建议观望。",
+      "confidence": 45,
+      "reason": "成交量低迷且大户多空比均衡，缺乏爆发动能，暂保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T08:30:47.844Z"
+      "at": "2026-12-31T10:01:05.707Z"
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
@@ -238,6 +238,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "VVVUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "成交量低迷且大户多空比均衡，缺乏爆发动能，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-31T10:01:05.707Z"
+    },
     {
       "symbol": "AAVEUSDT",
       "marketType": "SPOT",
@@ -707,18 +719,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-30T10:11:35.766Z"
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 0,
-      "reason": "多空分歧大且成交量偏低，资金费率微负，缺乏明确趋势动能，建议暂时观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T10:11:07.048Z"
     }
   ]
 }
