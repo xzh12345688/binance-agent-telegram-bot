@@ -63,7 +63,7 @@
     "INJUSDT": 1798651252243,
     "LTCUSDT": 1798714869080,
     "HYPEUSDT": 1798719648023,
-    "VVVUSDT": 1798711265707,
+    "VVVUSDT": 1798721440588,
     "NEARUSDT": 1798718505394,
     "LINKUSDT": 1798720246718
   },
@@ -192,15 +192,15 @@
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
-      "marketType": "SPOT",
+      "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "成交量低迷且大户多空比均衡，缺乏爆发动能，暂保持观望。",
+      "confidence": 50,
+      "reason": "多空多项指标均衡且成交量低迷，缺乏明确趋势方向，选择观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T10:01:05.707Z"
+      "at": "2026-12-31T12:50:40.587Z"
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
@@ -240,6 +240,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "VVVUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空多项指标均衡且成交量低迷，缺乏明确趋势方向，选择观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-31T12:50:40.587Z"
+    },
     {
       "symbol": "UNIUSDT",
       "marketType": "SPOT",
@@ -711,18 +723,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-30T15:40:52.681Z"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "单日大涨15%且有技术性偏离，多空分歧较大，短期存在回调风险，暂不盲目追多。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T15:20:53.407Z"
     }
   ]
 }
