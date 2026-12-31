@@ -52,7 +52,7 @@
   },
   "lastDailySummaryDate": "2026-12-31",
   "lastAiAnalyzedAt": {
-    "ZECUSDT": 1798741856465,
+    "ZECUSDT": 1798747287847,
     "ETHUSDT": 1798727484265,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798724456427,
@@ -64,7 +64,7 @@
     "LTCUSDT": 1798744238217,
     "HYPEUSDT": 1798746042314,
     "VVVUSDT": 1798742437769,
-    "NEARUSDT": 1798743041260,
+    "NEARUSDT": 1798747259196,
     "LINKUSDT": 1798723850657
   },
   "lastDecisions": {
@@ -111,12 +111,12 @@
       "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "ZEC高位震荡，期现基差归零且多空持仓均衡，短期动能不足，暂行观望。",
+      "confidence": 60,
+      "reason": "多空分歧明显，大户持仓均衡且缺乏增量资金，价格小幅偏离MA20，暂无方向性优势，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T18:30:56.464Z"
+      "at": "2026-12-31T20:01:27.846Z"
     },
     "AAVEUSDT": {
       "symbol": "AAVEUSDT",
@@ -208,11 +208,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空数据完全平衡，缺乏上攻动能且存在变盘风险，建议暂持币观望。",
+      "reason": "多空分歧均衡，现货价格受均线压制且成交量偏弱，缺乏方向性动能，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T18:50:41.259Z"
+      "at": "2026-12-31T20:00:59.195Z"
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
@@ -240,6 +240,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ZECUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "多空分歧明显，大户持仓均衡且缺乏增量资金，价格小幅偏离MA20，暂无方向性优势，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-31T20:01:27.846Z"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧均衡，现货价格受均线压制且成交量偏弱，缺乏方向性动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-31T20:00:59.195Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "NONE",
@@ -699,30 +723,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T10:50:52.497Z"
-    },
-    {
-      "symbol": "UNIUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均衡且持仓无增量，大户多空比为1，缺乏单边突破动能，建议观望等待MA20方向明确。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T10:31:09.810Z"
-    },
-    {
-      "symbol": "LINKUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量极度均衡，各项指标中性且缺乏催化剂，维持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T10:20:43.169Z"
     }
   ]
 }
