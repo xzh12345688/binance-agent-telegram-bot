@@ -59,7 +59,7 @@
     "ARUSDT": 1798709450442,
     "AAVEUSDT": 1798719684772,
     "TAOUSDT": 1798716043264,
-    "UNIUSDT": 1798717045703,
+    "UNIUSDT": 1798720845231,
     "INJUSDT": 1798651252243,
     "LTCUSDT": 1798714869080,
     "HYPEUSDT": 1798719648023,
@@ -143,14 +143,16 @@
     "UNIUSDT": {
       "symbol": "UNIUSDT",
       "marketType": "SPOT",
-      "action": "HOLD",
+      "action": "LONG",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "价格位于MA20上方但大户多空比持平，上涨后进入观望期，追高风险较大，建议暂缓操作。",
-      "riskPassed": true,
-      "riskNotes": [],
+      "confidence": 65,
+      "reason": "价格放量突破MA20偏离适中，动能良好，多空均衡但短线占优，轻仓现货顺势做多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T11:37:25.702Z"
+      "at": "2026-12-31T12:40:45.230Z"
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -238,6 +240,20 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "UNIUSDT",
+      "marketType": "SPOT",
+      "action": "LONG",
+      "leverage": 1,
+      "confidence": 65,
+      "reason": "价格放量突破MA20偏离适中，动能良好，多空均衡但短线占优，轻仓现货顺势做多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-31T12:40:45.230Z"
+    },
     {
       "symbol": "LINKUSDT",
       "marketType": "SPOT",
@@ -707,18 +723,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-30T15:20:53.407Z"
-    },
-    {
-      "symbol": "VVVUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空力量暂时平衡，大户观望情绪浓厚，缺乏明确趋势信号，建议暂保持仓观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T15:10:44.433Z"
     }
   ]
 }
