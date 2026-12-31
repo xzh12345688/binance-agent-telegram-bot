@@ -59,7 +59,7 @@
     "ARUSDT": 1798709450442,
     "AAVEUSDT": 1798710044473,
     "TAOUSDT": 1798716043264,
-    "UNIUSDT": 1798713069810,
+    "UNIUSDT": 1798717045703,
     "INJUSDT": 1798651252243,
     "LTCUSDT": 1798714869080,
     "HYPEUSDT": 1798708269727,
@@ -145,12 +145,12 @@
       "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均衡且持仓无增量，大户多空比为1，缺乏单边突破动能，建议观望等待MA20方向明确。",
+      "confidence": 60,
+      "reason": "价格位于MA20上方但大户多空比持平，上涨后进入观望期，追高风险较大，建议暂缓操作。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T10:31:09.810Z"
+      "at": "2026-12-31T11:37:25.702Z"
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -238,6 +238,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "UNIUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "价格位于MA20上方但大户多空比持平，上涨后进入观望期，追高风险较大，建议暂缓操作。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-31T11:37:25.702Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "SPOT",
@@ -707,18 +719,6 @@
       "riskNotes": [],
       "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
       "at": "2026-12-30T13:51:09.576Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "多空分歧明显，多头坚守MA20但大户持仓均衡，短期缺乏强动能，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T13:11:22.599Z"
     }
   ]
 }
