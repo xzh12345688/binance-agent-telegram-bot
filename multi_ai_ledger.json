@@ -63,7 +63,7 @@
     "INJUSDT": 1798728048151,
     "LTCUSDT": 1798722647483,
     "HYPEUSDT": 1798731681862,
-    "VVVUSDT": 1798726868616,
+    "VVVUSDT": 1798732244411,
     "NEARUSDT": 1798718505394,
     "LINKUSDT": 1798723850657
   },
@@ -195,12 +195,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均衡，价格承压MA20但成交低迷，缺乏明确方向驱动，建议观望。",
+      "confidence": 60,
+      "reason": "多空力量极度均衡，价格跌破MA20但成交量低迷，缺乏明确趋势，建议观望等待变盘。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T14:21:08.616Z"
+      "at": "2026-12-31T15:50:44.410Z"
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
@@ -240,6 +240,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "VVVUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "多空力量极度均衡，价格跌破MA20但成交量低迷，缺乏明确趋势，建议观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-31T15:50:44.410Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "SPOT",
@@ -709,18 +721,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T08:30:47.844Z"
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空力量均衡且成交额偏低缺乏动能，当前基差为零且持仓观望，短线建议保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T08:21:23.746Z"
     }
   ]
 }
