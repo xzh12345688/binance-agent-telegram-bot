@@ -63,7 +63,7 @@
     "INJUSDT": 1798728048151,
     "LTCUSDT": 1798722647483,
     "HYPEUSDT": 1798741243942,
-    "VVVUSDT": 1798732244411,
+    "VVVUSDT": 1798742437769,
     "NEARUSDT": 1798718505394,
     "LINKUSDT": 1798723850657
   },
@@ -195,12 +195,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "多空力量极度均衡，价格跌破MA20但成交量低迷，缺乏明确趋势，建议观望等待变盘。",
+      "confidence": 40,
+      "reason": "多空博弈均衡，成交清淡且跌破短均线，缺乏明确方向，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T15:50:44.410Z"
+      "at": "2026-12-31T18:40:37.768Z"
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
@@ -240,6 +240,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "VVVUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空博弈均衡，成交清淡且跌破短均线，缺乏明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-31T18:40:37.768Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "SPOT",
@@ -709,18 +721,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T09:01:18.693Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "TAOUSDT跌幅超7%但成交量偏低，多空分歧大且缺乏反弹动能，维持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T08:51:07.207Z"
     }
   ]
 }
