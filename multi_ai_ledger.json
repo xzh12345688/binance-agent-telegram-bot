@@ -65,7 +65,7 @@
     "HYPEUSDT": 1798719648023,
     "VVVUSDT": 1798711265707,
     "NEARUSDT": 1798718505394,
-    "LINKUSDT": 1798712443170
+    "LINKUSDT": 1798720246718
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -226,18 +226,30 @@
     },
     "LINKUSDT": {
       "symbol": "LINKUSDT",
-      "marketType": "NONE",
+      "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空力量极度均衡，各项指标中性且缺乏催化剂，维持观望。",
+      "reason": "成交量偏低且多空分歧明显，缺乏明确上攻动能，暂持币观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T10:20:43.169Z"
+      "at": "2026-12-31T12:30:46.717Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "LINKUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "成交量偏低且多空分歧明显，缺乏明确上攻动能，暂持币观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-31T12:30:46.717Z"
+    },
     {
       "symbol": "AAVEUSDT",
       "marketType": "NONE",
@@ -707,18 +719,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-30T15:10:44.433Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空数据极度均衡，持仓与Taker比无倾向，基差归零，缺乏变盘催化剂，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T14:31:31.256Z"
     }
   ]
 }
