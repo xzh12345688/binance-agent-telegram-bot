@@ -59,13 +59,13 @@
     "ARUSDT": 1798648285324,
     "AAVEUSDT": 1798645855942,
     "TAOUSDT": 1798648859783,
-    "UNIUSDT": 1798648254006,
+    "UNIUSDT": 1798704055166,
     "INJUSDT": 1798651252243,
     "LTCUSDT": 1798651888031,
     "HYPEUSDT": 1798641091257,
     "VVVUSDT": 1798643444434,
     "NEARUSDT": 1798638712528,
-    "LINKUSDT": 1798650641207
+    "LINKUSDT": 1798704083922
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -147,12 +147,12 @@
       "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "期现无基差，大户多空比与Taker比均平衡，缺乏明确驱动，观望为宜。",
+      "confidence": 60,
+      "reason": "多空分歧明显，价格跌破短均线呈现震荡回调，大户多空比平衡，暂保持观望以等待明确方向。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T16:30:54.005Z"
+      "at": "2026-12-31T08:00:55.165Z"
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -231,15 +231,39 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧僵持，大户持仓比均衡且缺乏反弹动能，建议暂时观望。",
+      "confidence": 40,
+      "reason": "价格跌破MA20且多空指标均衡，市场陷入僵局缺乏明确上攻动能，暂保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-30T17:10:41.206Z"
+      "at": "2026-12-31T08:01:23.921Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "LINKUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "价格跌破MA20且多空指标均衡，市场陷入僵局缺乏明确上攻动能，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-31T08:01:23.921Z"
+    },
+    {
+      "symbol": "UNIUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "多空分歧明显，价格跌破短均线呈现震荡回调，大户多空比平衡，暂保持观望以等待明确方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2026-12-31T08:00:55.165Z"
+    },
     {
       "symbol": "LTCUSDT",
       "marketType": "NONE",
@@ -697,30 +721,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-29T18:51:26.076Z"
-    },
-    {
-      "symbol": "LTCUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，价格跌破MA20但资金费率与大户持仓平衡，缺乏明确方向，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T18:50:48.491Z"
-    },
-    {
-      "symbol": "UNIUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量极致均衡，基差归零且各项指标无明显倾向，缺乏趋势驱动，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T17:39:36.649Z"
     }
   ]
 }
