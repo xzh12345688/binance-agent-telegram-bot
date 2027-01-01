@@ -18,8 +18,8 @@ export const RISK_LIMITS = {
   maxLeverage: 3,               // 合约硬风控最大杠杆 3x
   maxOpenPositions: 3,          // 最多同时持有 3 个仓位
   maxFundingRateAbs: 0.001,     // 资金费率绝对值超过 0.1% 禁止同向追单
-  defaultTpPct: 1.8,            // 目标止盈 +1.8% (盈亏比 2:1)
-  defaultSlPct: -0.9,           // 目标止损 -0.9%
+  defaultTpPct: 3.0,            // 目标止盈 +3.0% (盈亏比 2:1，适应山寨币波动)
+  defaultSlPct: -1.5,           // 目标止损 -1.5%
   minConfidence: 70,            // 主AI最低开仓置信度
   maxChaseLongPct: 1.2,         // 防追高：高于 MA20 超过 +1.2% 禁止做多
   maxChaseShortPct: -1.2        // 防追空：低于 MA20 超过 -1.2% 禁止做空

@@ -30,17 +30,45 @@ if (fs.existsSync(envPath)) {
   }
 }
 
-const SYMBOLS = [
+const CORE_SYMBOLS = [
   'BTCUSDT', 'ETHUSDT', 'ZECUSDT', 'ARUSDT', 'AAVEUSDT',
   'NEARUSDT', 'HYPEUSDT', 'VVVUSDT', 'INJUSDT', 'UNIUSDT',
-  'ENAUSDT', 'TAOUSDT', 'LTCUSDT', 'LINKUSDT',
-  // 扩充高流动性主流与热门山寨币（共 28 个）
-  'SOLUSDT', 'BNBUSDT', 'XRPUSDT', 'DOGEUSDT', 'SUIUSDT',
-  'AVAXUSDT', 'ADAUSDT', 'APTUSDT', 'OPUSDT', 'ARBUSDT',
-  'SEIUSDT', 'TIAUSDT', 'FETUSDT', 'RENDERUSDT'
+  'ENAUSDT', 'TAOUSDT', 'LTCUSDT', 'LINKUSDT'
 ];
+const EXCLUDED_SYMBOLS = new Set([
+  'USDCUSDT', 'FDUSDUSDT', 'TUSDUSDT', 'USDPUSDT', 'BUSDUSDT', 'DAIUSDT',
+  'USD1USDT', 'UUSDT', 'EURUSDT', 'AEURUSDT', 'EURIUSDT', 'PAXGUSDT',
+  'XAUTUSDT', 'XUSDUSDT', 'RLUSDUSDT', 'BFUSDUSDT'
+]);
+const TARGET_SCAN_COUNT = 50;          // 动态扫描前 50 个币安高流动性币种
 const AI_COOLDOWN_MS = 60 * 60 * 1000; // 同币种 AI 研判冷却 60 分钟
 const MAX_AI_PER_ROUND = 2;            // 优中选优：每轮最多只唤醒异动最显著的 Top 2 币种
+
+async function getTop50HighLiquiditySymbols() {
+  try {
+    const all = await fetch('https://data-api.binance.vision/api/v3/ticker/24hr', { signal: AbortSignal.timeout(8000) }).then(r => r.json());
+    if (!Array.isArray(all)) return CORE_SYMBOLS;
+    const sorted = all
+      .filter(t =>
+        t.symbol.endsWith('USDT') &&
+        !EXCLUDED_SYMBOLS.has(t.symbol) &&
+        !/(UPUSDT|DOWNUSDT|BEARUSDT|BULLUSDT)$/.test(t.symbol) &&
+        !/^(NVDA|SOXL|SOXS|MSTR|SPCX|SNDK|ANT)BUSDT$/.test(t.symbol) &&
+        parseFloat(t.lastPrice) > 0 &&
+        parseFloat(t.quoteVolume) >= 1_000_000
+      )
+      .sort((a, b) => parseFloat(b.quoteVolume) - parseFloat(a.quoteVolume));
+
+    const set = new Set(CORE_SYMBOLS);
+    for (const t of sorted) {
+      if (set.size >= TARGET_SCAN_COUNT) break;
+      set.add(t.symbol);
+    }
+    return Array.from(set);
+  } catch {
+    return CORE_SYMBOLS;
+  }
+}
 
 async function sendTelegram(text) {
   const token = process.env.TELEGRAM_BOT_TOKEN || '';
@@ -133,51 +161,51 @@ async function main() {
   await checkOpenPositionsTpSl(ledger);
   saveMultiLedger(ledger);
 
-  // 2. Layer 0 免费扫描全部 14 个币种，筛选异动候选并按可能性得分排序，每轮仅研判 Top 2
+  // 2. Layer 0 免费扫描前 50 个高流动性币种（批量并发提速），筛选异动候选并仅研判 Top 2
   if (!ledger.lastAiAnalyzedAt) ledger.lastAiAnalyzedAt = {};
   const currentLedger = loadMultiLedger();
   if (!currentLedger.lastAiAnalyzedAt) currentLedger.lastAiAnalyzedAt = {};
 
   if (currentLedger.positions.length < RISK_LIMITS.maxOpenPositions) {
-    const candidates = [];
-    for (const sym of SYMBOLS) {
-      if (currentLedger.positions.some(p => p.symbol === sym)) continue;
+    const symbols = await getTop50HighLiquiditySymbols();
+    const toScan = symbols.filter(sym => {
+      if (currentLedger.positions.some(p => p.symbol === sym)) return false;
       const lastRunTs = currentLedger.lastAiAnalyzedAt[sym] || 0;
-      if (Date.now() - lastRunTs < AI_COOLDOWN_MS) continue;
+      return Date.now() - lastRunTs >= AI_COOLDOWN_MS;
+    });
 
-      try {
-        const snap = await fetchBinanceSpotAndFuturesData(sym);
-        const isTriggered =
-          Math.abs(snap.devMa20Pct) >= 0.5 ||
-          snap.smartMoneyLongShortRatio >= 1.45 ||
-          snap.smartMoneyLongShortRatio <= 0.70 ||
-          Math.abs(snap.fundingRate) >= 0.0002;
+    const candidates = [];
+    // 分批并发扫描（每批 10 个，5 批约 2 秒完成全市场 50 币扫描）
+    for (let i = 0; i < toScan.length; i += 10) {
+      const batch = toScan.slice(i, i + 10);
+      await Promise.all(batch.map(async sym => {
+        try {
+          const snap = await fetchBinanceSpotAndFuturesData(sym);
+          const isTriggered =
+            Math.abs(snap.devMa20Pct) >= 0.5 ||
+            snap.smartMoneyLongShortRatio >= 1.45 ||
+            snap.smartMoneyLongShortRatio <= 0.70 ||
+            Math.abs(snap.fundingRate) >= 0.0002;
 
-        if (!isTriggered) continue;
+          if (!isTriggered) return;
 
-        // 防追高过滤：若现价已大幅高于 MA20 (+1.2%以上) 且大户并非明显看空，跳过避免高位接盘
-        const isOverextendedHigh = snap.devMa20Pct > RISK_LIMITS.maxChaseLongPct && snap.smartMoneyLongShortRatio >= 0.85;
-        const isOverextendedLow = snap.devMa20Pct < RISK_LIMITS.maxChaseShortPct && snap.smartMoneyLongShortRatio <= 1.25;
-        if (isOverextendedHigh || isOverextendedLow) {
-          console.log(`🛡️ [${sym}] 触发防追高/追空过滤 (MA20偏离 ${snap.devMa20Pct.toFixed(2)}%)，跳过`);
-          continue;
-        }
+          const isOverextendedHigh = snap.devMa20Pct > RISK_LIMITS.maxChaseLongPct && snap.smartMoneyLongShortRatio >= 0.85;
+          const isOverextendedLow = snap.devMa20Pct < RISK_LIMITS.maxChaseShortPct && snap.smartMoneyLongShortRatio <= 1.25;
+          if (isOverextendedHigh || isOverextendedLow) return;
 
-        // 综合异动可能性评分：优先处于健康启动/回踩区间的异动标的
-        const score =
-          Math.abs(snap.devMa20Pct) +
-          Math.abs(snap.smartMoneyLongShortRatio - 1) * 1.5 +
-          Math.abs(snap.fundingRate) * 2000;
+          const score =
+            Math.abs(snap.devMa20Pct) +
+            Math.abs(snap.smartMoneyLongShortRatio - 1) * 1.5 +
+            Math.abs(snap.fundingRate) * 2000;
 
-        candidates.push({ sym, snap, score });
-      } catch (e) {
-        console.error(`Layer 0 扫描 ${sym} 异常:`, e.message);
-      }
+          candidates.push({ sym, snap, score });
+        } catch (_) {}
+      }));
     }
 
     candidates.sort((a, b) => b.score - a.score);
     const topCandidates = candidates.slice(0, MAX_AI_PER_ROUND);
-    console.log(`🔍 Layer 0 扫描完成：${candidates.length} 个币种达标，优中选优取 Top ${topCandidates.length}: [${topCandidates.map(c => `${c.sym}(${c.score.toFixed(2)})`).join(', ')}]`);
+    console.log(`🔍 Layer 0 扫描前 ${symbols.length} 高流动性币完成：${candidates.length} 个达标，优中选优取 Top ${topCandidates.length}: [${topCandidates.map(c => `${c.sym}(${c.score.toFixed(2)})`).join(', ')}]`);
 
     for (let i = 0; i < topCandidates.length; i++) {
       const { sym } = topCandidates[i];
