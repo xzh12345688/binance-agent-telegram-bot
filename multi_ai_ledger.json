@@ -69,7 +69,7 @@
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798793453610,
     "MINAUSDT": 1798793909937,
-    "WLDUSDT": 1798793945437,
+    "WLDUSDT": 1798797654335,
     "TURBOUSDT": 1798795844887,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798797049908
@@ -281,15 +281,15 @@
     },
     "WLDUSDT": {
       "symbol": "WLDUSDT",
-      "marketType": "NONE",
+      "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧大，价格弱势下跌，大户持仓无明显倾向，基差持平，建议观望等待明确信号。",
+      "confidence": 45,
+      "reason": "多空博弈均衡，持仓与资金费率暗示潜在变盘，但下跌趋势未改，暂保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:59:05.437Z"
+      "at": "2027-01-01T10:00:54.334Z"
     },
     "TURBOUSDT": {
       "symbol": "TURBOUSDT",
@@ -329,6 +329,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "WLDUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空博弈均衡，持仓与资金费率暗示潜在变盘，但下跌趋势未改，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:00:54.334Z"
+    },
     {
       "symbol": "C98USDT",
       "marketType": "NONE",
@@ -798,18 +810,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T13:41:25.073Z"
-    },
-    {
-      "symbol": "ENAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空力量极度均衡，聪明钱观望且缺乏催化剂，暂无明显交易边缘，选择观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T13:40:56.427Z"
     }
   ]
 }
