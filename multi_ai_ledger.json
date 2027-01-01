@@ -66,7 +66,8 @@
     "VVVUSDT": 1798742437769,
     "NEARUSDT": 1798791637385,
     "LINKUSDT": 1798791665876,
-    "TIAUSDT": 1798792846199
+    "TIAUSDT": 1798792846199,
+    "ADAUSDT": 1798793453610
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -248,9 +249,33 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T08:40:46.198Z"
+    },
+    "ADAUSDT": {
+      "symbol": "ADAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈极端均衡，成交低迷且缺乏方向性动能，建议保持观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T08:50:53.608Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ADAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈极端均衡，成交低迷且缺乏方向性动能，建议保持观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T08:50:53.608Z"
+    },
     {
       "symbol": "TIAUSDT",
       "marketType": "NONE",
@@ -722,18 +747,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T12:21:24.752Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "价格稳于均线上方但多空均衡，缺乏新资金承接，建议观望以防范冲高回落风险。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T12:20:48.022Z"
     }
   ]
 }
