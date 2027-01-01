@@ -33,7 +33,11 @@ if (fs.existsSync(envPath)) {
 const SYMBOLS = [
   'BTCUSDT', 'ETHUSDT', 'ZECUSDT', 'ARUSDT', 'AAVEUSDT',
   'NEARUSDT', 'HYPEUSDT', 'VVVUSDT', 'INJUSDT', 'UNIUSDT',
-  'ENAUSDT', 'TAOUSDT', 'LTCUSDT', 'LINKUSDT'
+  'ENAUSDT', 'TAOUSDT', 'LTCUSDT', 'LINKUSDT',
+  // 扩充高流动性主流与热门山寨币（共 28 个）
+  'SOLUSDT', 'BNBUSDT', 'XRPUSDT', 'DOGEUSDT', 'SUIUSDT',
+  'AVAXUSDT', 'ADAUSDT', 'APTUSDT', 'OPUSDT', 'ARBUSDT',
+  'SEIUSDT', 'TIAUSDT', 'FETUSDT', 'RENDERUSDT'
 ];
 const AI_COOLDOWN_MS = 60 * 60 * 1000; // 同币种 AI 研判冷却 60 分钟
 const MAX_AI_PER_ROUND = 2;            // 优中选优：每轮最多只唤醒异动最显著的 Top 2 币种
