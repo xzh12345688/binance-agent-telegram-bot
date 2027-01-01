@@ -84,7 +84,7 @@
     "PROVEUSDT": 1798803044168,
     "PEPEUSDT": 1798803671033,
     "FFUSDT": 1798809054101,
-    "ARBUSDT": 1798804910985,
+    "ARBUSDT": 1798811438640,
     "XPLUSDT": 1798807267953,
     "BICOUSDT": 1798807844930
   },
@@ -479,11 +479,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空分歧显著且价格承压MA20弱势震荡，成交与大户持仓比均呈中性，暂无明确方向，建议观望。",
+      "reason": "多空力量绝对均衡，成交额低迷且缺乏突破动能，短期面临变盘震荡风险，建议暂不操作。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T12:01:50.984Z"
+      "at": "2027-01-01T13:50:38.639Z"
     },
     "XPLUSDT": {
       "symbol": "XPLUSDT",
@@ -511,6 +511,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ARBUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量绝对均衡，成交额低迷且缺乏突破动能，短期面临变盘震荡风险，建议暂不操作。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T13:50:38.639Z"
+    },
     {
       "symbol": "SUIUSDT",
       "marketType": "NONE",
@@ -980,18 +992,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T09:20:45.385Z"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，基差归零且成交低迷缺乏上攻动能，暂无明确方向，建议观望等待。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T09:11:31.287Z"
     }
   ]
 }
