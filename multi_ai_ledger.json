@@ -60,7 +60,7 @@
     "AAVEUSDT": 1798798233799,
     "TAOUSDT": 1798799448691,
     "UNIUSDT": 1798743572615,
-    "INJUSDT": 1798743654391,
+    "INJUSDT": 1798802479056,
     "LTCUSDT": 1798744238217,
     "HYPEUSDT": 1798800646411,
     "VVVUSDT": 1798742437769,
@@ -69,7 +69,7 @@
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798798266008,
     "MINAUSDT": 1798800041156,
-    "WLDUSDT": 1798797654335,
+    "WLDUSDT": 1798802445694,
     "TURBOUSDT": 1798795844887,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798797049908,
@@ -172,12 +172,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 0,
-      "reason": "市场多空力量极度均衡，成交量低迷且缺乏趋势动能，多空辩手意见相左，当前阶段观望为宜。",
+      "confidence": 50,
+      "reason": "多空力量均衡，成交量低迷且缺乏上行催化剂，观望情绪浓厚，暂不执行交易。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T19:00:54.390Z"
+      "at": "2027-01-01T11:21:19.055Z"
     },
     "LTCUSDT": {
       "symbol": "LTCUSDT",
@@ -289,15 +289,15 @@
     },
     "WLDUSDT": {
       "symbol": "WLDUSDT",
-      "marketType": "SPOT",
+      "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "多空博弈均衡，持仓与资金费率暗示潜在变盘，但下跌趋势未改，暂保持观望。",
+      "confidence": 40,
+      "reason": "多空分歧剧烈，24h跌幅超6%且大户多空比持平，缺乏明确单边催化，暂保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:00:54.334Z"
+      "at": "2027-01-01T11:20:45.693Z"
     },
     "TURBOUSDT": {
       "symbol": "TURBOUSDT",
@@ -433,6 +433,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "INJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量均衡，成交量低迷且缺乏上行催化剂，观望情绪浓厚，暂不执行交易。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T11:21:19.055Z"
+    },
+    {
+      "symbol": "WLDUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧剧烈，24h跌幅超6%且大户多空比持平，缺乏明确单边催化，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T11:20:45.693Z"
+    },
     {
       "symbol": "SOLUSDT",
       "marketType": "SPOT",
@@ -890,30 +914,6 @@
       ],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T18:58:55.879Z"
-    },
-    {
-      "symbol": "NEARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空数据完全平衡，缺乏上攻动能且存在变盘风险，建议暂持币观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T18:50:41.259Z"
-    },
-    {
-      "symbol": "VVVUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空博弈均衡，成交清淡且跌破短均线，缺乏明确方向，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T18:40:37.768Z"
     }
   ]
 }
