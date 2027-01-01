@@ -1,7 +1,8 @@
 {
   "initialBalanceUsdt": 1000,
-  "cashUsdt": 843.2680352097844,
-  "positions": [
+  "cashUsdt": 1004.012299339611,
+  "positions": [],
+  "history": [
     {
       "symbol": "ENJUSDT",
       "marketType": "FUTURES",
@@ -15,10 +16,13 @@
       "reason": "深跌14.5%后资金费率深度负值且持仓量维持高位，超卖严重，具备极强轧空反弹动能。",
       "openedAt": "2027-01-01T15:40:36.195Z",
       "lastPrice": 0.01838,
-      "unrealizedPnlUsdt": 8.561835478455514
-    }
-  ],
-  "history": [
+      "unrealizedPnlUsdt": 8.561835478455514,
+      "exitPrice": 0.01851,
+      "pnlUsdt": 10.744264129826496,
+      "roePct": 7.162842753217663,
+      "closeType": "TAKE_PROFIT",
+      "closedAt": "2027-01-01T17:20:29.820Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "FUTURES",
@@ -61,10 +65,10 @@
     }
   ],
   "stats": {
-    "totalTrades": 2,
-    "wins": 0,
+    "totalTrades": 3,
+    "wins": 1,
     "losses": 2,
-    "realizedPnlUsdt": -6.731964790215636
+    "realizedPnlUsdt": 4.01229933961086
   },
   "lastDailySummaryDate": "2027-01-01",
   "lastAiAnalyzedAt": {
