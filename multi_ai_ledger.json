@@ -57,7 +57,7 @@
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798790480636,
-    "AAVEUSDT": 1798726236506,
+    "AAVEUSDT": 1798798233799,
     "TAOUSDT": 1798795245385,
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798743654391,
@@ -67,7 +67,7 @@
     "NEARUSDT": 1798791637385,
     "LINKUSDT": 1798791665876,
     "TIAUSDT": 1798792846199,
-    "ADAUSDT": 1798793453610,
+    "ADAUSDT": 1798798266008,
     "MINAUSDT": 1798793909937,
     "WLDUSDT": 1798797654335,
     "TURBOUSDT": 1798795844887,
@@ -129,11 +129,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "成交量低迷且多空比胶着，缺乏明确方向驱动，建议保持观望。",
+      "reason": "成交量低迷且多空力量均衡，缺乏明确催化剂，建议观望等待变盘方向。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T14:10:36.505Z"
+      "at": "2027-01-01T10:10:33.798Z"
     },
     "TAOUSDT": {
       "symbol": "TAOUSDT",
@@ -261,11 +261,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空博弈极端均衡，成交低迷且缺乏方向性动能，建议保持观望等待变盘。",
+      "reason": "多空力量均衡且价格承压于MA20下方，基差归零观望情绪浓厚，暂无明确方向，建议保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:50:53.608Z"
+      "at": "2027-01-01T10:11:06.007Z"
     },
     "MINAUSDT": {
       "symbol": "MINAUSDT",
@@ -329,6 +329,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ADAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量均衡且价格承压于MA20下方，基差归零观望情绪浓厚，暂无明确方向，建议保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:11:06.007Z"
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "成交量低迷且多空力量均衡，缺乏明确催化剂，建议观望等待变盘方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:10:33.798Z"
+    },
     {
       "symbol": "WLDUSDT",
       "marketType": "SPOT",
@@ -786,30 +810,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T14:20:40.006Z"
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "成交量低迷且多空比胶着，缺乏明确方向驱动，建议保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T14:10:36.505Z"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "价格稳居均线上方但多空动能均衡，期现基差归零缺乏追高意愿，暂持币观望等待更明确信号。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T13:41:25.073Z"
     }
   ]
 }
