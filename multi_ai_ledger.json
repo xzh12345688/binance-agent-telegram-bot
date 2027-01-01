@@ -58,7 +58,7 @@
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798790480636,
     "AAVEUSDT": 1798803072524,
-    "TAOUSDT": 1798803635963,
+    "TAOUSDT": 1798808490034,
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798802479056,
     "LTCUSDT": 1798744238217,
@@ -68,7 +68,7 @@
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798798266008,
-    "MINAUSDT": 1798804237056,
+    "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798802445694,
     "TURBOUSDT": 1798804874964,
     "PUMPUSDT": 1798795873541,
@@ -154,12 +154,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "多空持仓与Taker比率极度均衡，成交量偏低且缺乏突破动能，建议观望等待明确变盘信号。",
+      "confidence": 40,
+      "reason": "多空分歧明显，资金费率虽负但持仓与成交低迷，缺乏明确趋势，选择观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:40:35.962Z"
+      "at": "2027-01-01T13:01:30.033Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -283,17 +283,15 @@
     },
     "MINAUSDT": {
       "symbol": "MINAUSDT",
-      "marketType": "SPOT",
-      "action": "LONG",
+      "marketType": "NONE",
+      "action": "HOLD",
       "leverage": 1,
-      "confidence": 65,
-      "reason": "MINA深跌近9%，资金费率极度负值且大户持仓均衡，空头过度拥挤存反弹预期，现货轻仓试多。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 65% < 门槛 70%"
-      ],
+      "confidence": 50,
+      "reason": "多空分歧明显，大户多空比平衡且Taker比居中，缺乏趋势性信号，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:50:37.055Z"
+      "at": "2027-01-01T13:01:00.482Z"
     },
     "WLDUSDT": {
       "symbol": "WLDUSDT",
@@ -513,6 +511,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧明显，资金费率虽负但持仓与成交低迷，缺乏明确趋势，选择观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T13:01:30.033Z"
+    },
+    {
+      "symbol": "MINAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显，大户多空比平衡且Taker比居中，缺乏趋势性信号，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T13:01:00.482Z"
+    },
     {
       "symbol": "BICOUSDT",
       "marketType": "NONE",
@@ -970,30 +992,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T08:58:29.936Z"
-    },
-    {
-      "symbol": "ADAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空博弈极端均衡，成交低迷且缺乏方向性动能，建议保持观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:50:53.608Z"
-    },
-    {
-      "symbol": "TIAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "成交量低迷，期现基差为零且多空均衡，缺乏方向性突破动能，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:40:46.198Z"
     }
   ]
 }
