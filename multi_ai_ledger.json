@@ -58,7 +58,7 @@
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798790480636,
     "AAVEUSDT": 1798803072524,
-    "TAOUSDT": 1798808490034,
+    "TAOUSDT": 1798812668346,
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798802479056,
     "LTCUSDT": 1798744238217,
@@ -79,7 +79,7 @@
     "COWUSDT": 1798800674845,
     "HBARUSDT": 1798801255079,
     "ZAMAUSDT": 1798801283480,
-    "ENJUSDT": 1798806034928,
+    "ENJUSDT": 1798812638816,
     "SOLUSDT": 1798801864765,
     "PROVEUSDT": 1798803044168,
     "PEPEUSDT": 1798803671033,
@@ -155,12 +155,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧明显，资金费率虽负但持仓与成交低迷，缺乏明确趋势，选择观望。",
+      "confidence": 50,
+      "reason": "多空博弈均衡，资金费率虽负但持仓与成交比中性，缺乏明确单边动能，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T13:01:30.033Z"
+      "at": "2027-01-01T14:11:08.345Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -420,11 +420,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "深跌后虽有均值回归预期但下行趋势未改，多空力量均衡，暂不操作。",
+      "reason": "暴跌16.5%后多空极度均衡，虽有负费率超跌预期但缺乏动能配合，观望为宜。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T12:20:34.927Z"
+      "at": "2027-01-01T14:10:38.816Z"
     },
     "SOLUSDT": {
       "symbol": "SOLUSDT",
@@ -524,6 +524,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈均衡，资金费率虽负但持仓与成交比中性，缺乏明确单边动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T14:11:08.345Z"
+    },
+    {
+      "symbol": "ENJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "暴跌16.5%后多空极度均衡，虽有负费率超跌预期但缺乏动能配合，观望为宜。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T14:10:38.816Z"
+    },
     {
       "symbol": "ALGOUSDT",
       "marketType": "NONE",
@@ -981,30 +1005,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T09:50:49.907Z"
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量极端均衡，各项指标无明显指引，短线缺乏催化，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T09:31:13.540Z"
-    },
-    {
-      "symbol": "TURBOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧显著，持仓高企但聪明钱观望，缺乏明确趋势，建议暂不操作。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T09:30:44.887Z"
     }
   ]
 }
