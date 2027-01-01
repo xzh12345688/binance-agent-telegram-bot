@@ -56,9 +56,9 @@
     "ETHUSDT": 1798727484265,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798724456427,
-    "ARUSDT": 1798743535879,
+    "ARUSDT": 1798790480636,
     "AAVEUSDT": 1798726236506,
-    "TAOUSDT": 1798746641898,
+    "TAOUSDT": 1798790452014,
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798743654391,
     "LTCUSDT": 1798744238217,
@@ -94,17 +94,15 @@
     },
     "ARUSDT": {
       "symbol": "ARUSDT",
-      "marketType": "SPOT",
-      "action": "LONG",
+      "marketType": "NONE",
+      "action": "HOLD",
       "leverage": 1,
-      "confidence": 65,
-      "reason": "大户多头占优且主动买盘积极，回调破均线提供逢低吸筹机会，现货分批轻仓布局。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 65% < 门槛 70%"
-      ],
+      "confidence": 40,
+      "reason": "成交量低迷且多空力量均衡，缺乏明确趋势，建议保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T18:58:55.879Z"
+      "at": "2027-01-01T08:01:20.635Z"
     },
     "ZECUSDT": {
       "symbol": "ZECUSDT",
@@ -135,12 +133,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均势，持仓量与大户多空比平衡，市场观望情绪浓厚，缺乏明确驱动方向，建议暂不操作。",
+      "confidence": 40,
+      "reason": "多空持仓均衡且聪明钱观望，虽然资金费率负值但缺乏主动买盘配合，短期方向不明，选择观望等待变盘。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T19:50:41.898Z"
+      "at": "2027-01-01T08:00:52.013Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -240,6 +238,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "成交量低迷且多空力量均衡，缺乏明确趋势，建议保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T08:01:20.635Z"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空持仓均衡且聪明钱观望，虽然资金费率负值但缺乏主动买盘配合，短期方向不明，选择观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T08:00:52.013Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "SPOT",
@@ -699,30 +721,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T11:20:43.264Z"
-    },
-    {
-      "symbol": "LTCUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空持仓比均衡，资金费率平和且成交清淡，市场方向不明，暂避变盘风险。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T11:01:09.079Z"
-    },
-    {
-      "symbol": "ENAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空博弈均衡，持仓量与大户持仓比无明显倾向，缺乏上行催化剂，维持观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T10:50:52.497Z"
     }
   ]
 }
