@@ -86,7 +86,8 @@
     "FFUSDT": 1798809054101,
     "ARBUSDT": 1798811438640,
     "XPLUSDT": 1798807267953,
-    "BICOUSDT": 1798807844930
+    "BICOUSDT": 1798807844930,
+    "ALGOUSDT": 1798812058360
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -508,9 +509,33 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T12:50:44.929Z"
+    },
+    "ALGOUSDT": {
+      "symbol": "ALGOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 0,
+      "reason": "市场成交清淡，多空力量均衡且均值回归动能不足，缺乏明确交易机会，选择观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T14:00:58.358Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ALGOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 0,
+      "reason": "市场成交清淡，多空力量均衡且均值回归动能不足，缺乏明确交易机会，选择观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T14:00:58.358Z"
+    },
     {
       "symbol": "ARBUSDT",
       "marketType": "NONE",
@@ -980,18 +1005,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T09:30:44.887Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空极度平衡且主动买卖比无倾向，缺乏趋势驱动，暂观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T09:20:45.385Z"
     }
   ]
 }
