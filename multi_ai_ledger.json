@@ -85,7 +85,8 @@
     "PEPEUSDT": 1798803671033,
     "FFUSDT": 1798804265500,
     "ARBUSDT": 1798804910985,
-    "XPLUSDT": 1798807267953
+    "XPLUSDT": 1798807267953,
+    "BICOUSDT": 1798807844930
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -497,9 +498,33 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T12:41:07.952Z"
+    },
+    "BICOUSDT": {
+      "symbol": "BICOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧巨大，负费率与高持仓暗示剧烈波动风险，暂不进场。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T12:50:44.929Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "BICOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧巨大，负费率与高持仓暗示剧烈波动风险，暂不进场。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T12:50:44.929Z"
+    },
     {
       "symbol": "XPLUSDT",
       "marketType": "NONE",
@@ -969,18 +994,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T08:40:46.198Z"
-    },
-    {
-      "symbol": "LINKUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空力量高度均衡且成交清淡，无明确驱动，观望为宜。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:21:05.875Z"
     }
   ]
 }
