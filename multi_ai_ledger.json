@@ -83,7 +83,7 @@
     "SOLUSDT": 1798801864765,
     "PROVEUSDT": 1798803044168,
     "PEPEUSDT": 1798803671033,
-    "FFUSDT": 1798804265500,
+    "FFUSDT": 1798809054101,
     "ARBUSDT": 1798804910985,
     "XPLUSDT": 1798807267953,
     "BICOUSDT": 1798807844930
@@ -466,12 +466,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "合约持仓量归零且大户观望，流动性与资金面不足，暂不参与操作。",
+      "confidence": 0,
+      "reason": "持仓量归零且流动性匮乏，缺乏趋势驱动力，暂无操作价值。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:51:05.498Z"
+      "at": "2027-01-01T13:10:54.101Z"
     },
     "ARBUSDT": {
       "symbol": "ARBUSDT",
@@ -511,6 +511,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "FFUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 0,
+      "reason": "持仓量归零且流动性匮乏，缺乏趋势驱动力，暂无操作价值。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T13:10:54.101Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "NONE",
@@ -980,18 +992,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T08:59:05.437Z"
-    },
-    {
-      "symbol": "MINAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "MINA深跌后资金费率虽极负，但盘面动能均衡且弱势盘整，暂无明确反转信号，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:58:29.936Z"
     }
   ]
 }
