@@ -62,7 +62,7 @@
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798802479056,
     "LTCUSDT": 1798744238217,
-    "HYPEUSDT": 1798800646411,
+    "HYPEUSDT": 1798807236989,
     "VVVUSDT": 1798742437769,
     "NEARUSDT": 1798791637385,
     "LINKUSDT": 1798798877521,
@@ -84,7 +84,8 @@
     "PROVEUSDT": 1798803044168,
     "PEPEUSDT": 1798803671033,
     "FFUSDT": 1798804265500,
-    "ARBUSDT": 1798804910985
+    "ARBUSDT": 1798804910985,
+    "XPLUSDT": 1798807267953
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -197,15 +198,15 @@
     },
     "HYPEUSDT": {
       "symbol": "HYPEUSDT",
-      "marketType": "HOLD",
+      "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空情绪均衡，多空比及Taker比均无明显倾向，观望等待方向明确。",
+      "reason": "多空指标极致均衡，基差归零且大户观望，缺乏催化剂驱动，暂无明确方向，建议观望等待变盘。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:50:46.410Z"
+      "at": "2027-01-01T12:40:36.988Z"
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
@@ -484,9 +485,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T12:01:50.984Z"
+    },
+    "XPLUSDT": {
+      "symbol": "XPLUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空极度平衡，资金费率中性且成交量偏低，大户观望无明显方向，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T12:41:07.952Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "XPLUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空极度平衡，资金费率中性且成交量偏低，大户观望无明显方向，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T12:41:07.952Z"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空指标极致均衡，基差归零且大户观望，缺乏催化剂驱动，暂无明确方向，建议观望等待变盘。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T12:40:36.988Z"
+    },
     {
       "symbol": "C98USDT",
       "marketType": "NONE",
@@ -944,30 +981,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T08:21:05.875Z"
-    },
-    {
-      "symbol": "NEARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 0,
-      "reason": "市场多空情绪极度平衡，资金与成交清淡，缺乏明确催化剂，暂无操作价值，维持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:20:37.385Z"
-    },
-    {
-      "symbol": "ENAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 0,
-      "reason": "多空力量极端均衡且大户观望，资金费率中性，缺乏增量信号，建议暂时观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:11:03.666Z"
     }
   ]
 }
