@@ -70,7 +70,7 @@
     "ADAUSDT": 1798798266008,
     "MINAUSDT": 1798804237056,
     "WLDUSDT": 1798802445694,
-    "TURBOUSDT": 1798795844887,
+    "TURBOUSDT": 1798804874964,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798797049908,
     "SUIUSDT": 1798798843261,
@@ -83,7 +83,8 @@
     "SOLUSDT": 1798801864765,
     "PROVEUSDT": 1798803044168,
     "PEPEUSDT": 1798803671033,
-    "FFUSDT": 1798804265500
+    "FFUSDT": 1798804265500,
+    "ARBUSDT": 1798804910985
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -309,12 +310,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧显著，持仓高企但聪明钱观望，缺乏明确趋势，建议暂不操作。",
+      "confidence": 40,
+      "reason": "多空分歧剧烈，聪明钱与Taker比率中性，缺乏明确趋势信号，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T09:30:44.887Z"
+      "at": "2027-01-01T12:01:14.963Z"
     },
     "PUMPUSDT": {
       "symbol": "PUMPUSDT",
@@ -471,9 +472,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T11:51:05.498Z"
+    },
+    "ARBUSDT": {
+      "symbol": "ARBUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧显著且价格承压MA20弱势震荡，成交与大户持仓比均呈中性，暂无明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T12:01:50.984Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ARBUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧显著且价格承压MA20弱势震荡，成交与大户持仓比均呈中性，暂无明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T12:01:50.984Z"
+    },
+    {
+      "symbol": "TURBOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧剧烈，聪明钱与Taker比率中性，缺乏明确趋势信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T12:01:14.963Z"
+    },
     {
       "symbol": "FFUSDT",
       "marketType": "NONE",
@@ -931,30 +968,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T08:00:52.013Z"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "多空分歧明显，大户持仓均衡且缺乏增量资金，价格小幅偏离MA20，暂无方向性优势，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T20:01:27.846Z"
-    },
-    {
-      "symbol": "NEARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧均衡，现货价格受均线压制且成交量偏弱，缺乏方向性动能，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T20:00:59.195Z"
     }
   ]
 }
