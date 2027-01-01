@@ -1,7 +1,21 @@
 {
   "initialBalanceUsdt": 1000,
-  "cashUsdt": 993.2680352097844,
-  "positions": [],
+  "cashUsdt": 843.2680352097844,
+  "positions": [
+    {
+      "symbol": "ENJUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "marginUsd": 150,
+      "notionalUsd": 300,
+      "entryPrice": 0.01787,
+      "tpPct": 3,
+      "slPct": -1.5,
+      "reason": "深跌14.5%后资金费率深度负值且持仓量维持高位，超卖严重，具备极强轧空反弹动能。",
+      "openedAt": "2027-01-01T15:40:36.195Z"
+    }
+  ],
   "history": [
     {
       "symbol": "TAOUSDT",
@@ -79,7 +93,7 @@
     "COWUSDT": 1798800674845,
     "HBARUSDT": 1798801255079,
     "ZAMAUSDT": 1798801283480,
-    "ENJUSDT": 1798812638816,
+    "ENJUSDT": 1798818036197,
     "SOLUSDT": 1798801864765,
     "PROVEUSDT": 1798803044168,
     "PEPEUSDT": 1798803671033,
@@ -419,15 +433,15 @@
     },
     "ENJUSDT": {
       "symbol": "ENJUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "暴跌16.5%后多空极度均衡，虽有负费率超跌预期但缺乏动能配合，观望为宜。",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 75,
+      "reason": "深跌14.5%后资金费率深度负值且持仓量维持高位，超卖严重，具备极强轧空反弹动能。",
       "riskPassed": true,
       "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T14:10:38.816Z"
+      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
+      "at": "2027-01-01T15:40:36.196Z"
     },
     "SOLUSDT": {
       "symbol": "SOLUSDT",
@@ -539,6 +553,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ENJUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 75,
+      "reason": "深跌14.5%后资金费率深度负值且持仓量维持高位，超卖严重，具备极强轧空反弹动能。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
+      "at": "2027-01-01T15:40:36.196Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "NONE",
@@ -1010,18 +1036,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T10:21:17.520Z"
-    },
-    {
-      "symbol": "SUIUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空动能均衡，大户比持平，期现基差归零，市场缺乏明确方向，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:20:43.261Z"
     }
   ]
 }
