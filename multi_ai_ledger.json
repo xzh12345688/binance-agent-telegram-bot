@@ -71,7 +71,8 @@
     "MINAUSDT": 1798793909937,
     "WLDUSDT": 1798793945437,
     "TURBOUSDT": 1798795844887,
-    "PUMPUSDT": 1798795873541
+    "PUMPUSDT": 1798795873541,
+    "C98USDT": 1798797049908
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -313,9 +314,33 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T09:31:13.540Z"
+    },
+    "C98USDT": {
+      "symbol": "C98USDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "持仓量归零且基差异常，大涨后无杠杆资金承接，观望为主。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T09:50:49.907Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "C98USDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "持仓量归零且基差异常，大涨后无杠杆资金承接，观望为主。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T09:50:49.907Z"
+    },
     {
       "symbol": "PUMPUSDT",
       "marketType": "NONE",
@@ -785,18 +810,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T13:40:56.427Z"
-    },
-    {
-      "symbol": "LINKUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "多空均衡且成交额偏低，虽然站上MA20但缺乏上攻动能，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T13:30:50.656Z"
     }
   ]
 }
