@@ -78,7 +78,9 @@
     "MONUSDT": 1798800075719,
     "COWUSDT": 1798800674845,
     "HBARUSDT": 1798801255079,
-    "ZAMAUSDT": 1798801283480
+    "ZAMAUSDT": 1798801283480,
+    "ENJUSDT": 1798801835982,
+    "SOLUSDT": 1798801864765
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -404,9 +406,57 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T11:01:23.479Z"
+    },
+    "ENJUSDT": {
+      "symbol": "ENJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "暴跌后多空分歧大，资金费率负向且持仓未清，观望为主。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T11:10:35.981Z"
+    },
+    "SOLUSDT": {
+      "symbol": "SOLUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量极度均衡，大户与Taker比均无明显倾向，缺乏量能配合，暂持币观望变盘方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T11:11:04.764Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "SOLUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量极度均衡，大户与Taker比均无明显倾向，缺乏量能配合，暂持币观望变盘方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T11:11:04.764Z"
+    },
+    {
+      "symbol": "ENJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "暴跌后多空分歧大，资金费率负向且持仓未清，观望为主。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T11:10:35.981Z"
+    },
     {
       "symbol": "ZAMAUSDT",
       "marketType": "NONE",
@@ -864,30 +914,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T18:40:37.768Z"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "ZEC高位震荡，期现基差归零且多空持仓均衡，短期动能不足，暂行观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T18:30:56.464Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多头势头强劲但现价跌破MA20，聪明钱观望且期现基差归零，多空僵持暂无明确方向，选择观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T18:20:43.860Z"
     }
   ]
 }
