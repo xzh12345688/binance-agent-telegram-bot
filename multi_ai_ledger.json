@@ -69,7 +69,7 @@
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798798266008,
     "MINAUSDT": 1798808460482,
-    "WLDUSDT": 1798802445694,
+    "WLDUSDT": 1798814446517,
     "TURBOUSDT": 1798804874964,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798806063573,
@@ -302,12 +302,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧剧烈，24h跌幅超6%且大户多空比持平，缺乏明确单边催化，暂保持观望。",
+      "confidence": 50,
+      "reason": "多空分歧大且盘面缩量僵局，缺乏趋势动能，建议暂时观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:20:45.693Z"
+      "at": "2027-01-01T14:40:46.516Z"
     },
     "TURBOUSDT": {
       "symbol": "TURBOUSDT",
@@ -539,6 +539,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "WLDUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧大且盘面缩量僵局，缺乏趋势动能，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T14:40:46.516Z"
+    },
     {
       "symbol": "AVAXUSDT",
       "marketType": "NONE",
@@ -1010,18 +1022,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T10:11:06.007Z"
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "成交量低迷且多空力量均衡，缺乏明确催化剂，建议观望等待变盘方向。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:10:33.798Z"
     }
   ]
 }
