@@ -67,7 +67,9 @@
     "NEARUSDT": 1798791637385,
     "LINKUSDT": 1798791665876,
     "TIAUSDT": 1798792846199,
-    "ADAUSDT": 1798793453610
+    "ADAUSDT": 1798793453610,
+    "MINAUSDT": 1798793909937,
+    "WLDUSDT": 1798793945437
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -261,9 +263,57 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T08:50:53.608Z"
+    },
+    "MINAUSDT": {
+      "symbol": "MINAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "MINA深跌后资金费率虽极负，但盘面动能均衡且弱势盘整，暂无明确反转信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T08:58:29.936Z"
+    },
+    "WLDUSDT": {
+      "symbol": "WLDUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧大，价格弱势下跌，大户持仓无明显倾向，基差持平，建议观望等待明确信号。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T08:59:05.437Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "WLDUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧大，价格弱势下跌，大户持仓无明显倾向，基差持平，建议观望等待明确信号。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T08:59:05.437Z"
+    },
+    {
+      "symbol": "MINAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "MINA深跌后资金费率虽极负，但盘面动能均衡且弱势盘整，暂无明确反转信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T08:58:29.936Z"
+    },
     {
       "symbol": "ADAUSDT",
       "marketType": "NONE",
@@ -723,30 +773,6 @@
       ],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T12:40:45.230Z"
-    },
-    {
-      "symbol": "LINKUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "成交量偏低且多空分歧明显，缺乏明确上攻动能，暂持币观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T12:30:46.717Z"
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空持仓结构均衡，聪明钱观望且缺乏催化剂驱动，暂无明确方向，建议保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T12:21:24.752Z"
     }
   ]
 }
