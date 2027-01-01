@@ -76,7 +76,9 @@
     "SUIUSDT": 1798798843261,
     "AMPUSDT": 1798799476907,
     "MONUSDT": 1798800075719,
-    "COWUSDT": 1798800674845
+    "COWUSDT": 1798800674845,
+    "HBARUSDT": 1798801255079,
+    "ZAMAUSDT": 1798801283480
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -378,9 +380,57 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T10:51:14.844Z"
+    },
+    "HBARUSDT": {
+      "symbol": "HBARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "成交量低迷且多空力量均衡，缺乏明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T11:00:55.078Z"
+    },
+    "ZAMAUSDT": {
+      "symbol": "ZAMAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧大，成交量萎缩且缺乏向上动能，暂无明确反弹信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T11:01:23.479Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ZAMAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧大，成交量萎缩且缺乏向上动能，暂无明确反弹信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T11:01:23.479Z"
+    },
+    {
+      "symbol": "HBARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "成交量低迷且多空力量均衡，缺乏明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T11:00:55.078Z"
+    },
     {
       "symbol": "COWUSDT",
       "marketType": "NONE",
@@ -838,30 +888,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T18:20:43.860Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均衡，价格承压MA20但动能未衰，暂无方向性优势，保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T17:01:11.139Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空极度均衡，成交量清淡且大户多空比为1，缺乏明确方向，建议观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T16:51:04.470Z"
     }
   ]
 }
