@@ -74,7 +74,7 @@
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798797049908,
     "SUIUSDT": 1798798843261,
-    "AMPUSDT": 1798799476907,
+    "AMPUSDT": 1798805447945,
     "MONUSDT": 1798800075719,
     "COWUSDT": 1798800674845,
     "HBARUSDT": 1798801255079,
@@ -358,12 +358,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 85,
-      "reason": "合约持仓量归零且流动性匮乏，交投极度冷清，缺乏趋势动能，建议观望。",
+      "confidence": 0,
+      "reason": "合约持仓量归零且交投冷清，缺乏趋势动能，观望为主。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:31:16.906Z"
+      "at": "2027-01-01T12:10:47.944Z"
     },
     "MONUSDT": {
       "symbol": "MONUSDT",
@@ -487,6 +487,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "AMPUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 0,
+      "reason": "合约持仓量归零且交投冷清，缺乏趋势动能，观望为主。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T12:10:47.944Z"
+    },
     {
       "symbol": "ARBUSDT",
       "marketType": "NONE",
@@ -956,18 +968,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T08:01:20.635Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空持仓均衡且聪明钱观望，虽然资金费率负值但缺乏主动买盘配合，短期方向不明，选择观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:00:52.013Z"
     }
   ]
 }
