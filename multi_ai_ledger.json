@@ -58,7 +58,7 @@
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798790480636,
     "AAVEUSDT": 1798798233799,
-    "TAOUSDT": 1798795245385,
+    "TAOUSDT": 1798799448691,
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798743654391,
     "LTCUSDT": 1798744238217,
@@ -73,7 +73,8 @@
     "TURBOUSDT": 1798795844887,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798797049908,
-    "SUIUSDT": 1798798843261
+    "SUIUSDT": 1798798843261,
+    "AMPUSDT": 1798799476907
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -141,12 +142,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空极度平衡且主动买卖比无倾向，缺乏趋势驱动，暂观望。",
+      "confidence": 45,
+      "reason": "多空分歧较大，价格于MA20下方弱势震荡，Taker比率平衡，缺乏明确趋势信号，建议暂不操作。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T09:20:45.385Z"
+      "at": "2027-01-01T10:30:48.690Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -339,9 +340,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T10:20:43.261Z"
+    },
+    "AMPUSDT": {
+      "symbol": "AMPUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 85,
+      "reason": "合约持仓量归零且流动性匮乏，交投极度冷清，缺乏趋势动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:31:16.906Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "AMPUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 85,
+      "reason": "合约持仓量归零且流动性匮乏，交投极度冷清，缺乏趋势动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:31:16.906Z"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空分歧较大，价格于MA20下方弱势震荡，Taker比率平衡，缺乏明确趋势信号，建议暂不操作。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:30:48.690Z"
+    },
     {
       "symbol": "LINKUSDT",
       "marketType": "NONE",
@@ -799,30 +836,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T14:40:48.150Z"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "多空分歧明显且大户持仓持平，缺乏增量资金驱动，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T14:31:24.264Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "多空分歧明显，聪明钱与Taker比率均中性，缺乏单边催化剂，建议观望等待明确突破。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T14:30:55.307Z"
     }
   ]
 }
