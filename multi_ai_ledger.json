@@ -52,7 +52,7 @@
   },
   "lastDailySummaryDate": "2027-01-01",
   "lastAiAnalyzedAt": {
-    "ZECUSDT": 1798794691288,
+    "ZECUSDT": 1798815036398,
     "ETHUSDT": 1798727484265,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798791063667,
@@ -129,15 +129,15 @@
     },
     "ZECUSDT": {
       "symbol": "ZECUSDT",
-      "marketType": "SPOT",
+      "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空分歧明显，基差归零且成交低迷缺乏上攻动能，暂无明确方向，建议观望等待。",
+      "reason": "多空博弈陷入僵局，基差归零且大户持仓平衡，短期缺乏明确趋势催化剂，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T09:11:31.287Z"
+      "at": "2027-01-01T14:50:36.397Z"
     },
     "AAVEUSDT": {
       "symbol": "AAVEUSDT",
@@ -539,6 +539,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ZECUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈陷入僵局，基差归零且大户持仓平衡，短期缺乏明确趋势催化剂，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T14:50:36.397Z"
+    },
     {
       "symbol": "WLDUSDT",
       "marketType": "NONE",
@@ -1010,18 +1022,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T10:20:43.261Z"
-    },
-    {
-      "symbol": "ADAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均衡且价格承压于MA20下方，基差归零观望情绪浓厚，暂无明确方向，建议保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:11:06.007Z"
     }
   ]
 }
