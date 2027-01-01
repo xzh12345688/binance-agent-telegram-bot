@@ -62,7 +62,7 @@
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798743654391,
     "LTCUSDT": 1798744238217,
-    "HYPEUSDT": 1798746042314,
+    "HYPEUSDT": 1798800646411,
     "VVVUSDT": 1798742437769,
     "NEARUSDT": 1798791637385,
     "LINKUSDT": 1798798877521,
@@ -75,7 +75,8 @@
     "C98USDT": 1798797049908,
     "SUIUSDT": 1798798843261,
     "AMPUSDT": 1798799476907,
-    "MONUSDT": 1798800075719
+    "MONUSDT": 1798800075719,
+    "COWUSDT": 1798800674845
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -188,15 +189,15 @@
     },
     "HYPEUSDT": {
       "symbol": "HYPEUSDT",
-      "marketType": "SPOT",
+      "marketType": "HOLD",
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "短线涨幅较大且多空比均衡，缺乏明确增量驱动，暂保持观望等待回调机会。",
+      "reason": "多空情绪均衡，多空比及Taker比均无明显倾向，观望等待方向明确。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T19:40:42.314Z"
+      "at": "2027-01-01T10:50:46.410Z"
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
@@ -365,9 +366,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T10:41:15.718Z"
+    },
+    "COWUSDT": {
+      "symbol": "COWUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量均衡但持仓归零，聪明钱观望缺乏增量资金，暂无明确交易机会。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:51:14.844Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "COWUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量均衡但持仓归零，聪明钱观望缺乏增量资金，暂无明确交易机会。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:51:14.844Z"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "marketType": "HOLD",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空情绪均衡，多空比及Taker比均无明显倾向，观望等待方向明确。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:50:46.410Z"
+    },
     {
       "symbol": "MONUSDT",
       "marketType": "NONE",
@@ -825,30 +862,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T16:51:04.470Z"
-    },
-    {
-      "symbol": "VVVUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "多空力量极度均衡，价格跌破MA20但成交量低迷，缺乏明确趋势，建议观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T15:50:44.410Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "价格跌破MA20且多空持仓比均衡，缺乏方向性共识，建议观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T15:41:21.862Z"
     }
   ]
 }
