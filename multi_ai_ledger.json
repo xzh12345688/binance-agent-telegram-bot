@@ -68,13 +68,14 @@
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798798266008,
-    "MINAUSDT": 1798793909937,
+    "MINAUSDT": 1798800041156,
     "WLDUSDT": 1798797654335,
     "TURBOUSDT": 1798795844887,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798797049908,
     "SUIUSDT": 1798798843261,
-    "AMPUSDT": 1798799476907
+    "AMPUSDT": 1798799476907,
+    "MONUSDT": 1798800075719
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -274,12 +275,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "MINA深跌后资金费率虽极负，但盘面动能均衡且弱势盘整，暂无明确反转信号，建议观望。",
+      "confidence": 45,
+      "reason": "深跌12%伴随极度负费率，但大户持仓中性且无明显吸筹迹象，动能偏弱，暂持币观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:58:29.936Z"
+      "at": "2027-01-01T10:40:41.155Z"
     },
     "WLDUSDT": {
       "symbol": "WLDUSDT",
@@ -352,9 +353,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T10:31:16.906Z"
+    },
+    "MONUSDT": {
+      "symbol": "MONUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈均衡，价格跌破MA20但持仓量高，市场观望情绪浓厚，缺乏明确方向，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:41:15.718Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "MONUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈均衡，价格跌破MA20但持仓量高，市场观望情绪浓厚，缺乏明确方向，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:41:15.718Z"
+    },
+    {
+      "symbol": "MINAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "深跌12%伴随极度负费率，但大户持仓中性且无明显吸筹迹象，动能偏弱，暂持币观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T10:40:41.155Z"
+    },
     {
       "symbol": "AMPUSDT",
       "marketType": "NONE",
@@ -812,30 +849,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2026-12-31T15:41:21.862Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空多空博弈激烈，资金费率极度负值但大户多空比持平，多空力量均衡，建议观望等待方向明确。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T15:40:43.396Z"
-    },
-    {
-      "symbol": "INJUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空力量均衡且成交清淡，缺乏趋势驱动，观望为宜。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T14:40:48.150Z"
     }
   ]
 }
