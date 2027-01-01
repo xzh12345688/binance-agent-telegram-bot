@@ -73,7 +73,7 @@
     "TURBOUSDT": 1798804874964,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798806063573,
-    "SUIUSDT": 1798798843261,
+    "SUIUSDT": 1798810837159,
     "AMPUSDT": 1798805447945,
     "MONUSDT": 1798800075719,
     "COWUSDT": 1798800674845,
@@ -347,11 +347,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空动能均衡，大户比持平，期现基差归零，市场缺乏明确方向，建议观望。",
+      "reason": "多空力量极度均衡，关键指标无明显倾向，缺乏增量资金，建议观望等待方向明确。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:20:43.261Z"
+      "at": "2027-01-01T13:40:37.158Z"
     },
     "AMPUSDT": {
       "symbol": "AMPUSDT",
@@ -511,6 +511,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "SUIUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量极度均衡，关键指标无明显倾向，缺乏增量资金，建议观望等待方向明确。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-01T13:40:37.158Z"
+    },
     {
       "symbol": "FFUSDT",
       "marketType": "NONE",
@@ -980,18 +992,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T09:11:31.287Z"
-    },
-    {
-      "symbol": "WLDUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧大，价格弱势下跌，大户持仓无明显倾向，基差持平，建议观望等待明确信号。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:59:05.437Z"
     }
   ]
 }
