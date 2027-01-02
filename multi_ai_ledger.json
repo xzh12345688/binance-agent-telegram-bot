@@ -14,8 +14,8 @@
       "slPct": -1.5,
       "reason": "深度负费率暗示极度看空情绪，高持仓量下轧空风险大，价格站稳MA20，适合博弈空头回补带来的反弹。",
       "openedAt": "2027-01-02T10:00:53.546Z",
-      "lastPrice": 0.0537,
-      "unrealizedPnlUsdt": -1.1131725417440022
+      "lastPrice": 0.0538,
+      "unrealizedPnlUsdt": -0.5565862708720011
     }
   ],
   "history": [
@@ -147,7 +147,7 @@
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798885237182,
     "TURBOUSDT": 1798885255240,
-    "PUMPUSDT": 1798795873541,
+    "PUMPUSDT": 1798885897684,
     "C98USDT": 1798806063573,
     "SUIUSDT": 1798878035580,
     "AMPUSDT": 1798805447945,
@@ -162,7 +162,7 @@
     "FFUSDT": 1798809054101,
     "ARBUSDT": 1798811438640,
     "XPLUSDT": 1798807267953,
-    "BICOUSDT": 1798880453196,
+    "BICOUSDT": 1798885873560,
     "ALGOUSDT": 1798878066819,
     "AVAXUSDT": 1798813276438,
     "FETUSDT": 1798883441280,
@@ -408,12 +408,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量极端均衡，各项指标无明显指引，短线缺乏催化，暂保持观望。",
+      "confidence": 40,
+      "reason": "多空博弈陷入僵局，基差与资金费率中性，大户多空比平衡且缺乏增量资金，建议观望等待方向明确。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T09:31:13.540Z"
+      "at": "2027-01-02T10:31:37.683Z"
     },
     "C98USDT": {
       "symbol": "C98USDT",
@@ -585,15 +585,15 @@
     },
     "BICOUSDT": {
       "symbol": "BICOUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 75,
-      "reason": "极高负资金费率暗示空头过于拥挤，持仓量庞大且多空比均衡，随时可能触发剧烈逼空行情。",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "暴跌近20%且受均线压制，空头势能强劲；虽资金费率极度负值暗示反弹风险，但缺乏企稳信号，暂保持观望。",
       "riskPassed": true,
       "riskNotes": [],
-      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
-      "at": "2027-01-02T09:00:53.195Z"
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:31:13.559Z"
     },
     "ALGOUSDT": {
       "symbol": "ALGOUSDT",
@@ -693,6 +693,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "PUMPUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空博弈陷入僵局，基差与资金费率中性，大户多空比平衡且缺乏增量资金，建议观望等待方向明确。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:31:37.683Z"
+    },
+    {
+      "symbol": "BICOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "暴跌近20%且受均线压制，空头势能强劲；虽资金费率极度负值暗示反弹风险，但缺乏企稳信号，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:31:13.559Z"
+    },
     {
       "symbol": "TURBOUSDT",
       "marketType": "SPOT",
@@ -1154,30 +1178,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T13:01:00.482Z"
-    },
-    {
-      "symbol": "BICOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧巨大，负费率与高持仓暗示剧烈波动风险，暂不进场。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T12:50:44.929Z"
-    },
-    {
-      "symbol": "XPLUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空极度平衡，资金费率中性且成交量偏低，大户观望无明显方向，建议暂时观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T12:41:07.952Z"
     }
   ]
 }
