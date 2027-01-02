@@ -136,7 +136,7 @@
     "ETHUSDT": 1798727484265,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798791063667,
-    "ARUSDT": 1798881068520,
+    "ARUSDT": 1798887670788,
     "AAVEUSDT": 1798803072524,
     "TAOUSDT": 1798884072815,
     "UNIUSDT": 1798743572615,
@@ -167,7 +167,7 @@
     "ARBUSDT": 1798811438640,
     "XPLUSDT": 1798807267953,
     "BICOUSDT": 1798885873560,
-    "ALGOUSDT": 1798878066819,
+    "ALGOUSDT": 1798887651876,
     "AVAXUSDT": 1798813276438,
     "FETUSDT": 1798883441280,
     "QNTUSDT": 1798880481468,
@@ -207,12 +207,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "成交量低迷且大户多空持仓均衡，缺乏增量资金驱动，维持观望态势。",
+      "confidence": 30,
+      "reason": "成交额低迷且多空分歧大，缺乏趋势性机会，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:11:08.519Z"
+      "at": "2027-01-02T11:01:10.787Z"
     },
     "ZECUSDT": {
       "symbol": "ZECUSDT",
@@ -603,12 +603,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧明显，大户多空比持平且缺乏成交量配合，暂无趋势驱动，建议观望。",
+      "confidence": 50,
+      "reason": "多空分歧明显，虽然超跌但缺乏明确反弹动能，资金费率偏负且盘面偏弱，建议暂时观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:21:06.819Z"
+      "at": "2027-01-02T11:00:51.875Z"
     },
     "AVAXUSDT": {
       "symbol": "AVAXUSDT",
@@ -708,6 +708,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 30,
+      "reason": "成交额低迷且多空分歧大，缺乏趋势性机会，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T11:01:10.787Z"
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显，虽然超跌但缺乏明确反弹动能，资金费率偏负且盘面偏弱，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T11:00:51.875Z"
+    },
     {
       "symbol": "DASHUSDT",
       "marketType": "NONE",
@@ -1169,30 +1193,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T14:10:38.816Z"
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 0,
-      "reason": "市场成交清淡，多空力量均衡且均值回归动能不足，缺乏明确交易机会，选择观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T14:00:58.358Z"
-    },
-    {
-      "symbol": "ARBUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量绝对均衡，成交额低迷且缺乏突破动能，短期面临变盘震荡风险，建议暂不操作。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T13:50:38.639Z"
     }
   ]
 }
