@@ -14,8 +14,8 @@
       "slPct": -1.5,
       "reason": "深度负费率暗示极度看空情绪，高持仓量下轧空风险大，价格站稳MA20，适合博弈空头回补带来的反弹。",
       "openedAt": "2027-01-02T10:00:53.546Z",
-      "lastPrice": 0.0538,
-      "unrealizedPnlUsdt": -0.5565862708720011
+      "lastPrice": 0.0535,
+      "unrealizedPnlUsdt": -2.2263450834879657
     }
   ],
   "history": [
@@ -128,7 +128,7 @@
   },
   "lastDailySummaryDate": "2027-01-02",
   "lastAiAnalyzedAt": {
-    "ZECUSDT": 1798815036398,
+    "ZECUSDT": 1798886479995,
     "ETHUSDT": 1798727484265,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798791063667,
@@ -143,7 +143,7 @@
     "NEARUSDT": 1798882839034,
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
-    "ADAUSDT": 1798882265784,
+    "ADAUSDT": 1798886462352,
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798885237182,
     "TURBOUSDT": 1798885255240,
@@ -214,12 +214,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空博弈陷入僵局，基差归零且大户持仓平衡，短期缺乏明确趋势催化剂，建议观望。",
+      "confidence": 40,
+      "reason": "大跌后处于均线上方但成交低迷，多空力量均衡，缺乏明确交易信号。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T14:50:36.397Z"
+      "at": "2027-01-02T10:41:19.995Z"
     },
     "AAVEUSDT": {
       "symbol": "AAVEUSDT",
@@ -355,17 +355,15 @@
     },
     "ADAUSDT": {
       "symbol": "ADAUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 60,
-      "reason": "资金费率深度负值且持仓量较高，虽然空头主导但暗示拥挤，搏短线超跌反弹。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 60% < 门槛 70%"
-      ],
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧较大，价格失守MA20且持仓量回落，暂无明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:31:05.783Z"
+      "at": "2027-01-02T10:41:02.351Z"
     },
     "MINAUSDT": {
       "symbol": "MINAUSDT",
@@ -693,6 +691,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ZECUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "大跌后处于均线上方但成交低迷，多空力量均衡，缺乏明确交易信号。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:41:19.995Z"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧较大，价格失守MA20且持仓量回落，暂无明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:41:02.351Z"
+    },
     {
       "symbol": "PUMPUSDT",
       "marketType": "NONE",
@@ -1154,30 +1176,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T13:10:54.101Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧明显，资金费率虽负但持仓与成交低迷，缺乏明确趋势，选择观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T13:01:30.033Z"
-    },
-    {
-      "symbol": "MINAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，大户多空比平衡且Taker比居中，缺乏趋势性信号，建议观望等待。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T13:01:00.482Z"
     }
   ]
 }
