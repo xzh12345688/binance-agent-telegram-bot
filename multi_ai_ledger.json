@@ -151,14 +151,14 @@
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798894876693,
     "TURBOUSDT": 1798894856281,
-    "PUMPUSDT": 1798893101070,
+    "PUMPUSDT": 1798897866694,
     "C98USDT": 1798806063573,
     "SUIUSDT": 1798878035580,
     "AMPUSDT": 1798805447945,
     "MONUSDT": 1798800075719,
     "COWUSDT": 1798800674845,
     "HBARUSDT": 1798801255079,
-    "ZAMAUSDT": 1798887036342,
+    "ZAMAUSDT": 1798897845464,
     "ENJUSDT": 1798896650231,
     "SOLUSDT": 1798801864765,
     "PROVEUSDT": 1798803044168,
@@ -417,12 +417,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "多空数据完全平衡，技术面弱势但抛压趋缓，缺乏明确趋势信号，建议观望等待方向选择。",
+      "confidence": 40,
+      "reason": "多空分歧明显，技术面弱势下行但抛压或将衰竭，缺乏明确入场信号，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:31:41.069Z"
+      "at": "2027-01-02T13:51:06.693Z"
     },
     "C98USDT": {
       "symbol": "C98USDT",
@@ -502,11 +502,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "大跌14.57%后多空分歧剧烈，资金费率负数但OI与多空比中性，缺乏明确反转信号，建议观望。",
+      "reason": "暴跌后多空分歧大，基差与多空比均中性，暂无明确反转信号，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:50:36.341Z"
+      "at": "2027-01-02T13:50:45.463Z"
     },
     "ENJUSDT": {
       "symbol": "ENJUSDT",
@@ -769,6 +769,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "PUMPUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧明显，技术面弱势下行但抛压或将衰竭，缺乏明确入场信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T13:51:06.693Z"
+    },
+    {
+      "symbol": "ZAMAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "暴跌后多空分歧大，基差与多空比均中性，暂无明确反转信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T13:50:45.463Z"
+    },
     {
       "symbol": "FETUSDT",
       "marketType": "NONE",
@@ -1233,30 +1257,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T10:41:02.351Z"
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空博弈陷入僵局，基差与资金费率中性，大户多空比平衡且缺乏增量资金，建议观望等待方向明确。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:31:37.683Z"
-    },
-    {
-      "symbol": "BICOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "暴跌近20%且受均线压制，空头势能强劲；虽资金费率极度负值暗示反弹风险，但缺乏企稳信号，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:31:13.559Z"
     }
   ]
 }
