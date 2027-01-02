@@ -98,9 +98,9 @@
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798790480636,
     "AAVEUSDT": 1798803072524,
-    "TAOUSDT": 1798812668346,
+    "TAOUSDT": 1798879837661,
     "UNIUSDT": 1798743572615,
-    "INJUSDT": 1798802479056,
+    "INJUSDT": 1798879866250,
     "LTCUSDT": 1798744238217,
     "HYPEUSDT": 1798879264368,
     "VVVUSDT": 1798742437769,
@@ -194,15 +194,17 @@
     },
     "TAOUSDT": {
       "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空博弈均衡，资金费率虽负但持仓与成交比中性，缺乏明确单边动能，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "资金费率深度负值且大户多空均衡，超跌反弹动能显现，轻仓尝试做多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T14:11:08.345Z"
+      "at": "2027-01-02T08:50:37.661Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -221,12 +223,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均衡，成交量低迷且缺乏上行催化剂，观望情绪浓厚，暂不执行交易。",
+      "confidence": 40,
+      "reason": "成交额低迷且主动买卖比均衡，缺乏趋势动能，暂且观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:21:19.055Z"
+      "at": "2027-01-02T08:51:06.249Z"
     },
     "LTCUSDT": {
       "symbol": "LTCUSDT",
@@ -590,6 +592,32 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "INJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "成交额低迷且主动买卖比均衡，缺乏趋势动能，暂且观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T08:51:06.249Z"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "资金费率深度负值且大户多空均衡，超跌反弹动能显现，轻仓尝试做多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T08:50:37.661Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "NONE",
@@ -1049,30 +1077,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T11:10:35.981Z"
-    },
-    {
-      "symbol": "ZAMAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧大，成交量萎缩且缺乏向上动能，暂无明确反弹信号，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:01:23.479Z"
-    },
-    {
-      "symbol": "HBARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "成交量低迷且多空力量均衡，缺乏明确方向，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:00:55.078Z"
     }
   ]
 }
