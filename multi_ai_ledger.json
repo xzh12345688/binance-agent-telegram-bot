@@ -137,9 +137,9 @@
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798908643067,
-    "AAVEUSDT": 1798907480224,
+    "AAVEUSDT": 1798913436671,
     "TAOUSDT": 1798909258198,
-    "UNIUSDT": 1798906237015,
+    "UNIUSDT": 1798913469677,
     "INJUSDT": 1798910469958,
     "LTCUSDT": 1798912863341,
     "HYPEUSDT": 1798906835702,
@@ -237,15 +237,17 @@
     },
     "AAVEUSDT": {
       "symbol": "AAVEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
+      "marketType": "SPOT",
+      "action": "LONG",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "大跌后虽有超跌情绪，但跌破均线且空头格局未改，观望为宜。",
-      "riskPassed": true,
-      "riskNotes": [],
+      "confidence": 65,
+      "reason": "价格跌超6%但守住MA20，短线技术背离且负资金费率暗含反弹动能，择机轻仓做多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T16:31:20.223Z"
+      "at": "2027-01-02T18:10:36.670Z"
     },
     "TAOUSDT": {
       "symbol": "TAOUSDT",
@@ -261,15 +263,15 @@
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
-      "marketType": "SPOT",
+      "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "暴跌后多空分歧大，资金与大户持仓平稳但均线压制，缺乏右侧放量信号，建议观望。",
+      "confidence": 50,
+      "reason": "多空分歧显著且成交与持仓缺乏增量，均值回归动能不足，建议暂持币观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T16:10:37.014Z"
+      "at": "2027-01-02T18:11:09.676Z"
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -832,6 +834,32 @@
   },
   "recentDecisions": [
     {
+      "symbol": "UNIUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧显著且成交与持仓缺乏增量，均值回归动能不足，建议暂持币观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T18:11:09.676Z"
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "marketType": "SPOT",
+      "action": "LONG",
+      "leverage": 1,
+      "confidence": 65,
+      "reason": "价格跌超6%但守住MA20，短线技术背离且负资金费率暗含反弹动能，择机轻仓做多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T18:10:36.670Z"
+    },
+    {
       "symbol": "ICPUSDT",
       "marketType": "NONE",
       "action": "HOLD",
@@ -1294,32 +1322,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T15:00:54.134Z"
-    },
-    {
-      "symbol": "XLMUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "多空分歧严重，大户持仓平衡且资金费率中性，缺乏明确趋势驱动，建议观望等待突破方向。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:51:03.557Z"
-    },
-    {
-      "symbol": "AVNTUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 65,
-      "reason": "资金费率极度负值显示空头过度拥挤，MA20支撑有效，博弈空头回补引发的逼空行情。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 65% < 门槛 70%"
-      ],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:50:40.644Z"
     }
   ]
 }
