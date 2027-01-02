@@ -13,7 +13,9 @@
       "tpPct": 3,
       "slPct": -1.5,
       "reason": "极高负资金费率暗示空头过于拥挤，持仓量庞大且多空比均衡，随时可能触发剧烈逼空行情。",
-      "openedAt": "2027-01-02T09:00:53.194Z"
+      "openedAt": "2027-01-02T09:00:53.194Z",
+      "lastPrice": 0.009,
+      "unrealizedPnlUsdt": 0
     }
   ],
   "history": [
@@ -110,7 +112,7 @@
     "ETHUSDT": 1798727484265,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798791063667,
-    "ARUSDT": 1798790480636,
+    "ARUSDT": 1798881068520,
     "AAVEUSDT": 1798803072524,
     "TAOUSDT": 1798879837661,
     "UNIUSDT": 1798743572615,
@@ -123,7 +125,7 @@
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798877478694,
     "MINAUSDT": 1798808460482,
-    "WLDUSDT": 1798876856067,
+    "WLDUSDT": 1798881039449,
     "TURBOUSDT": 1798877450470,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798806063573,
@@ -177,11 +179,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "成交量低迷且多空力量均衡，缺乏明确趋势，建议保持观望。",
+      "reason": "成交量低迷且大户多空持仓均衡，缺乏增量资金驱动，维持观望态势。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:01:20.635Z"
+      "at": "2027-01-02T09:11:08.519Z"
     },
     "ZECUSDT": {
       "symbol": "ZECUSDT",
@@ -359,11 +361,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空博弈激烈，大户多空比平衡且Taker比居中，基差收敛，缺乏明确方向指引，暂行观望。",
+      "reason": "多空多维度数据均衡，资金费率深负但大户多空比平衡，暂无明确反转信号，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:00:56.066Z"
+      "at": "2027-01-02T09:10:39.448Z"
     },
     "TURBOUSDT": {
       "symbol": "TURBOUSDT",
@@ -619,6 +621,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "成交量低迷且大户多空持仓均衡，缺乏增量资金驱动，维持观望态势。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T09:11:08.519Z"
+    },
+    {
+      "symbol": "WLDUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空多维度数据均衡，资金费率深负但大户多空比平衡，暂无明确反转信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T09:10:39.448Z"
+    },
     {
       "symbol": "QNTUSDT",
       "marketType": "NONE",
@@ -1080,30 +1106,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T11:30:44.164Z"
-    },
-    {
-      "symbol": "INJUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均衡，成交量低迷且缺乏上行催化剂，观望情绪浓厚，暂不执行交易。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:21:19.055Z"
-    },
-    {
-      "symbol": "WLDUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧剧烈，24h跌幅超6%且大户多空比持平，缺乏明确单边催化，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:20:45.693Z"
     }
   ]
 }
