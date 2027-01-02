@@ -142,8 +142,8 @@
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798884640647,
     "LTCUSDT": 1798744238217,
-    "HYPEUSDT": 1798883460112,
-    "VVVUSDT": 1798742437769,
+    "HYPEUSDT": 1798890054621,
+    "VVVUSDT": 1798890037030,
     "NEARUSDT": 1798882839034,
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
@@ -293,12 +293,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，价格跌破MA20但资金费率与大户持仓平衡，缺乏明确方向性指引，建议观望。",
+      "confidence": 40,
+      "reason": "多空分歧明显，大户持仓与主动买卖比均完全均衡，缺乏方向性突破动能，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:51:00.111Z"
+      "at": "2027-01-02T11:40:54.620Z"
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
@@ -306,11 +306,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "多空博弈均衡，成交清淡且跌破短均线，缺乏明确方向，建议观望。",
+      "reason": "多空力量均衡且成交量偏低，缺乏突破动能，建议观望等待明确信号。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T18:40:37.768Z"
+      "at": "2027-01-02T11:40:37.029Z"
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
@@ -734,6 +734,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "HYPEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧明显，大户持仓与主动买卖比均完全均衡，缺乏方向性突破动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T11:40:54.620Z"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空力量均衡且成交量偏低，缺乏突破动能，建议观望等待明确信号。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T11:40:37.029Z"
+    },
     {
       "symbol": "PEPEUSDT",
       "marketType": "NONE",
@@ -1193,30 +1217,6 @@
       "riskNotes": [],
       "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
       "at": "2027-01-02T08:10:50.470Z"
-    },
-    {
-      "symbol": "WLDUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空博弈激烈，大户多空比平衡且Taker比居中，基差收敛，缺乏明确方向指引，暂行观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:00:56.066Z"
-    },
-    {
-      "symbol": "ENJUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 75,
-      "reason": "深跌14.5%后资金费率深度负值且持仓量维持高位，超卖严重，具备极强轧空反弹动能。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
-      "at": "2027-01-01T15:40:36.196Z"
     }
   ]
 }
