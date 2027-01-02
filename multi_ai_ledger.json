@@ -14,8 +14,8 @@
       "slPct": -1.5,
       "reason": "深度负费率暗示极度看空情绪，高持仓量下轧空风险大，价格站稳MA20，适合博弈空头回补带来的反弹。",
       "openedAt": "2027-01-02T10:00:53.546Z",
-      "lastPrice": 0.055,
-      "unrealizedPnlUsdt": 6.122448979591818
+      "lastPrice": 0.0537,
+      "unrealizedPnlUsdt": -1.1131725417440022
     }
   ],
   "history": [
@@ -145,8 +145,8 @@
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798882265784,
     "MINAUSDT": 1798808460482,
-    "WLDUSDT": 1798881039449,
-    "TURBOUSDT": 1798877450470,
+    "WLDUSDT": 1798885237182,
+    "TURBOUSDT": 1798885255240,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798806063573,
     "SUIUSDT": 1798878035580,
@@ -384,24 +384,24 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空多维度数据均衡，资金费率深负但大户多空比平衡，暂无明确反转信号，建议观望。",
+      "confidence": 40,
+      "reason": "WLDUSDT短线暴跌近9%且主动买卖均衡，虽然资金费率深负但缺乏反弹动能，观望为宜。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:10:39.448Z"
+      "at": "2027-01-02T10:20:37.181Z"
     },
     "TURBOUSDT": {
       "symbol": "TURBOUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 75,
-      "reason": "资金费率深度负值且持仓量回升，空头拥挤度极高，均值回归与空头回补引发反弹概率大。",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧大，资金费率虽负但缺乏成交量支撑，维持观望。",
       "riskPassed": true,
       "riskNotes": [],
-      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
-      "at": "2027-01-02T08:10:50.470Z"
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:20:55.239Z"
     },
     "PUMPUSDT": {
       "symbol": "PUMPUSDT",
@@ -693,6 +693,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "TURBOUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧大，资金费率虽负但缺乏成交量支撑，维持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:20:55.239Z"
+    },
+    {
+      "symbol": "WLDUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "WLDUSDT短线暴跌近9%且主动买卖均衡，虽然资金费率深负但缺乏反弹动能，观望为宜。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:20:37.181Z"
+    },
     {
       "symbol": "ONDOUSDT",
       "marketType": "NONE",
@@ -1154,30 +1178,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T12:41:07.952Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空指标极致均衡，基差归零且大户观望，缺乏催化剂驱动，暂无明确方向，建议观望等待变盘。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T12:40:36.988Z"
-    },
-    {
-      "symbol": "C98USDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "持仓量为零且交投偏弱，虽24小时大涨但存在流动性枯竭与回调风险，暂不参与。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T12:21:03.573Z"
     }
   ]
 }
