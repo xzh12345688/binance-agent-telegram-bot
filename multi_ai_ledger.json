@@ -140,7 +140,7 @@
     "AAVEUSDT": 1798902054135,
     "TAOUSDT": 1798905061481,
     "UNIUSDT": 1798896063543,
-    "INJUSDT": 1798900246228,
+    "INJUSDT": 1798905700740,
     "LTCUSDT": 1798904470577,
     "HYPEUSDT": 1798890054621,
     "VVVUSDT": 1798898455206,
@@ -173,7 +173,7 @@
     "QNTUSDT": 1798880481468,
     "HOMEUSDT": 1798881648581,
     "ZROUSDT": 1798882867339,
-    "AVNTUSDT": 1798901440644,
+    "AVNTUSDT": 1798905678207,
     "ONDOUSDT": 1798884664659,
     "DASHUSDT": 1798896041021,
     "STRKUSDT": 1798898479086,
@@ -273,12 +273,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "大饼弱势压制，虽有超跌但多空力量均衡，暂无明确右侧反转信号，观望为宜。",
+      "confidence": 65,
+      "reason": "短期跌幅过大但缺乏买盘承接，技术面偏弱，当前多空博弈平衡，建议观望等待明确的止跌信号或放量突破。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:30:46.227Z"
+      "at": "2027-01-02T16:01:40.739Z"
     },
     "LTCUSDT": {
       "symbol": "LTCUSDT",
@@ -688,13 +688,13 @@
       "action": "LONG",
       "leverage": 2,
       "confidence": 65,
-      "reason": "资金费率极度负值显示空头过度拥挤，MA20支撑有效，博弈空头回补引发的逼空行情。",
+      "reason": "资金费率极度负值提供做多性价比，逢低博弈空头拥挤引发的逼空行情，严格控制仓位。",
       "riskPassed": false,
       "riskNotes": [
         "置信度 65% < 门槛 70%"
       ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:50:40.644Z"
+      "at": "2027-01-02T16:01:18.207Z"
     },
     "ONDOUSDT": {
       "symbol": "ONDOUSDT",
@@ -794,6 +794,32 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "INJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 65,
+      "reason": "短期跌幅过大但缺乏买盘承接，技术面偏弱，当前多空博弈平衡，建议观望等待明确的止跌信号或放量突破。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T16:01:40.739Z"
+    },
+    {
+      "symbol": "AVNTUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "资金费率极度负值提供做多性价比，逢低博弈空头拥挤引发的逼空行情，严格控制仓位。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T16:01:18.207Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "NONE",
@@ -1262,30 +1288,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T12:50:38.014Z"
-    },
-    {
-      "symbol": "GRAMUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "多空博弈均衡，成交量低迷且大户观望，缺乏明确趋势，建议暂时观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:40:59.764Z"
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "PEPE24小时跌超6%，成交低迷且动能缺失，虽然负费率暗示潜在反弹，但缺乏明确右侧信号，暂且观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:40:39.990Z"
     }
   ]
 }
