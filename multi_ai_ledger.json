@@ -14,8 +14,8 @@
       "slPct": -1.5,
       "reason": "极高负资金费率暗示空头过于拥挤，持仓量庞大且多空比均衡，随时可能触发剧烈逼空行情。",
       "openedAt": "2027-01-02T09:00:53.194Z",
-      "lastPrice": 0.00891,
-      "unrealizedPnlUsdt": -2.999999999999994
+      "lastPrice": 0.00889,
+      "unrealizedPnlUsdt": -3.6666666666666328
     }
   ],
   "history": [
@@ -120,7 +120,7 @@
     "LTCUSDT": 1798744238217,
     "HYPEUSDT": 1798879264368,
     "VVVUSDT": 1798742437769,
-    "NEARUSDT": 1798791637385,
+    "NEARUSDT": 1798882839034,
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798882265784,
@@ -147,7 +147,8 @@
     "AVAXUSDT": 1798813276438,
     "FETUSDT": 1798879235546,
     "QNTUSDT": 1798880481468,
-    "HOMEUSDT": 1798881648581
+    "HOMEUSDT": 1798881648581,
+    "ZROUSDT": 1798882867339
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -286,15 +287,15 @@
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
-      "marketType": "NONE",
+      "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 0,
-      "reason": "市场多空情绪极度平衡，资金与成交清淡，缺乏明确催化剂，暂无操作价值，维持观望。",
+      "confidence": 50,
+      "reason": "NEAR大跌失守MA20且多空力量均衡，大户持仓观望，缺乏明确反转信号，建议暂持币观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T08:20:37.385Z"
+      "at": "2027-01-02T09:40:39.034Z"
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
@@ -633,9 +634,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T09:20:48.580Z"
+    },
+    "ZROUSDT": {
+      "symbol": "ZROUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "市场大跌后多空极度均衡，成交量清淡缺乏方向，暂且观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T09:41:07.336Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ZROUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "市场大跌后多空极度均衡，成交量清淡缺乏方向，暂且观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T09:41:07.336Z"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "NEAR大跌失守MA20且多空力量均衡，大户持仓观望，缺乏明确反转信号，建议暂持币观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T09:40:39.034Z"
+    },
     {
       "symbol": "ADAUSDT",
       "marketType": "FUTURES",
@@ -1099,30 +1136,6 @@
       ],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T11:50:37.055Z"
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空多维度数据均衡且成交清淡，缺乏明确方向，建议暂时观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:41:11.033Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "多空持仓与Taker比率极度均衡，成交量偏低且缺乏突破动能，建议观望等待明确变盘信号。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:40:35.962Z"
     }
   ]
 }
