@@ -139,7 +139,7 @@
     "ARUSDT": 1798891840589,
     "AAVEUSDT": 1798803072524,
     "TAOUSDT": 1798892472554,
-    "UNIUSDT": 1798743572615,
+    "UNIUSDT": 1798896063543,
     "INJUSDT": 1798895464890,
     "LTCUSDT": 1798894257480,
     "HYPEUSDT": 1798890054621,
@@ -175,7 +175,7 @@
     "ZROUSDT": 1798882867339,
     "AVNTUSDT": 1798884053548,
     "ONDOUSDT": 1798884664659,
-    "DASHUSDT": 1798887055248,
+    "DASHUSDT": 1798896041021,
     "STRKUSDT": 1798888253223,
     "TLMUSDT": 1798888870255,
     "TRUMPUSDT": 1798891858377,
@@ -259,12 +259,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "大户多头占优但Taker主动卖出极弱，基差微跌且偏离MA20，多空分歧大，暂且观望。",
+      "confidence": 50,
+      "reason": "多空分歧较大，价格跌破MA20但大户多空均衡，主动买卖比持平，缺乏明确单边驱动，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T18:59:32.615Z"
+      "at": "2027-01-02T13:21:03.542Z"
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -708,11 +708,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "成交额低迷且多空均衡，缺乏增量资金，暂无明确方向。",
+      "reason": "价格跌破MA20且跌幅明显，多空力量均衡无明确信号，建议观望等待。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:50:55.247Z"
+      "at": "2027-01-02T13:20:41.020Z"
     },
     "STRKUSDT": {
       "symbol": "STRKUSDT",
@@ -764,6 +764,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "UNIUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧较大，价格跌破MA20但大户多空均衡，主动买卖比持平，缺乏明确单边驱动，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T13:21:03.542Z"
+    },
+    {
+      "symbol": "DASHUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "价格跌破MA20且跌幅明显，多空力量均衡无明确信号，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T13:20:41.020Z"
+    },
     {
       "symbol": "INJUSDT",
       "marketType": "NONE",
@@ -1223,30 +1247,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T10:10:40.646Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "TAOUSDT大跌近7%且续弱于MA20下方，虽资金费率负，但多空平衡且无明显放量回补迹象，观望为宜。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:01:12.814Z"
-    },
-    {
-      "symbol": "AVNTUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 75,
-      "reason": "深度负费率暗示极度看空情绪，高持仓量下轧空风险大，价格站稳MA20，适合博弈空头回补带来的反弹。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
-      "at": "2027-01-02T10:00:53.548Z"
     }
   ]
 }
