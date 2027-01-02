@@ -1,7 +1,8 @@
 {
   "initialBalanceUsdt": 1000,
-  "cashUsdt": 854.012299339611,
-  "positions": [
+  "cashUsdt": 997.8209297336073,
+  "positions": [],
+  "history": [
     {
       "symbol": "TURBOUSDT",
       "marketType": "FUTURES",
@@ -15,10 +16,13 @@
       "reason": "资金费率深度负值且持仓量回升，空头拥挤度极高，均值回归与空头回补引发反弹概率大。",
       "openedAt": "2027-01-02T08:10:50.469Z",
       "lastPrice": 0.000528,
-      "unrealizedPnlUsdt": -2.814258911819895
-    }
-  ],
-  "history": [
+      "unrealizedPnlUsdt": -2.814258911819895,
+      "exitPrice": 0.000522,
+      "pnlUsdt": -6.19136960600378,
+      "roePct": -4.127579737335854,
+      "closeType": "STOP_LOSS",
+      "closedAt": "2027-01-02T08:30:38.242Z"
+    },
     {
       "symbol": "ENJUSDT",
       "marketType": "FUTURES",
@@ -81,10 +85,10 @@
     }
   ],
   "stats": {
-    "totalTrades": 3,
+    "totalTrades": 4,
     "wins": 1,
-    "losses": 2,
-    "realizedPnlUsdt": 4.01229933961086
+    "losses": 3,
+    "realizedPnlUsdt": -2.1790702663929205
   },
   "lastDailySummaryDate": "2027-01-02",
   "lastAiAnalyzedAt": {
