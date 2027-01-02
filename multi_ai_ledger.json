@@ -136,7 +136,7 @@
     "ETHUSDT": 1798727484265,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798791063667,
-    "ARUSDT": 1798891840589,
+    "ARUSDT": 1798903876050,
     "AAVEUSDT": 1798902054135,
     "TAOUSDT": 1798900838925,
     "UNIUSDT": 1798896063543,
@@ -147,7 +147,7 @@
     "NEARUSDT": 1798891273415,
     "LINKUSDT": 1798902080182,
     "TIAUSDT": 1798792846199,
-    "ADAUSDT": 1798899641129,
+    "ADAUSDT": 1798903849048,
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798903239132,
     "TURBOUSDT": 1798899040870,
@@ -213,12 +213,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "市场全天显著下跌且持仓量低迷，多空博弈均衡但缺乏向上动能，暂无明确入场信号，维持观望。",
+      "confidence": 45,
+      "reason": "多空分歧明显且成交量偏低，均线压制下缺乏明确方向，建议观望等待破位或企稳信号。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:10:40.588Z"
+      "at": "2027-01-02T15:31:16.049Z"
     },
     "ZECUSDT": {
       "symbol": "ZECUSDT",
@@ -370,11 +370,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空博弈激烈，价格超跌但空头情绪延续，大户持仓平衡，缺乏明确方向指引，暂保持观望。",
+      "reason": "价格暴跌失守MA20且缺乏止跌信号，虽有负资金费率潜在逼空风险，但多空力量均衡，暂不宜盲目入场。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:20:41.129Z"
+      "at": "2027-01-02T15:30:49.047Z"
     },
     "MINAUSDT": {
       "symbol": "MINAUSDT",
@@ -794,6 +794,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空分歧明显且成交量偏低，均线压制下缺乏明确方向，建议观望等待破位或企稳信号。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T15:31:16.049Z"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "价格暴跌失守MA20且缺乏止跌信号，虽有负资金费率潜在逼空风险，但多空力量均衡，暂不宜盲目入场。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T15:30:49.047Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "NONE",
@@ -1260,30 +1284,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T12:20:54.998Z"
-    },
-    {
-      "symbol": "TRUMPUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空博弈均衡且成交量低迷，大户持仓比中性，缺乏明确方向性破位动能，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:10:58.377Z"
-    },
-    {
-      "symbol": "ARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "市场全天显著下跌且持仓量低迷，多空博弈均衡但缺乏向上动能，暂无明确入场信号，维持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:10:40.588Z"
     }
   ]
 }
