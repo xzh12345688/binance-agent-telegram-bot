@@ -139,7 +139,7 @@
     "ARUSDT": 1798903876050,
     "AAVEUSDT": 1798902054135,
     "TAOUSDT": 1798905061481,
-    "UNIUSDT": 1798896063543,
+    "UNIUSDT": 1798906237015,
     "INJUSDT": 1798905700740,
     "LTCUSDT": 1798904470577,
     "HYPEUSDT": 1798890054621,
@@ -181,7 +181,8 @@
     "TRUMPUSDT": 1798899662778,
     "GRAMUSDT": 1798904442152,
     "XLMUSDT": 1798901463558,
-    "DOGEUSDT": 1798902645751
+    "DOGEUSDT": 1798902645751,
+    "ICPUSDT": 1798906263728
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -258,15 +259,15 @@
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
-      "marketType": "NONE",
+      "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧较大，价格跌破MA20但大户多空均衡，主动买卖比持平，缺乏明确单边驱动，建议观望。",
+      "confidence": 45,
+      "reason": "暴跌后多空分歧大，资金与大户持仓平稳但均线压制，缺乏右侧放量信号，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:21:03.542Z"
+      "at": "2027-01-02T16:10:37.014Z"
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -791,9 +792,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T15:10:45.750Z"
+    },
+    "ICPUSDT": {
+      "symbol": "ICPUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧较大，价格虽大跌但未见明显止跌信号，持仓与多空比均呈观望态势，建议暂不操作。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T16:11:03.727Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ICPUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧较大，价格虽大跌但未见明显止跌信号，持仓与多空比均呈观望态势，建议暂不操作。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T16:11:03.727Z"
+    },
+    {
+      "symbol": "UNIUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "暴跌后多空分歧大，资金与大户持仓平稳但均线压制，缺乏右侧放量信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T16:10:37.014Z"
+    },
     {
       "symbol": "INJUSDT",
       "marketType": "NONE",
@@ -1264,30 +1301,6 @@
       ],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T13:00:56.280Z"
-    },
-    {
-      "symbol": "LTCUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空博弈均衡且成交低迷，缺乏明确方向，建议观望等待破位。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:50:57.479Z"
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 0,
-      "reason": "市场成交低迷，多空博弈均衡且缺乏增量资金，维持观望等待明确突破方向。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:50:38.014Z"
     }
   ]
 }
