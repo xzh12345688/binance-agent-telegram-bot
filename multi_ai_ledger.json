@@ -162,7 +162,7 @@
     "ENJUSDT": 1798896650231,
     "SOLUSDT": 1798801864765,
     "PROVEUSDT": 1798803044168,
-    "PEPEUSDT": 1798893639991,
+    "PEPEUSDT": 1798902666851,
     "FFUSDT": 1798809054101,
     "ARBUSDT": 1798811438640,
     "XPLUSDT": 1798807267953,
@@ -180,7 +180,8 @@
     "TLMUSDT": 1798888870255,
     "TRUMPUSDT": 1798899662778,
     "GRAMUSDT": 1798893659766,
-    "XLMUSDT": 1798901463558
+    "XLMUSDT": 1798901463558,
+    "DOGEUSDT": 1798902645751
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -553,11 +554,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "PEPE24小时跌超6%，成交低迷且动能缺失，虽然负费率暗示潜在反弹，但缺乏明确右侧信号，暂且观望。",
+      "reason": "多空分歧明显且缺乏增量资金，市场呈弱势震荡，暂无明确反弹或做空驱动，选择观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:40:39.990Z"
+      "at": "2027-01-02T15:11:06.850Z"
     },
     "FFUSDT": {
       "symbol": "FFUSDT",
@@ -778,9 +779,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T14:51:03.557Z"
+    },
+    "DOGEUSDT": {
+      "symbol": "DOGEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "DOGE大跌超6%失守MA20技术面偏弱，但大户持仓平衡且资金费率正常，多空分歧大，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T15:10:45.750Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "PEPEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧明显且缺乏增量资金，市场呈弱势震荡，暂无明确反弹或做空驱动，选择观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T15:11:06.850Z"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "DOGE大跌超6%失守MA20技术面偏弱，但大户持仓平衡且资金费率正常，多空分歧大，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T15:10:45.750Z"
+    },
     {
       "symbol": "LINKUSDT",
       "marketType": "NONE",
@@ -1249,30 +1286,6 @@
       ],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T12:00:54.708Z"
-    },
-    {
-      "symbol": "ADAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "技术面偏弱与负资金费率博弈，方向不明，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:51:12.979Z"
-    },
-    {
-      "symbol": "WLDUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空博弈均衡，资金费率虽负但Taker与大户比均无明显偏向，暂无明确方向指引，选择观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:50:55.636Z"
     }
   ]
 }
