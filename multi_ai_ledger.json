@@ -14,8 +14,8 @@
       "slPct": -1.5,
       "reason": "极高负资金费率暗示空头过于拥挤，持仓量庞大且多空比均衡，随时可能触发剧烈逼空行情。",
       "openedAt": "2027-01-02T09:00:53.194Z",
-      "lastPrice": 0.00894,
-      "unrealizedPnlUsdt": -1.9999999999999767
+      "lastPrice": 0.00891,
+      "unrealizedPnlUsdt": -2.999999999999994
     }
   ],
   "history": [
@@ -123,7 +123,7 @@
     "NEARUSDT": 1798791637385,
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
-    "ADAUSDT": 1798877478694,
+    "ADAUSDT": 1798882265784,
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798881039449,
     "TURBOUSDT": 1798877450470,
@@ -334,15 +334,17 @@
     },
     "ADAUSDT": {
       "symbol": "ADAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
       "confidence": 60,
-      "reason": "ADA弱势下挫，多空力量均衡，资金费率偏负但无明显反弹迹象，暂行观望。",
-      "riskPassed": true,
-      "riskNotes": [],
+      "reason": "资金费率深度负值且持仓量较高，虽然空头主导但暗示拥挤，搏短线超跌反弹。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 60% < 门槛 70%"
+      ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:11:18.693Z"
+      "at": "2027-01-02T09:31:05.783Z"
     },
     "MINAUSDT": {
       "symbol": "MINAUSDT",
@@ -634,6 +636,20 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ADAUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 60,
+      "reason": "资金费率深度负值且持仓量较高，虽然空头主导但暗示拥挤，搏短线超跌反弹。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 60% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T09:31:05.783Z"
+    },
     {
       "symbol": "HOMEUSDT",
       "marketType": "NONE",
@@ -1107,18 +1123,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T11:40:35.962Z"
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "成交量低迷且多空力量均衡，缺乏增量资金驱动，建议观望等待明确突破。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:31:12.524Z"
     }
   ]
 }
