@@ -102,7 +102,7 @@
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798802479056,
     "LTCUSDT": 1798744238217,
-    "HYPEUSDT": 1798813243621,
+    "HYPEUSDT": 1798879264368,
     "VVVUSDT": 1798742437769,
     "NEARUSDT": 1798791637385,
     "LINKUSDT": 1798798877521,
@@ -128,7 +128,8 @@
     "XPLUSDT": 1798807267953,
     "BICOUSDT": 1798807844930,
     "ALGOUSDT": 1798878066819,
-    "AVAXUSDT": 1798813276438
+    "AVAXUSDT": 1798813276438,
+    "FETUSDT": 1798879235546
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -241,17 +242,15 @@
     },
     "HYPEUSDT": {
       "symbol": "HYPEUSDT",
-      "marketType": "SPOT",
-      "action": "LONG",
+      "marketType": "NONE",
+      "action": "HOLD",
       "leverage": 1,
-      "confidence": 65,
-      "reason": "价格稳居MA20上方技术面偏多，资金费率健康，顺势轻仓试多现货。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 65% < 门槛 70%"
-      ],
+      "confidence": 0,
+      "reason": "多空分歧均衡，成交低迷且无大户资金异动，缺乏明确方向指引，暂行观望。",
+      "riskPassed": true,
+      "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T14:20:43.620Z"
+      "at": "2027-01-02T08:41:04.367Z"
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
@@ -576,9 +575,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T14:21:16.438Z"
+    },
+    "FETUSDT": {
+      "symbol": "FETUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显，成交额低迷且Taker比均衡，缺乏趋势性指引，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T08:40:35.494Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "HYPEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 0,
+      "reason": "多空分歧均衡，成交低迷且无大户资金异动，缺乏明确方向指引，暂行观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T08:41:04.367Z"
+    },
+    {
+      "symbol": "FETUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显，成交额低迷且Taker比均衡，缺乏趋势性指引，建议观望等待。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T08:40:35.494Z"
+    },
     {
       "symbol": "ALGOUSDT",
       "marketType": "NONE",
@@ -1038,30 +1073,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T11:00:55.078Z"
-    },
-    {
-      "symbol": "COWUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均衡但持仓归零，聪明钱观望缺乏增量资金，暂无明确交易机会。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:51:14.844Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "HOLD",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空情绪均衡，多空比及Taker比均无明显倾向，观望等待方向明确。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:50:46.410Z"
     }
   ]
 }
