@@ -173,12 +173,12 @@
     "QNTUSDT": 1798911050614,
     "HOMEUSDT": 1798881648581,
     "ZROUSDT": 1798882867339,
-    "AVNTUSDT": 1798909879571,
+    "AVNTUSDT": 1798914042723,
     "ONDOUSDT": 1798884664659,
     "DASHUSDT": 1798896041021,
     "STRKUSDT": 1798911642976,
     "TLMUSDT": 1798888870255,
-    "TRUMPUSDT": 1798899662778,
+    "TRUMPUSDT": 1798914072135,
     "GRAMUSDT": 1798904442152,
     "XLMUSDT": 1798908096117,
     "DOGEUSDT": 1798902645751,
@@ -693,11 +693,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空分歧巨大，极度负费率暗藏多头陷阱，大户持仓平衡且成交比中性，暂避风险。",
+      "reason": "短线大涨超22%后多空分歧剧烈，虽然资金费率极度负值隐含轧空风险，但大户持仓与主动买卖比均无明显追高意愿，暂观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T17:11:19.570Z"
+      "at": "2027-01-02T18:20:42.722Z"
     },
     "ONDOUSDT": {
       "symbol": "ONDOUSDT",
@@ -752,12 +752,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空多维度数据均平衡，缺乏明确方向指引，暂保持观望。",
+      "confidence": 40,
+      "reason": "多空多空分歧大，持仓量高且资金费率偏负但Taker比平衡，缺乏明确方向，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:21:02.777Z"
+      "at": "2027-01-02T18:21:12.134Z"
     },
     "GRAMUSDT": {
       "symbol": "GRAMUSDT",
@@ -833,6 +833,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "TRUMPUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空多空分歧大，持仓量高且资金费率偏负但Taker比平衡，缺乏明确方向，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T18:21:12.134Z"
+    },
+    {
+      "symbol": "AVNTUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "短线大涨超22%后多空分歧剧烈，虽然资金费率极度负值隐含轧空风险，但大户持仓与主动买卖比均无明显追高意愿，暂观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T18:20:42.722Z"
+    },
     {
       "symbol": "UNIUSDT",
       "marketType": "NONE",
@@ -1298,30 +1322,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T15:10:45.750Z"
-    },
-    {
-      "symbol": "LINKUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "LINK大跌近7%失守MA20，多空力量均衡无方向指引，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T15:01:20.181Z"
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "价格跌破MA20且动能偏弱，多空比均衡显示市场处于观望期，缺乏明确反转信号，建议暂避锋芒。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T15:00:54.134Z"
     }
   ]
 }
