@@ -147,9 +147,9 @@
     "NEARUSDT": 1798882839034,
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
-    "ADAUSDT": 1798886462352,
+    "ADAUSDT": 1798890672979,
     "MINAUSDT": 1798808460482,
-    "WLDUSDT": 1798885237182,
+    "WLDUSDT": 1798890655636,
     "TURBOUSDT": 1798889443422,
     "PUMPUSDT": 1798885897684,
     "C98USDT": 1798806063573,
@@ -365,12 +365,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧较大，价格失守MA20且持仓量回落，暂无明确方向，建议观望。",
+      "confidence": 40,
+      "reason": "技术面偏弱与负资金费率博弈，方向不明，暂保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:41:02.351Z"
+      "at": "2027-01-02T11:51:12.979Z"
     },
     "MINAUSDT": {
       "symbol": "MINAUSDT",
@@ -389,12 +389,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "WLDUSDT短线暴跌近9%且主动买卖均衡，虽然资金费率深负但缺乏反弹动能，观望为宜。",
+      "confidence": 50,
+      "reason": "多空博弈均衡，资金费率虽负但Taker与大户比均无明显偏向，暂无明确方向指引，选择观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:20:37.181Z"
+      "at": "2027-01-02T11:50:55.636Z"
     },
     "TURBOUSDT": {
       "symbol": "TURBOUSDT",
@@ -734,6 +734,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ADAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "技术面偏弱与负资金费率博弈，方向不明，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T11:51:12.979Z"
+    },
+    {
+      "symbol": "WLDUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈均衡，资金费率虽负但Taker与大户比均无明显偏向，暂无明确方向指引，选择观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T11:50:55.636Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "NONE",
@@ -1193,30 +1217,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T08:20:35.579Z"
-    },
-    {
-      "symbol": "ADAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "ADA弱势下挫，多空力量均衡，资金费率偏负但无明显反弹迹象，暂行观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:11:18.693Z"
-    },
-    {
-      "symbol": "TURBOUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 75,
-      "reason": "资金费率深度负值且持仓量回升，空头拥挤度极高，均值回归与空头回补引发反弹概率大。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
-      "at": "2027-01-02T08:10:50.470Z"
     }
   ]
 }
