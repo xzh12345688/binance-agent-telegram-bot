@@ -140,7 +140,7 @@
     "AAVEUSDT": 1798907480224,
     "TAOUSDT": 1798909258198,
     "UNIUSDT": 1798906237015,
-    "INJUSDT": 1798905700740,
+    "INJUSDT": 1798910469958,
     "LTCUSDT": 1798904470577,
     "HYPEUSDT": 1798906835702,
     "VVVUSDT": 1798898455206,
@@ -150,7 +150,7 @@
     "ADAUSDT": 1798908065415,
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798907459623,
-    "TURBOUSDT": 1798899040870,
+    "TURBOUSDT": 1798910446007,
     "PUMPUSDT": 1798906859472,
     "C98USDT": 1798806063573,
     "SUIUSDT": 1798878035580,
@@ -275,12 +275,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 65,
-      "reason": "短期跌幅过大但缺乏买盘承接，技术面偏弱，当前多空博弈平衡，建议观望等待明确的止跌信号或放量突破。",
+      "confidence": 50,
+      "reason": "多空双方激烈博弈，大户多空比平衡但短线趋势偏弱，当前基差与成交量暂不支持盲目入场，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T16:01:40.739Z"
+      "at": "2027-01-02T17:21:09.957Z"
     },
     "LTCUSDT": {
       "symbol": "LTCUSDT",
@@ -408,13 +408,13 @@
       "action": "LONG",
       "leverage": 2,
       "confidence": 65,
-      "reason": "资金费率极度负值暗示空头拥挤，存在逼空反弹修复需求，博弈超跌后的技术性反弹。",
+      "reason": "资金费率深度负值暗示空头极度拥挤，具备博弈超跌反弹的条件，控制低杠杆防范破位风险。",
       "riskPassed": false,
       "riskNotes": [
         "置信度 65% < 门槛 70%"
       ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:10:40.869Z"
+      "at": "2027-01-02T17:20:46.006Z"
     },
     "PUMPUSDT": {
       "symbol": "PUMPUSDT",
@@ -818,6 +818,32 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "INJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空双方激烈博弈，大户多空比平衡但短线趋势偏弱，当前基差与成交量暂不支持盲目入场，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T17:21:09.957Z"
+    },
+    {
+      "symbol": "TURBOUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "资金费率深度负值暗示空头极度拥挤，具备博弈超跌反弹的条件，控制低杠杆防范破位风险。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T17:20:46.006Z"
+    },
     {
       "symbol": "AVNTUSDT",
       "marketType": "NONE",
@@ -1283,30 +1309,6 @@
       ],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T14:10:40.869Z"
-    },
-    {
-      "symbol": "STRKUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧大且主动买盘缺失，虽有超跌可能但缺乏趋势信号，暂行观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:01:19.085Z"
-    },
-    {
-      "symbol": "VVVUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "技术面跌破MA20且趋势偏弱，大户多空比持平显示缺乏明确方向，建议观望等待企稳信号。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:00:55.205Z"
     }
   ]
 }
