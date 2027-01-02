@@ -173,13 +173,14 @@
     "QNTUSDT": 1798880481468,
     "HOMEUSDT": 1798881648581,
     "ZROUSDT": 1798882867339,
-    "AVNTUSDT": 1798897247309,
+    "AVNTUSDT": 1798901440644,
     "ONDOUSDT": 1798884664659,
     "DASHUSDT": 1798896041021,
     "STRKUSDT": 1798898479086,
     "TLMUSDT": 1798888870255,
     "TRUMPUSDT": 1798899662778,
-    "GRAMUSDT": 1798893659766
+    "GRAMUSDT": 1798893659766,
+    "XLMUSDT": 1798901463558
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -683,17 +684,16 @@
     "AVNTUSDT": {
       "symbol": "AVNTUSDT",
       "marketType": "FUTURES",
-      "action": "SHORT",
+      "action": "LONG",
       "leverage": 2,
       "confidence": 65,
-      "reason": "24小时大涨21%后动能衰竭，基差回归均值，高持仓下警惕多头踩踏但资金费率极度负值需轻仓试空。",
+      "reason": "资金费率极度负值显示空头过度拥挤，MA20支撑有效，博弈空头回补引发的逼空行情。",
       "riskPassed": false,
       "riskNotes": [
-        "置信度 65% < 门槛 70%",
-        "负费率过深(-0.311%)，一票否决追空"
+        "置信度 65% < 门槛 70%"
       ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:40:47.308Z"
+      "at": "2027-01-02T14:50:40.644Z"
     },
     "ONDOUSDT": {
       "symbol": "ONDOUSDT",
@@ -766,9 +766,47 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T12:40:59.764Z"
+    },
+    "XLMUSDT": {
+      "symbol": "XLMUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "多空分歧严重，大户持仓平衡且资金费率中性，缺乏明确趋势驱动，建议观望等待突破方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T14:51:03.557Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "XLMUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "多空分歧严重，大户持仓平衡且资金费率中性，缺乏明确趋势驱动，建议观望等待突破方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T14:51:03.557Z"
+    },
+    {
+      "symbol": "AVNTUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "资金费率极度负值显示空头过度拥挤，MA20支撑有效，博弈空头回补引发的逼空行情。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T14:50:40.644Z"
+    },
     {
       "symbol": "ALGOUSDT",
       "marketType": "NONE",
@@ -1235,30 +1273,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T11:40:37.029Z"
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧巨大，大跌趋势未改且缺乏成交量承接，暂无明确入场机会。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:31:01.442Z"
-    },
-    {
-      "symbol": "TURBOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧大，资金费率虽负但成交量与持仓无明显异动，缺乏明确趋势，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:30:43.421Z"
     }
   ]
 }
