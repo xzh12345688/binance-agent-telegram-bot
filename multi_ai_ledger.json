@@ -133,12 +133,12 @@
   "lastDailySummaryDate": "2027-01-02",
   "lastAiAnalyzedAt": {
     "ZECUSDT": 1798903265373,
-    "ETHUSDT": 1798727484265,
+    "ETHUSDT": 1798909283458,
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798908643067,
     "AAVEUSDT": 1798907480224,
-    "TAOUSDT": 1798905061481,
+    "TAOUSDT": 1798909258198,
     "UNIUSDT": 1798906237015,
     "INJUSDT": 1798905700740,
     "LTCUSDT": 1798904470577,
@@ -251,12 +251,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "TAOUSDT短线大跌7%但多空力量均衡，资金费率偏负但缺乏反弹动能，建议观望等待明确信号。",
+      "confidence": 45,
+      "reason": "价格跌破MA20且伴随下行惯性，多空暂无明显优势，持仓观望以待更明确信号。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T15:51:01.479Z"
+      "at": "2027-01-02T17:00:58.197Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -335,12 +335,12 @@
       "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "多空分歧明显且大户持仓持平，缺乏增量资金驱动，暂保持观望。",
+      "confidence": 60,
+      "reason": "价格跌破MA20但下跌动能减弱，资金费率与大户持仓显示多空胶着，短期缺乏方向性驱动，观望为宜。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T14:31:24.264Z"
+      "at": "2027-01-02T17:01:23.457Z"
     },
     "LINKUSDT": {
       "symbol": "LINKUSDT",
@@ -821,6 +821,30 @@
   },
   "recentDecisions": [
     {
+      "symbol": "ETHUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "价格跌破MA20但下跌动能减弱，资金费率与大户持仓显示多空胶着，短期缺乏方向性驱动，观望为宜。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T17:01:23.457Z"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "价格跌破MA20且伴随下行惯性，多空暂无明显优势，持仓观望以待更明确信号。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T17:00:58.197Z"
+    },
+    {
       "symbol": "XRPUSDT",
       "marketType": "NONE",
       "action": "HOLD",
@@ -1283,33 +1307,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T13:50:45.463Z"
-    },
-    {
-      "symbol": "FETUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧显著，价格延续弱势下行且缺乏买盘支撑，当前基差与多空比均衡，建议保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:41:16.220Z"
-    },
-    {
-      "symbol": "AVNTUSDT",
-      "marketType": "FUTURES",
-      "action": "SHORT",
-      "leverage": 2,
-      "confidence": 65,
-      "reason": "24小时大涨21%后动能衰竭，基差回归均值，高持仓下警惕多头踩踏但资金费率极度负值需轻仓试空。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 65% < 门槛 70%",
-        "负费率过深(-0.311%)，一票否决追空"
-      ],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:40:47.308Z"
     }
   ]
 }
