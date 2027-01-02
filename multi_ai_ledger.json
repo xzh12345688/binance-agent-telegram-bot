@@ -1,7 +1,21 @@
 {
   "initialBalanceUsdt": 1000,
-  "cashUsdt": 1004.012299339611,
-  "positions": [],
+  "cashUsdt": 854.012299339611,
+  "positions": [
+    {
+      "symbol": "TURBOUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "marginUsd": 150,
+      "notionalUsd": 300,
+      "entryPrice": 0.000533,
+      "tpPct": 3,
+      "slPct": -1.5,
+      "reason": "资金费率深度负值且持仓量回升，空头拥挤度极高，均值回归与空头回补引发反弹概率大。",
+      "openedAt": "2027-01-02T08:10:50.469Z"
+    }
+  ],
   "history": [
     {
       "symbol": "ENJUSDT",
@@ -87,10 +101,10 @@
     "NEARUSDT": 1798791637385,
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
-    "ADAUSDT": 1798798266008,
+    "ADAUSDT": 1798877478694,
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798876856067,
-    "TURBOUSDT": 1798804874964,
+    "TURBOUSDT": 1798877450470,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798806063573,
     "SUIUSDT": 1798810837159,
@@ -298,12 +312,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量均衡且价格承压于MA20下方，基差归零观望情绪浓厚，暂无明确方向，建议保持观望。",
+      "confidence": 60,
+      "reason": "ADA弱势下挫，多空力量均衡，资金费率偏负但无明显反弹迹象，暂行观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:11:06.007Z"
+      "at": "2027-01-02T08:11:18.693Z"
     },
     "MINAUSDT": {
       "symbol": "MINAUSDT",
@@ -331,15 +345,15 @@
     },
     "TURBOUSDT": {
       "symbol": "TURBOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧剧烈，聪明钱与Taker比率中性，缺乏明确趋势信号，建议观望。",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 75,
+      "reason": "资金费率深度负值且持仓量回升，空头拥挤度极高，均值回归与空头回补引发反弹概率大。",
       "riskPassed": true,
       "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T12:01:14.963Z"
+      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
+      "at": "2027-01-02T08:10:50.470Z"
     },
     "PUMPUSDT": {
       "symbol": "PUMPUSDT",
@@ -559,6 +573,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ADAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "ADA弱势下挫，多空力量均衡，资金费率偏负但无明显反弹迹象，暂行观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T08:11:18.693Z"
+    },
+    {
+      "symbol": "TURBOUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 75,
+      "reason": "资金费率深度负值且持仓量回升，空头拥挤度极高，均值回归与空头回补引发反弹概率大。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
+      "at": "2027-01-02T08:10:50.470Z"
+    },
     {
       "symbol": "WLDUSDT",
       "marketType": "NONE",
@@ -1018,30 +1056,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T10:40:41.155Z"
-    },
-    {
-      "symbol": "AMPUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 85,
-      "reason": "合约持仓量归零且流动性匮乏，交投极度冷清，缺乏趋势动能，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:31:16.906Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "多空分歧较大，价格于MA20下方弱势震荡，Taker比率平衡，缺乏明确趋势信号，建议暂不操作。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:30:48.690Z"
     }
   ]
 }
