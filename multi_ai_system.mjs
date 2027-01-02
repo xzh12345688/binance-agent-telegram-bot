@@ -261,22 +261,54 @@ export async function fetchBinanceSpotAndFuturesData(symbol = 'BTCUSDT') {
   };
 }
 
-async function callGeminiJson(ai, model, systemRole, prompt) {
-  const res = await ai.models.generateContent({
-    model,
-    contents: `[角色设定: ${systemRole}]\n\n${prompt}`,
-    config: { responseMimeType: 'application/json', temperature: 0.25 }
-  });
-  return JSON.parse(res.text);
+const MODEL_CASCADE = [
+  'gemini-3.5-flash-lite',
+  'gemini-3.1-flash-lite',
+  'gemini-3.8-flash',
+  'gemini-3.5-flash',
+  'gemma-4-31b-it'
+];
+
+function extractJson(text) {
+  const cleaned = text.replace(/```json\s*/gi, '').replace(/```\s*/g, '').trim();
+  return JSON.parse(cleaned);
 }
 
-// 运行完整的 6-Agent 多 AI 协同决策流水线 (含聪明钱分析)
+async function callGeminiJson(ai, _preferredModel, systemRole, prompt) {
+  let lastErr = null;
+  for (const model of MODEL_CASCADE) {
+    try {
+      const isGemma = model.startsWith('gemma');
+      const config = isGemma
+        ? { temperature: 0.25 }
+        : { responseMimeType: 'application/json', temperature: 0.25 };
+      const fullPrompt = isGemma
+        ? `[角色设定: ${systemRole}]\n\n${prompt}\n\n请只输出合法的纯 JSON 对象，不要包含任何额外解释或代码块标记。`
+        : `[角色设定: ${systemRole}]\n\n${prompt}`;
+
+      const res = await ai.models.generateContent({
+        model,
+        contents: fullPrompt,
+        config
+      });
+      return extractJson(res.text);
+    } catch (err) {
+      lastErr = err;
+      const msg = String(err?.message || err);
+      const isRetryable = msg.includes('429') || msg.includes('503') || msg.includes('RESOURCE_EXHAUSTED') || msg.includes('UNAVAILABLE') || msg.includes('404');
+      if (!isRetryable) throw err;
+    }
+  }
+  throw lastErr || new Error('所有接力模型均不可用');
+}
+
+// 运行精简版 3 次调用的多 AI 协同决策流水线 (含聪明钱分析 + 多模型自动接力)
 export async function runMultiAiPipeline(symbol = 'BTCUSDT', autoPaperExecute = true) {
   const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
   if (!apiKey) throw new Error('缺少 GEMINI_API_KEY');
 
   const ai = new GoogleGenAI({ apiKey });
-  const model = 'gemini-3.5-flash-lite';
+  const model = MODEL_CASCADE[0];
 
   // Step 0: 确定性数据抓取
   const data = await fetchBinanceSpotAndFuturesData(symbol);
@@ -289,46 +321,41 @@ export async function runMultiAiPipeline(symbol = 'BTCUSDT', autoPaperExecute = 
 聪明钱数据(币安大户持仓多空比): ${data.smartMoneyLongShortRatio.toFixed(2)} (大户多头占比 ${data.smartMoneyLongAccountPct.toFixed(1)}%)
 主动买/卖成交量比(Taker Ratio): ${data.takerBuySellRatio.toFixed(2)}`;
 
-  // Step 1: 3个并行专家 Agent (技术量化 + 合约微观结构 + 聪明钱追踪)
-  const [techView, futuresView, smartMoneyView] = await Promise.all([
-    callGeminiJson(
-      ai,
-      model,
-      'Technical & Quant Agent（技术与均值回归分析师）',
-      `分析以下数据并输出JSON: { "bias": "BULL"|"BEAR"|"NEUTRAL", "summary": "35字内技术面结论" }\n${marketContext}`
-    ),
-    callGeminiJson(
-      ai,
-      model,
-      'Futures Microstructure Agent（合约资金费率与OI微观分析师）',
-      `分析资金费率、基差与OI拥挤度并输出JSON: { "bias": "BULL"|"BEAR"|"NEUTRAL", "summary": "35字内合约结构结论" }\n${marketContext}`
-    ),
-    callGeminiJson(
-      ai,
-      model,
-      'Smart Money Agent（聪明钱与大户资金流向分析师）',
-      `分析币安大户持仓多空比与主动买卖比，判断聪明钱是否在吸筹或派发，输出JSON: { "bias": "BULL"|"BEAR"|"NEUTRAL", "summary": "35字内聪明钱结论" }\n${marketContext}`
-    )
-  ]);
+  // 第 1 次调用：3 位专家联合结构化分析 (技术量化 + 合约微观 + 聪明钱)
+  const experts = await callGeminiJson(
+    ai,
+    model,
+    '3位联合专家分析师（技术与均值回归 + 合约费率OI + 聪明钱资金流）',
+    `请同时从以下3个专业视角分析数据并严格输出JSON：
+{
+  "tech": { "bias": "BULL"|"BEAR"|"NEUTRAL", "summary": "35字内技术面结论" },
+  "futures": { "bias": "BULL"|"BEAR"|"NEUTRAL", "summary": "35字内合约结构结论" },
+  "smartMoney": { "bias": "BULL"|"BEAR"|"NEUTRAL", "summary": "35字内聪明钱结论" }
+}
+${marketContext}`
+  );
+  const techView = experts.tech || { bias: 'NEUTRAL', summary: '技术面中性' };
+  const futuresView = experts.futures || { bias: 'NEUTRAL', summary: '合约面中性' };
+  const smartMoneyView = experts.smartMoney || { bias: 'NEUTRAL', summary: '聪明钱中性' };
 
-  // Step 2: Bull vs Bear 对抗辩论层 (借鉴 TauricResearch/TradingAgents)
+  // 第 2 次调用：Bull vs Bear 多空对抗辩论层 (借鉴 TauricResearch/TradingAgents)
   const expertSummary = `技术面:${techView.summary}\n合约面:${futuresView.summary}\n聪明钱:${smartMoneyView.summary}`;
-  const [bullCase, bearCase] = await Promise.all([
-    callGeminiJson(
-      ai,
-      model,
-      'Bull Researcher（多头辩手）',
-      `基于行情与3位专家报告，找出最强看多做多理由，输出JSON: { "argument": "45字内核心看多论据" }\n${marketContext}\n${expertSummary}`
-    ),
-    callGeminiJson(
-      ai,
-      model,
-      'Bear Researcher（空头辩手）',
-      `基于行情与3位专家报告，找出最大风险与看空理由，输出JSON: { "argument": "45字内核心看空/风险论据" }\n${marketContext}\n${expertSummary}`
-    )
-  ]);
+  const debate = await callGeminiJson(
+    ai,
+    model,
+    '多空对抗辩论组（Bull 多头辩手 vs Bear 空头辩手）',
+    `基于行情与3位专家报告，分别站在多头和空头立场提炼最强反驳论据，严格输出JSON：
+{
+  "bullArgument": "45字内最强看多做多论据",
+  "bearArgument": "45字内最大风险与看空论据"
+}
+${marketContext}
+${expertSummary}`
+  );
+  const bullCase = { argument: debate.bullArgument || '短线存在反弹动能' };
+  const bearCase = { argument: debate.bearArgument || '存在回调与止损风险' };
 
-  // Step 3: 主 AI 决策中心 (Portfolio Manager)
+  // 第 3 次调用：主 AI 决策中心 (Portfolio Manager)
   const decision = await callGeminiJson(
     ai,
     model,

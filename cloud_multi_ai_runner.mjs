@@ -222,9 +222,9 @@ async function main() {
         updated.lastAiAnalyzedAt[sym] = Date.now();
         saveMultiLedger(updated);
         console.log(`   👉 决策: ${res.decision.marketType} ${res.decision.action} ${res.decision.leverage}x (${res.decision.confidence}%) | ${res.execResult}`);
-        // 免费版 Gemini API 限制 15 RPM，间隔 26 秒防止触碰每分钟限流
+        // 精简为 3 次调用后，2 个币共 6 次请求；间隔 15 秒足够避开 15 RPM
         if (i < topCandidates.length - 1) {
-          await new Promise(r => setTimeout(r, 26000));
+          await new Promise(r => setTimeout(r, 15000));
         }
       } catch (e) {
         console.error(`研判 ${sym} 异常:`, e.message);
