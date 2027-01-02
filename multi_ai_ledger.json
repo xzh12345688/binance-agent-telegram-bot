@@ -144,7 +144,7 @@
     "LTCUSDT": 1798744238217,
     "HYPEUSDT": 1798890054621,
     "VVVUSDT": 1798890037030,
-    "NEARUSDT": 1798882839034,
+    "NEARUSDT": 1798891273415,
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798890672979,
@@ -166,7 +166,7 @@
     "FFUSDT": 1798809054101,
     "ARBUSDT": 1798811438640,
     "XPLUSDT": 1798807267953,
-    "BICOUSDT": 1798885873560,
+    "BICOUSDT": 1798891254709,
     "ALGOUSDT": 1798887651876,
     "AVAXUSDT": 1798813276438,
     "FETUSDT": 1798888852563,
@@ -314,15 +314,15 @@
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
-      "marketType": "SPOT",
+      "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "NEAR大跌失守MA20且多空力量均衡，大户持仓观望，缺乏明确反转信号，建议暂持币观望。",
+      "confidence": 40,
+      "reason": "NEAR短线跌幅超7%，虽然企稳MA20但大户多空比均衡且成交量萎缩，缺乏反弹动能，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:40:39.034Z"
+      "at": "2027-01-02T12:01:13.415Z"
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
@@ -590,15 +590,17 @@
     },
     "BICOUSDT": {
       "symbol": "BICOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "暴跌近20%且受均线压制，空头势能强劲；虽资金费率极度负值暗示反弹风险，但缺乏企稳信号，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "资金费率深度负值显示空头过度拥挤，当前价格处于超卖区间，博弈短期逼空反弹带来的修复行情。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:31:13.559Z"
+      "at": "2027-01-02T12:00:54.708Z"
     },
     "ALGOUSDT": {
       "symbol": "ALGOUSDT",
@@ -734,6 +736,32 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "NEARUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "NEAR短线跌幅超7%，虽然企稳MA20但大户多空比均衡且成交量萎缩，缺乏反弹动能，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:01:13.415Z"
+    },
+    {
+      "symbol": "BICOUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "资金费率深度负值显示空头过度拥挤，当前价格处于超卖区间，博弈短期逼空反弹带来的修复行情。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:00:54.708Z"
+    },
     {
       "symbol": "ADAUSDT",
       "marketType": "NONE",
@@ -1193,30 +1221,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T08:40:35.494Z"
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧明显，大户多空比持平且缺乏成交量配合，暂无趋势驱动，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:21:06.819Z"
-    },
-    {
-      "symbol": "SUIUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧大户观望，基差归零且Taker比均衡，缺乏明确趋势，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:20:35.579Z"
     }
   ]
 }
