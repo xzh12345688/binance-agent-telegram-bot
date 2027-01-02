@@ -14,8 +14,8 @@
       "slPct": -1.5,
       "reason": "极高负资金费率暗示空头过于拥挤，持仓量庞大且多空比均衡，随时可能触发剧烈逼空行情。",
       "openedAt": "2027-01-02T09:00:53.194Z",
-      "lastPrice": 0.00889,
-      "unrealizedPnlUsdt": -3.6666666666666328
+      "lastPrice": 0.00894,
+      "unrealizedPnlUsdt": -1.9999999999999767
     }
   ],
   "history": [
@@ -118,7 +118,7 @@
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798879866250,
     "LTCUSDT": 1798744238217,
-    "HYPEUSDT": 1798879264368,
+    "HYPEUSDT": 1798883460112,
     "VVVUSDT": 1798742437769,
     "NEARUSDT": 1798882839034,
     "LINKUSDT": 1798798877521,
@@ -145,7 +145,7 @@
     "BICOUSDT": 1798880453196,
     "ALGOUSDT": 1798878066819,
     "AVAXUSDT": 1798813276438,
-    "FETUSDT": 1798879235546,
+    "FETUSDT": 1798883441280,
     "QNTUSDT": 1798880481468,
     "HOMEUSDT": 1798881648581,
     "ZROUSDT": 1798882867339
@@ -266,12 +266,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 0,
-      "reason": "多空分歧均衡，成交低迷且无大户资金异动，缺乏明确方向指引，暂行观望。",
+      "confidence": 50,
+      "reason": "多空分歧明显，价格跌破MA20但资金费率与大户持仓平衡，缺乏明确方向性指引，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:41:04.367Z"
+      "at": "2027-01-02T09:51:00.111Z"
     },
     "VVVUSDT": {
       "symbol": "VVVUSDT",
@@ -604,12 +604,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，成交额低迷且Taker比均衡，缺乏趋势性指引，建议观望等待。",
+      "confidence": 40,
+      "reason": "价格延续跌势且位于MA20下方，缺乏企稳信号，多空分歧大，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:40:35.494Z"
+      "at": "2027-01-02T09:50:41.279Z"
     },
     "QNTUSDT": {
       "symbol": "QNTUSDT",
@@ -649,6 +649,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "HYPEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显，价格跌破MA20但资金费率与大户持仓平衡，缺乏明确方向性指引，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T09:51:00.111Z"
+    },
+    {
+      "symbol": "FETUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "价格延续跌势且位于MA20下方，缺乏企稳信号，多空分歧大，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T09:50:41.279Z"
+    },
     {
       "symbol": "ZROUSDT",
       "marketType": "NONE",
@@ -1110,32 +1134,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T12:01:14.963Z"
-    },
-    {
-      "symbol": "FFUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "合约持仓量归零且大户观望，流动性与资金面不足，暂不参与操作。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:51:05.498Z"
-    },
-    {
-      "symbol": "MINAUSDT",
-      "marketType": "SPOT",
-      "action": "LONG",
-      "leverage": 1,
-      "confidence": 65,
-      "reason": "MINA深跌近9%，资金费率极度负值且大户持仓均衡，空头过度拥挤存反弹预期，现货轻仓试多。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 65% < 门槛 70%"
-      ],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:50:37.055Z"
     }
   ]
 }
