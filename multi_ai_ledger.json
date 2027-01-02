@@ -150,7 +150,7 @@
     "ADAUSDT": 1798886462352,
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798885237182,
-    "TURBOUSDT": 1798885255240,
+    "TURBOUSDT": 1798889443422,
     "PUMPUSDT": 1798885897684,
     "C98USDT": 1798806063573,
     "SUIUSDT": 1798878035580,
@@ -162,7 +162,7 @@
     "ENJUSDT": 1798818036197,
     "SOLUSDT": 1798801864765,
     "PROVEUSDT": 1798803044168,
-    "PEPEUSDT": 1798803671033,
+    "PEPEUSDT": 1798889461443,
     "FFUSDT": 1798809054101,
     "ARBUSDT": 1798811438640,
     "XPLUSDT": 1798807267953,
@@ -398,15 +398,15 @@
     },
     "TURBOUSDT": {
       "symbol": "TURBOUSDT",
-      "marketType": "SPOT",
+      "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧大，资金费率虽负但缺乏成交量支撑，维持观望。",
+      "confidence": 40,
+      "reason": "多空分歧大，资金费率虽负但成交量与持仓无明显异动，缺乏明确趋势，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:20:55.239Z"
+      "at": "2027-01-02T11:30:43.421Z"
     },
     "PUMPUSDT": {
       "symbol": "PUMPUSDT",
@@ -546,11 +546,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空多维度数据均衡且成交清淡，缺乏明确方向，建议暂时观望。",
+      "reason": "多空分歧巨大，大跌趋势未改且缺乏成交量承接，暂无明确入场机会。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:41:11.033Z"
+      "at": "2027-01-02T11:31:01.442Z"
     },
     "FFUSDT": {
       "symbol": "FFUSDT",
@@ -734,6 +734,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "PEPEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧巨大，大跌趋势未改且缺乏成交量承接，暂无明确入场机会。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T11:31:01.442Z"
+    },
+    {
+      "symbol": "TURBOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧大，资金费率虽负但成交量与持仓无明显异动，缺乏明确趋势，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T11:30:43.421Z"
+    },
     {
       "symbol": "TLMUSDT",
       "marketType": "NONE",
@@ -1193,30 +1217,6 @@
       "riskNotes": [],
       "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
       "at": "2027-01-01T15:40:36.196Z"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空博弈陷入僵局，基差归零且大户持仓平衡，短期缺乏明确趋势催化剂，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T14:50:36.397Z"
-    },
-    {
-      "symbol": "WLDUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧大且盘面缩量僵局，缺乏趋势动能，建议暂时观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T14:40:46.516Z"
     }
   ]
 }
