@@ -147,7 +147,7 @@
     "NEARUSDT": 1798891273415,
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
-    "ADAUSDT": 1798895442124,
+    "ADAUSDT": 1798899641129,
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798899059815,
     "TURBOUSDT": 1798899040870,
@@ -178,7 +178,7 @@
     "DASHUSDT": 1798896041021,
     "STRKUSDT": 1798898479086,
     "TLMUSDT": 1798888870255,
-    "TRUMPUSDT": 1798891858377,
+    "TRUMPUSDT": 1798899662778,
     "GRAMUSDT": 1798893659766
   },
   "lastDecisions": {
@@ -367,12 +367,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "多空多维度博弈均衡，大跌后虽有负费率但趋势偏弱，缺乏确定性左侧右侧入场契机，选择观望。",
+      "confidence": 50,
+      "reason": "多空博弈激烈，价格超跌但空头情绪延续，大户持仓平衡，缺乏明确方向指引，暂保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:10:42.123Z"
+      "at": "2027-01-02T14:20:41.129Z"
     },
     "MINAUSDT": {
       "symbol": "MINAUSDT",
@@ -748,12 +748,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空博弈均衡且成交量低迷，大户持仓比中性，缺乏明确方向性破位动能，建议观望。",
+      "confidence": 50,
+      "reason": "多空多维度数据均平衡，缺乏明确方向指引，暂保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:10:58.377Z"
+      "at": "2027-01-02T14:21:02.777Z"
     },
     "GRAMUSDT": {
       "symbol": "GRAMUSDT",
@@ -769,6 +769,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "TRUMPUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空多维度数据均平衡，缺乏明确方向指引，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T14:21:02.777Z"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈激烈，价格超跌但空头情绪延续，大户持仓平衡，缺乏明确方向指引，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T14:20:41.129Z"
+    },
     {
       "symbol": "WLDUSDT",
       "marketType": "NONE",
@@ -1235,30 +1259,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T11:10:35.739Z"
-    },
-    {
-      "symbol": "ARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 30,
-      "reason": "成交额低迷且多空分歧大，缺乏趋势性机会，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:01:10.787Z"
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，虽然超跌但缺乏明确反弹动能，资金费率偏负且盘面偏弱，建议暂时观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:00:51.875Z"
     }
   ]
 }
