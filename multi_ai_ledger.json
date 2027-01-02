@@ -141,7 +141,7 @@
     "TAOUSDT": 1798892472554,
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798884640647,
-    "LTCUSDT": 1798744238217,
+    "LTCUSDT": 1798894257480,
     "HYPEUSDT": 1798890054621,
     "VVVUSDT": 1798890037030,
     "NEARUSDT": 1798891273415,
@@ -167,7 +167,7 @@
     "ARBUSDT": 1798811438640,
     "XPLUSDT": 1798807267953,
     "BICOUSDT": 1798891254709,
-    "ALGOUSDT": 1798887651876,
+    "ALGOUSDT": 1798894238015,
     "AVAXUSDT": 1798813276438,
     "FETUSDT": 1798893061914,
     "QNTUSDT": 1798880481468,
@@ -280,15 +280,15 @@
     },
     "LTCUSDT": {
       "symbol": "LTCUSDT",
-      "marketType": "NONE",
+      "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空分歧明显，价格跌破MA20但资金费率与大户持仓均表现中性，缺乏明确方向指引，建议观望。",
+      "reason": "多空博弈均衡且成交低迷，缺乏明确方向，建议观望等待破位。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-31T19:10:38.216Z"
+      "at": "2027-01-02T12:50:57.479Z"
     },
     "HYPEUSDT": {
       "symbol": "HYPEUSDT",
@@ -609,12 +609,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，虽然超跌但缺乏明确反弹动能，资金费率偏负且盘面偏弱，建议暂时观望。",
+      "confidence": 0,
+      "reason": "市场成交低迷，多空博弈均衡且缺乏增量资金，维持观望等待明确突破方向。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:00:51.875Z"
+      "at": "2027-01-02T12:50:38.014Z"
     },
     "AVAXUSDT": {
       "symbol": "AVAXUSDT",
@@ -762,6 +762,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "LTCUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈均衡且成交低迷，缺乏明确方向，建议观望等待破位。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:50:57.479Z"
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 0,
+      "reason": "市场成交低迷，多空博弈均衡且缺乏增量资金，维持观望等待明确突破方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:50:38.014Z"
+    },
     {
       "symbol": "GRAMUSDT",
       "marketType": "SPOT",
@@ -1219,32 +1243,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T09:40:39.034Z"
-    },
-    {
-      "symbol": "ADAUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 60,
-      "reason": "资金费率深度负值且持仓量较高，虽然空头主导但暗示拥挤，搏短线超跌反弹。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 60% < 门槛 70%"
-      ],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:31:05.783Z"
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "大跌后多空僵局，成交低迷缺乏增量资金，维持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:20:48.580Z"
     }
   ]
 }
