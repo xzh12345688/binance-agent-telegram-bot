@@ -13,10 +13,10 @@ import { GoogleGenAI } from '@google/genai';
 const MULTI_LEDGER_PATH = path.resolve(process.cwd(), 'multi_ai_ledger.json');
 
 export const RISK_LIMITS = {
-  maxSpotPositionPct: 0.25,     // 现货单笔最大仓位 25%
-  maxFuturesPositionPct: 0.15,  // 合约单笔保证金最大 15%
+  maxSpotPositionPct: 0.15,     // 现货单笔最大仓位 15% (适配6持仓资金分配)
+  maxFuturesPositionPct: 0.12,  // 合约单笔保证金最大 12%
   maxLeverage: 3,               // 合约硬风控最大杠杆 3x
-  maxOpenPositions: 3,          // 最多同时持有 3 个仓位
+  maxOpenPositions: 6,          // 最多同时持有 6 个仓位
   maxFundingRateAbs: 0.001,     // 资金费率绝对值超过 0.1% 禁止同向追单
   defaultTpPct: 3.0,            // 目标止盈 +3.0% (盈亏比 2:1，适应山寨币波动)
   defaultSlPct: -1.5,           // 目标止损 -1.5%
