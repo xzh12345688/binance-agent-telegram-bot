@@ -89,7 +89,7 @@
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798798266008,
     "MINAUSDT": 1798808460482,
-    "WLDUSDT": 1798814446517,
+    "WLDUSDT": 1798876856067,
     "TURBOUSDT": 1798804874964,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798806063573,
@@ -323,11 +323,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空分歧大且盘面缩量僵局，缺乏趋势动能，建议暂时观望。",
+      "reason": "多空博弈激烈，大户多空比平衡且Taker比居中，基差收敛，缺乏明确方向指引，暂行观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T14:40:46.516Z"
+      "at": "2027-01-02T08:00:56.066Z"
     },
     "TURBOUSDT": {
       "symbol": "TURBOUSDT",
@@ -559,6 +559,18 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "WLDUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈激烈，大户多空比平衡且Taker比居中，基差收敛，缺乏明确方向指引，暂行观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T08:00:56.066Z"
+    },
     {
       "symbol": "ENJUSDT",
       "marketType": "FUTURES",
@@ -1030,18 +1042,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T10:30:48.690Z"
-    },
-    {
-      "symbol": "LINKUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 0,
-      "reason": "市场多空完全均衡，成交低迷且缺乏催化剂，维持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:21:17.520Z"
     }
   ]
 }
