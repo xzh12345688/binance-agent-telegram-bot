@@ -149,8 +149,8 @@
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798890672979,
     "MINAUSDT": 1798808460482,
-    "WLDUSDT": 1798890655636,
-    "TURBOUSDT": 1798889443422,
+    "WLDUSDT": 1798894876693,
+    "TURBOUSDT": 1798894856281,
     "PUMPUSDT": 1798893101070,
     "C98USDT": 1798806063573,
     "SUIUSDT": 1798878035580,
@@ -392,23 +392,25 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空博弈均衡，资金费率虽负但Taker与大户比均无明显偏向，暂无明确方向指引，选择观望。",
+      "reason": "价格破位且弱势下行，虽然负资金费率暗含逼空风险，但缺乏买盘支撑，暂无明确右侧信号，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:50:55.636Z"
+      "at": "2027-01-02T13:01:16.692Z"
     },
     "TURBOUSDT": {
       "symbol": "TURBOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧大，资金费率虽负但成交量与持仓无明显异动，缺乏明确趋势，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "资金费率极度负值显示空头过度拥挤，存在逼仓反弹需求，且当前大户多空平衡，博弈反转概率较高。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:30:43.421Z"
+      "at": "2027-01-02T13:00:56.280Z"
     },
     "PUMPUSDT": {
       "symbol": "PUMPUSDT",
@@ -762,6 +764,32 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "WLDUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "价格破位且弱势下行，虽然负资金费率暗含逼空风险，但缺乏买盘支撑，暂无明确右侧信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T13:01:16.692Z"
+    },
+    {
+      "symbol": "TURBOUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "资金费率极度负值显示空头过度拥挤，存在逼仓反弹需求，且当前大户多空平衡，博弈反转概率较高。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T13:00:56.280Z"
+    },
     {
       "symbol": "LTCUSDT",
       "marketType": "SPOT",
@@ -1219,30 +1247,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T09:50:41.279Z"
-    },
-    {
-      "symbol": "ZROUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "市场大跌后多空极度均衡，成交量清淡缺乏方向，暂且观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:41:07.336Z"
-    },
-    {
-      "symbol": "NEARUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "NEAR大跌失守MA20且多空力量均衡，大户持仓观望，缺乏明确反转信号，建议暂持币观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:40:39.034Z"
     }
   ]
 }
