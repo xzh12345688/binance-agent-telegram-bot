@@ -137,7 +137,7 @@
     "BTCUSDT": 1798544446368,
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798903876050,
-    "AAVEUSDT": 1798902054135,
+    "AAVEUSDT": 1798907480224,
     "TAOUSDT": 1798905061481,
     "UNIUSDT": 1798906237015,
     "INJUSDT": 1798905700740,
@@ -149,7 +149,7 @@
     "TIAUSDT": 1798792846199,
     "ADAUSDT": 1798903849048,
     "MINAUSDT": 1798808460482,
-    "WLDUSDT": 1798903239132,
+    "WLDUSDT": 1798907459623,
     "TURBOUSDT": 1798899040870,
     "PUMPUSDT": 1798906859472,
     "C98USDT": 1798806063573,
@@ -238,12 +238,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "价格跌破MA20且动能偏弱，多空比均衡显示市场处于观望期，缺乏明确反转信号，建议暂避锋芒。",
+      "confidence": 60,
+      "reason": "大跌后虽有超跌情绪，但跌破均线且空头格局未改，观望为宜。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T15:00:54.134Z"
+      "at": "2027-01-02T16:31:20.223Z"
     },
     "TAOUSDT": {
       "symbol": "TAOUSDT",
@@ -394,12 +394,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧剧烈，虽资金费率深负但大户多空比平衡且持续弱势下跌，缺乏明确入场时机，建议观望。",
+      "confidence": 40,
+      "reason": "多空分歧严重，资金费率虽暗示轧空可能，但缺乏买盘动能，价格受压于MA20，建议观望等待突破方向。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T15:20:39.131Z"
+      "at": "2027-01-02T16:30:59.567Z"
     },
     "TURBOUSDT": {
       "symbol": "TURBOUSDT",
@@ -807,6 +807,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "AAVEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "大跌后虽有超跌情绪，但跌破均线且空头格局未改，观望为宜。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T16:31:20.223Z"
+    },
+    {
+      "symbol": "WLDUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧严重，资金费率虽暗示轧空可能，但缺乏买盘动能，价格受压于MA20，建议观望等待突破方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T16:30:59.567Z"
+    },
     {
       "symbol": "PUMPUSDT",
       "marketType": "NONE",
@@ -1275,30 +1299,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T13:20:41.020Z"
-    },
-    {
-      "symbol": "INJUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "INJUSDT大跌11%失守MA20，多空力量均衡但弱势明显，缺乏明确右侧信号，暂且观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:11:04.890Z"
-    },
-    {
-      "symbol": "ADAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "多空多维度博弈均衡，大跌后虽有负费率但趋势偏弱，缺乏确定性左侧右侧入场契机，选择观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:10:42.123Z"
     }
   ]
 }
