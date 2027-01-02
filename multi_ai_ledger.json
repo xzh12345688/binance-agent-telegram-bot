@@ -1,7 +1,8 @@
 {
   "initialBalanceUsdt": 1000,
-  "cashUsdt": 842.8209297336073,
-  "positions": [
+  "cashUsdt": 982.2457905870396,
+  "positions": [],
+  "history": [
     {
       "symbol": "AVNTUSDT",
       "marketType": "FUTURES",
@@ -15,10 +16,13 @@
       "reason": "深度负费率暗示极度看空情绪，高持仓量下轧空风险大，价格站稳MA20，适合博弈空头回补带来的反弹。",
       "openedAt": "2027-01-02T10:00:53.546Z",
       "lastPrice": 0.0535,
-      "unrealizedPnlUsdt": -2.2263450834879657
-    }
-  ],
-  "history": [
+      "unrealizedPnlUsdt": -2.2263450834879657,
+      "exitPrice": 0.052,
+      "pnlUsdt": -10.575139146567752,
+      "roePct": -7.0500927643785,
+      "closeType": "STOP_LOSS",
+      "closedAt": "2027-01-02T10:50:31.262Z"
+    },
     {
       "symbol": "BICOUSDT",
       "marketType": "FUTURES",
@@ -121,10 +125,10 @@
     }
   ],
   "stats": {
-    "totalTrades": 5,
+    "totalTrades": 6,
     "wins": 1,
-    "losses": 4,
-    "realizedPnlUsdt": -7.179070266392889
+    "losses": 5,
+    "realizedPnlUsdt": -17.75420941296064
   },
   "lastDailySummaryDate": "2027-01-02",
   "lastAiAnalyzedAt": {
@@ -154,7 +158,7 @@
     "MONUSDT": 1798800075719,
     "COWUSDT": 1798800674845,
     "HBARUSDT": 1798801255079,
-    "ZAMAUSDT": 1798801283480,
+    "ZAMAUSDT": 1798887036342,
     "ENJUSDT": 1798818036197,
     "SOLUSDT": 1798801864765,
     "PROVEUSDT": 1798803044168,
@@ -170,7 +174,8 @@
     "HOMEUSDT": 1798881648581,
     "ZROUSDT": 1798882867339,
     "AVNTUSDT": 1798884053548,
-    "ONDOUSDT": 1798884664659
+    "ONDOUSDT": 1798884664659,
+    "DASHUSDT": 1798887055248
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -490,12 +495,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧大，成交量萎缩且缺乏向上动能，暂无明确反弹信号，建议观望。",
+      "confidence": 40,
+      "reason": "大跌14.57%后多空分歧剧烈，资金费率负数但OI与多空比中性，缺乏明确反转信号，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:01:23.479Z"
+      "at": "2027-01-02T10:50:36.341Z"
     },
     "ENJUSDT": {
       "symbol": "ENJUSDT",
@@ -688,9 +693,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T10:11:04.580Z"
+    },
+    "DASHUSDT": {
+      "symbol": "DASHUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "成交额低迷且多空均衡，缺乏增量资金，暂无明确方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:50:55.247Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "DASHUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "成交额低迷且多空均衡，缺乏增量资金，暂无明确方向。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:50:55.247Z"
+    },
+    {
+      "symbol": "ZAMAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "大跌14.57%后多空分歧剧烈，资金费率负数但OI与多空比中性，缺乏明确反转信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:50:36.341Z"
+    },
     {
       "symbol": "ZECUSDT",
       "marketType": "NONE",
@@ -1152,30 +1193,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T13:50:38.639Z"
-    },
-    {
-      "symbol": "SUIUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量极度均衡，关键指标无明显倾向，缺乏增量资金，建议观望等待方向明确。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T13:40:37.158Z"
-    },
-    {
-      "symbol": "FFUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 0,
-      "reason": "持仓量归零且流动性匮乏，缺乏趋势驱动力，暂无操作价值。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T13:10:54.101Z"
     }
   ]
 }
