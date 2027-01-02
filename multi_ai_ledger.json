@@ -147,11 +147,11 @@
     "NEARUSDT": 1798891273415,
     "LINKUSDT": 1798902080182,
     "TIAUSDT": 1798792846199,
-    "ADAUSDT": 1798908065415,
+    "ADAUSDT": 1798912377847,
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798911666335,
     "TURBOUSDT": 1798910446007,
-    "PUMPUSDT": 1798906859472,
+    "PUMPUSDT": 1798912408474,
     "C98USDT": 1798806063573,
     "SUIUSDT": 1798878035580,
     "AMPUSDT": 1798805447945,
@@ -373,11 +373,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空博弈激烈，价格深跌但趋势未明，资金费率负值未引发明显反弹，暂持币观望。",
+      "reason": "多空分歧巨大，虽有负费率轧空预期但日内重挫且无大户接盘，暂观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T16:41:05.415Z"
+      "at": "2027-01-02T17:52:57.847Z"
     },
     "MINAUSDT": {
       "symbol": "MINAUSDT",
@@ -419,15 +419,15 @@
     },
     "PUMPUSDT": {
       "symbol": "PUMPUSDT",
-      "marketType": "NONE",
+      "marketType": "SPOT",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空多维度数据均呈中性平衡，跌幅超10%但缺乏明确止跌信号，持仓高位观望为主，暂不操作。",
+      "confidence": 45,
+      "reason": "多空分歧明显且缺乏增量资金，维持观望等待趋势明朗。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T16:20:59.471Z"
+      "at": "2027-01-02T17:53:28.473Z"
     },
     "C98USDT": {
       "symbol": "C98USDT",
@@ -831,6 +831,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "PUMPUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空分歧明显且缺乏增量资金，维持观望等待趋势明朗。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T17:53:28.473Z"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧巨大，虽有负费率轧空预期但日内重挫且无大户接盘，暂观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T17:52:57.847Z"
+    },
     {
       "symbol": "WLDUSDT",
       "marketType": "NONE",
@@ -1296,30 +1320,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T14:40:38.924Z"
-    },
-    {
-      "symbol": "HBARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "价格暴跌超7%且跌破MA20，空头趋势明显，但资金费率微负且大户多空比平衡，暂无明确反转信号，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:31:14.025Z"
-    },
-    {
-      "symbol": "INJUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "大饼弱势压制，虽有超跌但多空力量均衡，暂无明确右侧反转信号，观望为宜。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:30:46.227Z"
     }
   ]
 }
