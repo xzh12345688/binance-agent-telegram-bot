@@ -140,14 +140,14 @@
     "AAVEUSDT": 1798803072524,
     "TAOUSDT": 1798892472554,
     "UNIUSDT": 1798743572615,
-    "INJUSDT": 1798884640647,
+    "INJUSDT": 1798895464890,
     "LTCUSDT": 1798894257480,
     "HYPEUSDT": 1798890054621,
     "VVVUSDT": 1798890037030,
     "NEARUSDT": 1798891273415,
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
-    "ADAUSDT": 1798890672979,
+    "ADAUSDT": 1798895442124,
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798894876693,
     "TURBOUSDT": 1798894856281,
@@ -271,12 +271,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，虽然杀跌动能衰竭但趋势偏弱，缺乏明确交易信号，建议观望。",
+      "confidence": 60,
+      "reason": "INJUSDT大跌11%失守MA20，多空力量均衡但弱势明显，缺乏明确右侧信号，暂且观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:10:40.646Z"
+      "at": "2027-01-02T13:11:04.890Z"
     },
     "LTCUSDT": {
       "symbol": "LTCUSDT",
@@ -367,12 +367,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "技术面偏弱与负资金费率博弈，方向不明，暂保持观望。",
+      "confidence": 45,
+      "reason": "多空多维度博弈均衡，大跌后虽有负费率但趋势偏弱，缺乏确定性左侧右侧入场契机，选择观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:51:12.979Z"
+      "at": "2027-01-02T13:10:42.123Z"
     },
     "MINAUSDT": {
       "symbol": "MINAUSDT",
@@ -764,6 +764,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "INJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "INJUSDT大跌11%失守MA20，多空力量均衡但弱势明显，缺乏明确右侧信号，暂且观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T13:11:04.890Z"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空多维度博弈均衡，大跌后虽有负费率但趋势偏弱，缺乏确定性左侧右侧入场契机，选择观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T13:10:42.123Z"
+    },
     {
       "symbol": "WLDUSDT",
       "marketType": "NONE",
@@ -1223,30 +1247,6 @@
       "riskNotes": [],
       "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
       "at": "2027-01-02T10:00:53.548Z"
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧明显，价格跌破MA20但资金费率与大户持仓平衡，缺乏明确方向性指引，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:51:00.111Z"
-    },
-    {
-      "symbol": "FETUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "价格延续跌势且位于MA20下方，缺乏企稳信号，多空分歧大，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:50:41.279Z"
     }
   ]
 }
