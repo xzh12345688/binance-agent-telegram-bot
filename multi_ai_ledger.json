@@ -151,7 +151,7 @@
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798890655636,
     "TURBOUSDT": 1798889443422,
-    "PUMPUSDT": 1798885897684,
+    "PUMPUSDT": 1798893101070,
     "C98USDT": 1798806063573,
     "SUIUSDT": 1798878035580,
     "AMPUSDT": 1798805447945,
@@ -169,7 +169,7 @@
     "BICOUSDT": 1798891254709,
     "ALGOUSDT": 1798887651876,
     "AVAXUSDT": 1798813276438,
-    "FETUSDT": 1798888852563,
+    "FETUSDT": 1798893061914,
     "QNTUSDT": 1798880481468,
     "HOMEUSDT": 1798881648581,
     "ZROUSDT": 1798882867339,
@@ -414,12 +414,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空博弈陷入僵局，基差与资金费率中性，大户多空比平衡且缺乏增量资金，建议观望等待方向明确。",
+      "confidence": 60,
+      "reason": "多空数据完全平衡，技术面弱势但抛压趋缓，缺乏明确趋势信号，建议观望等待方向选择。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:31:37.683Z"
+      "at": "2027-01-02T12:31:41.069Z"
     },
     "C98USDT": {
       "symbol": "C98USDT",
@@ -633,11 +633,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空分歧剧烈，现货价格受制于MA20且成交低迷，虽有负费率潜在逼空可能但趋势不明，暂持币观望。",
+      "reason": "多空分歧较大，价格失守MA20且持仓增加压制反弹，但负费率提示逼空风险，暂观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:20:52.563Z"
+      "at": "2027-01-02T12:31:01.913Z"
     },
     "QNTUSDT": {
       "symbol": "QNTUSDT",
@@ -749,6 +749,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "PUMPUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "多空数据完全平衡，技术面弱势但抛压趋缓，缺乏明确趋势信号，建议观望等待方向选择。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:31:41.069Z"
+    },
+    {
+      "symbol": "FETUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧较大，价格失守MA20且持仓增加压制反弹，但负费率提示逼空风险，暂观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:31:01.913Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "NONE",
@@ -1208,30 +1232,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T09:10:39.448Z"
-    },
-    {
-      "symbol": "QNTUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空多维度数据中性均衡，价格承压MA20且成交量偏低，缺乏明确驱动，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:01:21.467Z"
-    },
-    {
-      "symbol": "BICOUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 75,
-      "reason": "极高负资金费率暗示空头过于拥挤，持仓量庞大且多空比均衡，随时可能触发剧烈逼空行情。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
-      "at": "2027-01-02T09:00:53.195Z"
     }
   ]
 }
