@@ -141,7 +141,7 @@
     "TAOUSDT": 1798909258198,
     "UNIUSDT": 1798906237015,
     "INJUSDT": 1798910469958,
-    "LTCUSDT": 1798904470577,
+    "LTCUSDT": 1798912863341,
     "HYPEUSDT": 1798906835702,
     "VVVUSDT": 1798898455206,
     "NEARUSDT": 1798891273415,
@@ -182,7 +182,7 @@
     "GRAMUSDT": 1798904442152,
     "XLMUSDT": 1798908096117,
     "DOGEUSDT": 1798902645751,
-    "ICPUSDT": 1798906263728,
+    "ICPUSDT": 1798912882841,
     "XRPUSDT": 1798908797133,
     "BANANAUSDT": 1798911078686
   },
@@ -289,11 +289,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空多空比均衡但价格受压于MA20，成交量低迷缺乏动能，暂无明确方向，维持观望。",
+      "reason": "多空力量均衡，成交清淡无明显趋势，建议观望等待方向明确。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T15:41:10.576Z"
+      "at": "2027-01-02T18:01:03.340Z"
     },
     "HYPEUSDT": {
       "symbol": "HYPEUSDT",
@@ -798,12 +798,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧较大，价格虽大跌但未见明显止跌信号，持仓与多空比均呈观望态势，建议暂不操作。",
+      "confidence": 40,
+      "reason": "大户多空比均衡且成交量低迷，市场缺乏明确方向，当前处于超跌后的震荡筑底期，建议观望等待趋势确认。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T16:11:03.727Z"
+      "at": "2027-01-02T18:01:22.840Z"
     },
     "XRPUSDT": {
       "symbol": "XRPUSDT",
@@ -831,6 +831,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ICPUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "大户多空比均衡且成交量低迷，市场缺乏明确方向，当前处于超跌后的震荡筑底期，建议观望等待趋势确认。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T18:01:22.840Z"
+    },
+    {
+      "symbol": "LTCUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空力量均衡，成交清淡无明显趋势，建议观望等待方向明确。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T18:01:03.340Z"
+    },
     {
       "symbol": "PUMPUSDT",
       "marketType": "SPOT",
@@ -1296,30 +1320,6 @@
       ],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T14:50:40.644Z"
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "多空分歧大，跌超5%且受制MA20下行压制，但大户持仓均衡无恐慌，暂无单边机会，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:44:59.458Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧较大，价格弱势运行于MA20下方且大跌，大户多空比平衡，暂无明确反转信号，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:40:38.924Z"
     }
   ]
 }
