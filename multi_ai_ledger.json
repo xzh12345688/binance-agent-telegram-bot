@@ -1,6 +1,6 @@
 {
   "initialBalanceUsdt": 1000,
-  "cashUsdt": 847.8209297336073,
+  "cashUsdt": 697.8209297336073,
   "positions": [
     {
       "symbol": "BICOUSDT",
@@ -14,8 +14,21 @@
       "slPct": -1.5,
       "reason": "极高负资金费率暗示空头过于拥挤，持仓量庞大且多空比均衡，随时可能触发剧烈逼空行情。",
       "openedAt": "2027-01-02T09:00:53.194Z",
-      "lastPrice": 0.00894,
-      "unrealizedPnlUsdt": -1.9999999999999767
+      "lastPrice": 0.00893,
+      "unrealizedPnlUsdt": -2.3333333333332966
+    },
+    {
+      "symbol": "AVNTUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "marginUsd": 150,
+      "notionalUsd": 300,
+      "entryPrice": 0.0539,
+      "tpPct": 3,
+      "slPct": -1.5,
+      "reason": "深度负费率暗示极度看空情绪，高持仓量下轧空风险大，价格站稳MA20，适合博弈空头回补带来的反弹。",
+      "openedAt": "2027-01-02T10:00:53.546Z"
     }
   ],
   "history": [
@@ -114,7 +127,7 @@
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798881068520,
     "AAVEUSDT": 1798803072524,
-    "TAOUSDT": 1798879837661,
+    "TAOUSDT": 1798884072815,
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798879866250,
     "LTCUSDT": 1798744238217,
@@ -148,7 +161,8 @@
     "FETUSDT": 1798883441280,
     "QNTUSDT": 1798880481468,
     "HOMEUSDT": 1798881648581,
-    "ZROUSDT": 1798882867339
+    "ZROUSDT": 1798882867339,
+    "AVNTUSDT": 1798884053548
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -213,17 +227,15 @@
     },
     "TAOUSDT": {
       "symbol": "TAOUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 65,
-      "reason": "资金费率深度负值且大户多空均衡，超跌反弹动能显现，轻仓尝试做多。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 65% < 门槛 70%"
-      ],
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "TAOUSDT大跌近7%且续弱于MA20下方，虽资金费率负，但多空平衡且无明显放量回补迹象，观望为宜。",
+      "riskPassed": true,
+      "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:50:37.661Z"
+      "at": "2027-01-02T10:01:12.814Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -646,9 +658,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T09:41:07.336Z"
+    },
+    "AVNTUSDT": {
+      "symbol": "AVNTUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 75,
+      "reason": "深度负费率暗示极度看空情绪，高持仓量下轧空风险大，价格站稳MA20，适合博弈空头回补带来的反弹。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
+      "at": "2027-01-02T10:00:53.548Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "TAOUSDT大跌近7%且续弱于MA20下方，虽资金费率负，但多空平衡且无明显放量回补迹象，观望为宜。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T10:01:12.814Z"
+    },
+    {
+      "symbol": "AVNTUSDT",
+      "marketType": "FUTURES",
+      "action": "LONG",
+      "leverage": 2,
+      "confidence": 75,
+      "reason": "深度负费率暗示极度看空情绪，高持仓量下轧空风险大，价格站稳MA20，适合博弈空头回补带来的反弹。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
+      "at": "2027-01-02T10:00:53.548Z"
+    },
     {
       "symbol": "HYPEUSDT",
       "marketType": "NONE",
@@ -1110,30 +1158,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T12:10:47.944Z"
-    },
-    {
-      "symbol": "ARBUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧显著且价格承压MA20弱势震荡，成交与大户持仓比均呈中性，暂无明确方向，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T12:01:50.984Z"
-    },
-    {
-      "symbol": "TURBOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧剧烈，聪明钱与Taker比率中性，缺乏明确趋势信号，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T12:01:14.963Z"
     }
   ]
 }
