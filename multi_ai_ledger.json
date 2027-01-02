@@ -134,7 +134,7 @@
   "lastAiAnalyzedAt": {
     "ZECUSDT": 1798903265373,
     "ETHUSDT": 1798909283458,
-    "BTCUSDT": 1798544446368,
+    "BTCUSDT": 1798915254849,
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798908643067,
     "AAVEUSDT": 1798913436671,
@@ -160,7 +160,7 @@
     "HBARUSDT": 1798900274025,
     "ZAMAUSDT": 1798914678062,
     "ENJUSDT": 1798909850396,
-    "SOLUSDT": 1798801864765,
+    "SOLUSDT": 1798915327990,
     "PROVEUSDT": 1798803044168,
     "PEPEUSDT": 1798902666851,
     "FFUSDT": 1798809054101,
@@ -189,15 +189,17 @@
   "lastDecisions": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
+      "marketType": "SPOT",
+      "action": "LONG",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧大，基差与资金费率均极低，市场处于无方向弱势震荡，暂无明确交易机会。",
-      "riskPassed": true,
-      "riskNotes": [],
+      "confidence": 55,
+      "reason": "价格站稳MA20上方呈超跌反弹之势，基差健康，逢低轻仓试多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 55% < 门槛 70%"
+      ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2026-12-29T11:40:46.367Z"
+      "at": "2027-01-02T18:40:54.848Z"
     },
     "ENAUSDT": {
       "symbol": "ENAUSDT",
@@ -531,15 +533,15 @@
     },
     "SOLUSDT": {
       "symbol": "SOLUSDT",
-      "marketType": "SPOT",
+      "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空力量极度均衡，大户与Taker比均无明显倾向，缺乏量能配合，暂持币观望变盘方向。",
+      "reason": "多空博弈胶着，Taker Ratio与大户多空比均平衡，暂无明确趋势信号，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:11:04.764Z"
+      "at": "2027-01-02T18:42:07.989Z"
     },
     "PROVEUSDT": {
       "symbol": "PROVEUSDT",
@@ -833,6 +835,32 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "SOLUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈胶着，Taker Ratio与大户多空比均平衡，暂无明确趋势信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T18:42:07.989Z"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "marketType": "SPOT",
+      "action": "LONG",
+      "leverage": 1,
+      "confidence": 55,
+      "reason": "价格站稳MA20上方呈超跌反弹之势，基差健康，逢低轻仓试多。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 55% < 门槛 70%"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T18:40:54.848Z"
+    },
     {
       "symbol": "ZAMAUSDT",
       "marketType": "NONE",
@@ -1298,30 +1326,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T15:30:49.047Z"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 60,
-      "reason": "ZECUSDT大跌12%失守MA20，多空持仓均衡但缺乏主力买盘，下行趋势未改，暂保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T15:21:05.372Z"
-    },
-    {
-      "symbol": "WLDUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧剧烈，虽资金费率深负但大户多空比平衡且持续弱势下跌，缺乏明确入场时机，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T15:20:39.131Z"
     }
   ]
 }
