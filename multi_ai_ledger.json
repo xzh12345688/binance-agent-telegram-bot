@@ -138,7 +138,7 @@
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798891840589,
     "AAVEUSDT": 1798803072524,
-    "TAOUSDT": 1798888235740,
+    "TAOUSDT": 1798892472554,
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798884640647,
     "LTCUSDT": 1798744238217,
@@ -159,7 +159,7 @@
     "COWUSDT": 1798800674845,
     "HBARUSDT": 1798801255079,
     "ZAMAUSDT": 1798887036342,
-    "ENJUSDT": 1798818036197,
+    "ENJUSDT": 1798892454999,
     "SOLUSDT": 1798801864765,
     "PROVEUSDT": 1798803044168,
     "PEPEUSDT": 1798889461443,
@@ -246,12 +246,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空观点胶着，成交额与持仓量低迷，缺乏明确趋势，建议暂时观望。",
+      "confidence": 40,
+      "reason": "TAOUSDT大跌超6%且成交低迷，多空博弈均衡但下行风险未除，暂无明确入场信号，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:10:35.739Z"
+      "at": "2027-01-02T12:21:12.554Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -507,15 +507,15 @@
     },
     "ENJUSDT": {
       "symbol": "ENJUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 75,
-      "reason": "深跌14.5%后资金费率深度负值且持仓量维持高位，超卖严重，具备极强轧空反弹动能。",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "资金费率极低但成交量偏窄且多空均衡，缺乏清晰趋势，暂保持观望。",
       "riskPassed": true,
       "riskNotes": [],
-      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
-      "at": "2027-01-01T15:40:36.196Z"
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:20:54.998Z"
     },
     "SOLUSDT": {
       "symbol": "SOLUSDT",
@@ -749,6 +749,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "TAOUSDT大跌超6%且成交低迷，多空博弈均衡但下行风险未除，暂无明确入场信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:21:12.554Z"
+    },
+    {
+      "symbol": "ENJUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "资金费率极低但成交量偏窄且多空均衡，缺乏清晰趋势，暂保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:20:54.998Z"
+    },
     {
       "symbol": "TRUMPUSDT",
       "marketType": "NONE",
@@ -1208,32 +1232,6 @@
       "riskNotes": [],
       "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
       "at": "2027-01-02T09:00:53.195Z"
-    },
-    {
-      "symbol": "INJUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "成交额低迷且主动买卖比均衡，缺乏趋势动能，暂且观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:51:06.249Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 65,
-      "reason": "资金费率深度负值且大户多空均衡，超跌反弹动能显现，轻仓尝试做多。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 65% < 门槛 70%"
-      ],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T08:50:37.661Z"
     }
   ]
 }
