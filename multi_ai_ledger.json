@@ -162,7 +162,7 @@
     "ENJUSDT": 1798892454999,
     "SOLUSDT": 1798801864765,
     "PROVEUSDT": 1798803044168,
-    "PEPEUSDT": 1798889461443,
+    "PEPEUSDT": 1798893639991,
     "FFUSDT": 1798809054101,
     "ARBUSDT": 1798811438640,
     "XPLUSDT": 1798807267953,
@@ -178,7 +178,8 @@
     "DASHUSDT": 1798887055248,
     "STRKUSDT": 1798888253223,
     "TLMUSDT": 1798888870255,
-    "TRUMPUSDT": 1798891858377
+    "TRUMPUSDT": 1798891858377,
+    "GRAMUSDT": 1798893659766
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -546,12 +547,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧巨大，大跌趋势未改且缺乏成交量承接，暂无明确入场机会。",
+      "confidence": 40,
+      "reason": "PEPE24小时跌超6%，成交低迷且动能缺失，虽然负费率暗示潜在反弹，但缺乏明确右侧信号，暂且观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:31:01.442Z"
+      "at": "2027-01-02T12:40:39.990Z"
     },
     "FFUSDT": {
       "symbol": "FFUSDT",
@@ -746,9 +747,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T12:10:58.377Z"
+    },
+    "GRAMUSDT": {
+      "symbol": "GRAMUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空博弈均衡，成交量低迷且大户观望，缺乏明确趋势，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:40:59.764Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "GRAMUSDT",
+      "marketType": "SPOT",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 45,
+      "reason": "多空博弈均衡，成交量低迷且大户观望，缺乏明确趋势，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:40:59.764Z"
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "PEPE24小时跌超6%，成交低迷且动能缺失，虽然负费率暗示潜在反弹，但缺乏明确右侧信号，暂且观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T12:40:39.990Z"
+    },
     {
       "symbol": "PUMPUSDT",
       "marketType": "NONE",
@@ -1208,30 +1245,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T09:20:48.580Z"
-    },
-    {
-      "symbol": "ARUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "成交量低迷且大户多空持仓均衡，缺乏增量资金驱动，维持观望态势。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:11:08.519Z"
-    },
-    {
-      "symbol": "WLDUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空多维度数据均衡，资金费率深负但大户多空比平衡，暂无明确反转信号，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T09:10:39.448Z"
     }
   ]
 }
