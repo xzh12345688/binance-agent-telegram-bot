@@ -159,7 +159,7 @@
     "COWUSDT": 1798800674845,
     "HBARUSDT": 1798900274025,
     "ZAMAUSDT": 1798897845464,
-    "ENJUSDT": 1798905041310,
+    "ENJUSDT": 1798909850396,
     "SOLUSDT": 1798801864765,
     "PROVEUSDT": 1798803044168,
     "PEPEUSDT": 1798902666851,
@@ -173,7 +173,7 @@
     "QNTUSDT": 1798880481468,
     "HOMEUSDT": 1798881648581,
     "ZROUSDT": 1798882867339,
-    "AVNTUSDT": 1798905678207,
+    "AVNTUSDT": 1798909879571,
     "ONDOUSDT": 1798884664659,
     "DASHUSDT": 1798896041021,
     "STRKUSDT": 1798898479086,
@@ -515,16 +515,16 @@
     "ENJUSDT": {
       "symbol": "ENJUSDT",
       "marketType": "FUTURES",
-      "action": "LONG",
+      "action": "SHORT",
       "leverage": 2,
-      "confidence": 65,
-      "reason": "资金费率极度负值，空头拥挤严重，博弈潜在的反弹逼仓机会。",
+      "confidence": 75,
+      "reason": "价格受阻于MA20且缺乏主动买盘，大户观望。极高负资金费率暗示空头拥挤，但下行趋势未改，顺势逢高做空。",
       "riskPassed": false,
       "riskNotes": [
-        "置信度 65% < 门槛 70%"
+        "负费率过深(-0.334%)，一票否决追空"
       ],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T15:50:41.309Z"
+      "at": "2027-01-02T17:10:50.395Z"
     },
     "SOLUSDT": {
       "symbol": "SOLUSDT",
@@ -686,17 +686,15 @@
     },
     "AVNTUSDT": {
       "symbol": "AVNTUSDT",
-      "marketType": "FUTURES",
-      "action": "LONG",
-      "leverage": 2,
-      "confidence": 65,
-      "reason": "资金费率极度负值提供做多性价比，逢低博弈空头拥挤引发的逼空行情，严格控制仓位。",
-      "riskPassed": false,
-      "riskNotes": [
-        "置信度 65% < 门槛 70%"
-      ],
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧巨大，极度负费率暗藏多头陷阱，大户持仓平衡且成交比中性，暂避风险。",
+      "riskPassed": true,
+      "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T16:01:18.207Z"
+      "at": "2027-01-02T17:11:19.570Z"
     },
     "ONDOUSDT": {
       "symbol": "ONDOUSDT",
@@ -820,6 +818,32 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "AVNTUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧巨大，极度负费率暗藏多头陷阱，大户持仓平衡且成交比中性，暂避风险。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T17:11:19.570Z"
+    },
+    {
+      "symbol": "ENJUSDT",
+      "marketType": "FUTURES",
+      "action": "SHORT",
+      "leverage": 2,
+      "confidence": 75,
+      "reason": "价格受阻于MA20且缺乏主动买盘，大户观望。极高负资金费率暗示空头拥挤，但下行趋势未改，顺势逢高做空。",
+      "riskPassed": false,
+      "riskNotes": [
+        "负费率过深(-0.334%)，一票否决追空"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T17:10:50.395Z"
+    },
     {
       "symbol": "ETHUSDT",
       "marketType": "SPOT",
@@ -1283,30 +1307,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T14:00:55.205Z"
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧明显，技术面弱势下行但抛压或将衰竭，缺乏明确入场信号，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:51:06.693Z"
-    },
-    {
-      "symbol": "ZAMAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "暴跌后多空分歧大，基差与多空比均中性，暂无明确反转信号，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:50:45.463Z"
     }
   ]
 }
