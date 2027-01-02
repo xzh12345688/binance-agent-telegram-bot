@@ -169,11 +169,11 @@
     "BICOUSDT": 1798891254709,
     "ALGOUSDT": 1798894238015,
     "AVAXUSDT": 1798813276438,
-    "FETUSDT": 1798893061914,
+    "FETUSDT": 1798897276220,
     "QNTUSDT": 1798880481468,
     "HOMEUSDT": 1798881648581,
     "ZROUSDT": 1798882867339,
-    "AVNTUSDT": 1798884053548,
+    "AVNTUSDT": 1798897247309,
     "ONDOUSDT": 1798884664659,
     "DASHUSDT": 1798896041021,
     "STRKUSDT": 1798888253223,
@@ -638,11 +638,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "多空分歧较大，价格失守MA20且持仓增加压制反弹，但负费率提示逼空风险，暂观望。",
+      "reason": "多空分歧显著，价格延续弱势下行且缺乏买盘支撑，当前基差与多空比均衡，建议保持观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:31:01.913Z"
+      "at": "2027-01-02T13:41:16.220Z"
     },
     "QNTUSDT": {
       "symbol": "QNTUSDT",
@@ -683,14 +683,17 @@
     "AVNTUSDT": {
       "symbol": "AVNTUSDT",
       "marketType": "FUTURES",
-      "action": "LONG",
+      "action": "SHORT",
       "leverage": 2,
-      "confidence": 75,
-      "reason": "深度负费率暗示极度看空情绪，高持仓量下轧空风险大，价格站稳MA20，适合博弈空头回补带来的反弹。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "✅ 已自动模拟开仓 (FUTURES LONG 2x, 保证金 $150)",
-      "at": "2027-01-02T10:00:53.548Z"
+      "confidence": 65,
+      "reason": "24小时大涨21%后动能衰竭，基差回归均值，高持仓下警惕多头踩踏但资金费率极度负值需轻仓试空。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%",
+        "负费率过深(-0.311%)，一票否决追空"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T13:40:47.308Z"
     },
     "ONDOUSDT": {
       "symbol": "ONDOUSDT",
@@ -766,6 +769,33 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "FETUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧显著，价格延续弱势下行且缺乏买盘支撑，当前基差与多空比均衡，建议保持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T13:41:16.220Z"
+    },
+    {
+      "symbol": "AVNTUSDT",
+      "marketType": "FUTURES",
+      "action": "SHORT",
+      "leverage": 2,
+      "confidence": 65,
+      "reason": "24小时大涨21%后动能衰竭，基差回归均值，高持仓下警惕多头踩踏但资金费率极度负值需轻仓试空。",
+      "riskPassed": false,
+      "riskNotes": [
+        "置信度 65% < 门槛 70%",
+        "负费率过深(-0.311%)，一票否决追空"
+      ],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T13:40:47.308Z"
+    },
     {
       "symbol": "TAOUSDT",
       "marketType": "NONE",
@@ -1227,30 +1257,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T10:31:13.559Z"
-    },
-    {
-      "symbol": "TURBOUSDT",
-      "marketType": "SPOT",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧大，资金费率虽负但缺乏成交量支撑，维持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:20:55.239Z"
-    },
-    {
-      "symbol": "WLDUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "WLDUSDT短线暴跌近9%且主动买卖均衡，虽然资金费率深负但缺乏反弹动能，观望为宜。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:20:37.181Z"
     }
   ]
 }
