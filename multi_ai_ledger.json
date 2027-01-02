@@ -138,7 +138,7 @@
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798891840589,
     "AAVEUSDT": 1798803072524,
-    "TAOUSDT": 1798896669470,
+    "TAOUSDT": 1798900838925,
     "UNIUSDT": 1798896063543,
     "INJUSDT": 1798900246228,
     "LTCUSDT": 1798894257480,
@@ -167,7 +167,7 @@
     "ARBUSDT": 1798811438640,
     "XPLUSDT": 1798807267953,
     "BICOUSDT": 1798891254709,
-    "ALGOUSDT": 1798894238015,
+    "ALGOUSDT": 1798901099460,
     "AVAXUSDT": 1798813276438,
     "FETUSDT": 1798897276220,
     "QNTUSDT": 1798880481468,
@@ -247,12 +247,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 40,
-      "reason": "多空分歧较大，价格处于均线下方但资金费率偏负，缺乏明确趋势，建议观望。",
+      "confidence": 50,
+      "reason": "多空分歧较大，价格弱势运行于MA20下方且大跌，大户多空比平衡，暂无明确反转信号，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:31:09.469Z"
+      "at": "2027-01-02T14:40:38.924Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -613,12 +613,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 0,
-      "reason": "市场成交低迷，多空博弈均衡且缺乏增量资金，维持观望等待明确突破方向。",
+      "confidence": 60,
+      "reason": "多空分歧大，跌超5%且受制MA20下行压制，但大户持仓均衡无恐慌，暂无单边机会，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T12:50:38.014Z"
+      "at": "2027-01-02T14:44:59.458Z"
     },
     "AVAXUSDT": {
       "symbol": "AVAXUSDT",
@@ -769,6 +769,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ALGOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 60,
+      "reason": "多空分歧大，跌超5%且受制MA20下行压制，但大户持仓均衡无恐慌，暂无单边机会，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T14:44:59.458Z"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧较大，价格弱势运行于MA20下方且大跌，大户多空比平衡，暂无明确反转信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T14:40:38.924Z"
+    },
     {
       "symbol": "HBARUSDT",
       "marketType": "NONE",
@@ -1235,30 +1259,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T11:30:43.421Z"
-    },
-    {
-      "symbol": "TLMUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 0,
-      "reason": "市场缺乏流动性与持仓量归零，多空僵持无明显优势，建议保持观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:21:10.255Z"
-    },
-    {
-      "symbol": "FETUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧剧烈，现货价格受制于MA20且成交低迷，虽有负费率潜在逼空可能但趋势不明，暂持币观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:20:52.563Z"
     }
   ]
 }
