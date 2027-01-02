@@ -14,8 +14,8 @@
       "slPct": -1.5,
       "reason": "极高负资金费率暗示空头过于拥挤，持仓量庞大且多空比均衡，随时可能触发剧烈逼空行情。",
       "openedAt": "2027-01-02T09:00:53.194Z",
-      "lastPrice": 0.009,
-      "unrealizedPnlUsdt": 0
+      "lastPrice": 0.00894,
+      "unrealizedPnlUsdt": -1.9999999999999767
     }
   ],
   "history": [
@@ -146,7 +146,8 @@
     "ALGOUSDT": 1798878066819,
     "AVAXUSDT": 1798813276438,
     "FETUSDT": 1798879235546,
-    "QNTUSDT": 1798880481468
+    "QNTUSDT": 1798880481468,
+    "HOMEUSDT": 1798881648581
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -618,9 +619,33 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T09:01:21.467Z"
+    },
+    "HOMEUSDT": {
+      "symbol": "HOMEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "大跌后多空僵局，成交低迷缺乏增量资金，维持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T09:20:48.580Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "HOMEUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "大跌后多空僵局，成交低迷缺乏增量资金，维持观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T09:20:48.580Z"
+    },
     {
       "symbol": "ARUSDT",
       "marketType": "NONE",
@@ -1094,18 +1119,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T11:31:12.524Z"
-    },
-    {
-      "symbol": "PROVEUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "大跌后负费率暗示空头拥挤，但大户与主动买卖均均衡，缺乏短期抄底动能，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T11:30:44.164Z"
     }
   ]
 }
