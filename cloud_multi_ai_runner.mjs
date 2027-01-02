@@ -99,12 +99,14 @@ function getBeijingTimeParts() {
     month: '2-digit',
     day: '2-digit',
     hour: '2-digit',
+    minute: '2-digit',
     hour12: false
   });
   const parts = Object.fromEntries(fmt.formatToParts(now).map(p => [p.type, p.value]));
   return {
     dateStr: `${parts.year}-${parts.month}-${parts.day}`,
-    hour: parseInt(parts.hour, 10)
+    hour: parseInt(parts.hour, 10),
+    minute: parseInt(parts.minute, 10)
   };
 }
 
@@ -152,8 +154,8 @@ async function checkOpenPositionsTpSl(ledger) {
 
 async function main() {
   const forceSummary = process.argv.includes('--force-summary');
-  const { dateStr, hour } = getBeijingTimeParts();
-  console.log(`🕒 [${dateStr} ${hour}:xx UTC+8] 开始执行云端 30 分钟多 AI 协同巡检...`);
+  const { dateStr, hour, minute } = getBeijingTimeParts();
+  console.log(`🕒 [${dateStr} ${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')} UTC+8] 开始执行云端多 AI 协同巡检...`);
 
   const ledger = loadMultiLedger();
 
@@ -230,9 +232,9 @@ async function main() {
     }
   }
 
-  // 3. 每天总结一次交易情况并发送到 Telegram（每天只要日期变化或到了20点且当天未发，必发1次，防止云端调度延迟漏发）
+  // 3. 每天北京时间 23:50~23:59 窗口（当日最后一轮）发送今日交易总结到 Telegram
   const finalLedger = loadMultiLedger();
-  const shouldSendDaily = forceSummary || (finalLedger.lastDailySummaryDate !== dateStr && hour >= 8);
+  const shouldSendDaily = forceSummary || (finalLedger.lastDailySummaryDate !== dateStr && hour === 23 && minute >= 50);
 
   if (shouldSendDaily) {
     const unrealizedTotal = finalLedger.positions.reduce((s, p) => s + (p.unrealizedPnlUsdt || 0), 0);

@@ -11,7 +11,7 @@
 - **用户偏好与硬性约束**：
   1. **已取消** Lumen 监控与币安 Agent ID 内盘雷达（相关 workflow 已删除）。
   2. **静默交易**：平时发现信号或自动模拟开/平仓时，只记录到 `multi_ai_ledger.json`，**不要**向 Telegram 发送交易提醒。
-  3. **每日总结**：每天北京时间 `08:00` 之后（每天最多 1 次，由 `lastDailySummaryDate` 防重）向 Telegram 发送当日交易总结报告。
+  3. **每日总结**：每天北京时间 `23:50 ~ 23:59`（当日最后一轮，由 `lastDailySummaryDate` 防重）向 Telegram 发送当日交易总结报告。
   4. **安全底线**：绝不向公开仓库提交任何 `.env`、API Key 或私钥。所有敏感密钥仅存放在本地 `.env` 和 GitHub Encrypted Secrets（`TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`、`GEMINI_API_KEY`）。
 
 ---
