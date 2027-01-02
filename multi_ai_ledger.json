@@ -147,7 +147,7 @@
     "NEARUSDT": 1798891273415,
     "LINKUSDT": 1798902080182,
     "TIAUSDT": 1798792846199,
-    "ADAUSDT": 1798903849048,
+    "ADAUSDT": 1798908065415,
     "MINAUSDT": 1798808460482,
     "WLDUSDT": 1798907459623,
     "TURBOUSDT": 1798899040870,
@@ -180,7 +180,7 @@
     "TLMUSDT": 1798888870255,
     "TRUMPUSDT": 1798899662778,
     "GRAMUSDT": 1798904442152,
-    "XLMUSDT": 1798901463558,
+    "XLMUSDT": 1798908096117,
     "DOGEUSDT": 1798902645751,
     "ICPUSDT": 1798906263728
   },
@@ -371,11 +371,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 50,
-      "reason": "价格暴跌失守MA20且缺乏止跌信号，虽有负资金费率潜在逼空风险，但多空力量均衡，暂不宜盲目入场。",
+      "reason": "多空博弈激烈，价格深跌但趋势未明，资金费率负值未引发明显反弹，暂持币观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T15:30:49.047Z"
+      "at": "2027-01-02T16:41:05.415Z"
     },
     "MINAUSDT": {
       "symbol": "MINAUSDT",
@@ -774,12 +774,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 60,
-      "reason": "多空分歧严重，大户持仓平衡且资金费率中性，缺乏明确趋势驱动，建议观望等待突破方向。",
+      "confidence": 50,
+      "reason": "多空分歧明显，价格跌破MA20但下行空间有限，资金费率与持仓量平稳，建议观望等待明确信号。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T14:51:03.557Z"
+      "at": "2027-01-02T16:41:36.116Z"
     },
     "DOGEUSDT": {
       "symbol": "DOGEUSDT",
@@ -807,6 +807,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "XLMUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空分歧明显，价格跌破MA20但下行空间有限，资金费率与持仓量平稳，建议观望等待明确信号。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T16:41:36.116Z"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空博弈激烈，价格深跌但趋势未明，资金费率负值未引发明显反弹，暂持币观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T16:41:05.415Z"
+    },
     {
       "symbol": "AAVEUSDT",
       "marketType": "NONE",
@@ -1275,30 +1299,6 @@
       ],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T13:30:50.230Z"
-    },
-    {
-      "symbol": "UNIUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧较大，价格跌破MA20但大户多空均衡，主动买卖比持平，缺乏明确单边驱动，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:21:03.542Z"
-    },
-    {
-      "symbol": "DASHUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "价格跌破MA20且跌幅明显，多空力量均衡无明确信号，建议观望等待。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T13:20:41.020Z"
     }
   ]
 }
