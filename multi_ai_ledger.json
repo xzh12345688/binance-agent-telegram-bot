@@ -138,7 +138,7 @@
     "ENAUSDT": 1798791063667,
     "ARUSDT": 1798887670788,
     "AAVEUSDT": 1798803072524,
-    "TAOUSDT": 1798884072815,
+    "TAOUSDT": 1798888235740,
     "UNIUSDT": 1798743572615,
     "INJUSDT": 1798884640647,
     "LTCUSDT": 1798744238217,
@@ -175,7 +175,8 @@
     "ZROUSDT": 1798882867339,
     "AVNTUSDT": 1798884053548,
     "ONDOUSDT": 1798884664659,
-    "DASHUSDT": 1798887055248
+    "DASHUSDT": 1798887055248,
+    "STRKUSDT": 1798888253223
   },
   "lastDecisions": {
     "BTCUSDT": {
@@ -243,12 +244,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 45,
-      "reason": "TAOUSDT大跌近7%且续弱于MA20下方，虽资金费率负，但多空平衡且无明显放量回补迹象，观望为宜。",
+      "confidence": 50,
+      "reason": "多空观点胶着，成交额与持仓量低迷，缺乏明确趋势，建议暂时观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:01:12.814Z"
+      "at": "2027-01-02T11:10:35.739Z"
     },
     "UNIUSDT": {
       "symbol": "UNIUSDT",
@@ -705,9 +706,45 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T10:50:55.247Z"
+    },
+    "STRKUSDT": {
+      "symbol": "STRKUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空力量均衡且放量大跌，缺乏明确趋势信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T11:10:53.222Z"
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "STRKUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空力量均衡且放量大跌，缺乏明确趋势信号，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T11:10:53.222Z"
+    },
+    {
+      "symbol": "TAOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 50,
+      "reason": "多空观点胶着，成交额与持仓量低迷，缺乏明确趋势，建议暂时观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T11:10:35.739Z"
+    },
     {
       "symbol": "ARUSDT",
       "marketType": "NONE",
@@ -1169,30 +1206,6 @@
       ],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T14:20:43.620Z"
-    },
-    {
-      "symbol": "TAOUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空博弈均衡，资金费率虽负但持仓与成交比中性，缺乏明确单边动能，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T14:11:08.345Z"
-    },
-    {
-      "symbol": "ENJUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "暴跌16.5%后多空极度均衡，虽有负费率超跌预期但缺乏动能配合，观望为宜。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T14:10:38.816Z"
     }
   ]
 }
