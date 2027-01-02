@@ -13,7 +13,9 @@
       "tpPct": 3,
       "slPct": -1.5,
       "reason": "资金费率深度负值且持仓量回升，空头拥挤度极高，均值回归与空头回补引发反弹概率大。",
-      "openedAt": "2027-01-02T08:10:50.469Z"
+      "openedAt": "2027-01-02T08:10:50.469Z",
+      "lastPrice": 0.000528,
+      "unrealizedPnlUsdt": -2.814258911819895
     }
   ],
   "history": [
@@ -107,7 +109,7 @@
     "TURBOUSDT": 1798877450470,
     "PUMPUSDT": 1798795873541,
     "C98USDT": 1798806063573,
-    "SUIUSDT": 1798810837159,
+    "SUIUSDT": 1798878035580,
     "AMPUSDT": 1798805447945,
     "MONUSDT": 1798800075719,
     "COWUSDT": 1798800674845,
@@ -121,7 +123,7 @@
     "ARBUSDT": 1798811438640,
     "XPLUSDT": 1798807267953,
     "BICOUSDT": 1798807844930,
-    "ALGOUSDT": 1798812058360,
+    "ALGOUSDT": 1798878066819,
     "AVAXUSDT": 1798813276438
   },
   "lastDecisions": {
@@ -384,12 +386,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 50,
-      "reason": "多空力量极度均衡，关键指标无明显倾向，缺乏增量资金，建议观望等待方向明确。",
+      "confidence": 40,
+      "reason": "多空分歧大户观望，基差归零且Taker比均衡，缺乏明确趋势，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T13:40:37.158Z"
+      "at": "2027-01-02T08:20:35.579Z"
     },
     "AMPUSDT": {
       "symbol": "AMPUSDT",
@@ -552,12 +554,12 @@
       "marketType": "NONE",
       "action": "HOLD",
       "leverage": 1,
-      "confidence": 0,
-      "reason": "市场成交清淡，多空力量均衡且均值回归动能不足，缺乏明确交易机会，选择观望。",
+      "confidence": 40,
+      "reason": "多空分歧明显，大户多空比持平且缺乏成交量配合，暂无趋势驱动，建议观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T14:00:58.358Z"
+      "at": "2027-01-02T08:21:06.819Z"
     },
     "AVAXUSDT": {
       "symbol": "AVAXUSDT",
@@ -573,6 +575,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "ALGOUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧明显，大户多空比持平且缺乏成交量配合，暂无趋势驱动，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T08:21:06.819Z"
+    },
+    {
+      "symbol": "SUIUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧大户观望，基差归零且Taker比均衡，缺乏明确趋势，建议观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T08:20:35.579Z"
+    },
     {
       "symbol": "ADAUSDT",
       "marketType": "NONE",
@@ -1032,30 +1058,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-01T10:50:46.410Z"
-    },
-    {
-      "symbol": "MONUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空博弈均衡，价格跌破MA20但持仓量高，市场观望情绪浓厚，缺乏明确方向，建议暂时观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:41:15.718Z"
-    },
-    {
-      "symbol": "MINAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 45,
-      "reason": "深跌12%伴随极度负费率，但大户持仓中性且无明显吸筹迹象，动能偏弱，暂持币观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-01T10:40:41.155Z"
     }
   ]
 }
