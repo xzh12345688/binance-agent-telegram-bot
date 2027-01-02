@@ -143,7 +143,7 @@
     "INJUSDT": 1798895464890,
     "LTCUSDT": 1798894257480,
     "HYPEUSDT": 1798890054621,
-    "VVVUSDT": 1798890037030,
+    "VVVUSDT": 1798898455206,
     "NEARUSDT": 1798891273415,
     "LINKUSDT": 1798798877521,
     "TIAUSDT": 1798792846199,
@@ -176,7 +176,7 @@
     "AVNTUSDT": 1798897247309,
     "ONDOUSDT": 1798884664659,
     "DASHUSDT": 1798896041021,
-    "STRKUSDT": 1798888253223,
+    "STRKUSDT": 1798898479086,
     "TLMUSDT": 1798888870255,
     "TRUMPUSDT": 1798891858377,
     "GRAMUSDT": 1798893659766
@@ -308,11 +308,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "多空力量均衡且成交量偏低，缺乏突破动能，建议观望等待明确信号。",
+      "reason": "技术面跌破MA20且趋势偏弱，大户多空比持平显示缺乏明确方向，建议观望等待企稳信号。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:40:37.029Z"
+      "at": "2027-01-02T14:00:55.205Z"
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
@@ -725,11 +725,11 @@
       "action": "HOLD",
       "leverage": 1,
       "confidence": 40,
-      "reason": "多空力量均衡且放量大跌，缺乏明确趋势信号，建议观望。",
+      "reason": "多空分歧大且主动买盘缺失，虽有超跌可能但缺乏趋势信号，暂行观望。",
       "riskPassed": true,
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T11:10:53.222Z"
+      "at": "2027-01-02T14:01:19.085Z"
     },
     "TLMUSDT": {
       "symbol": "TLMUSDT",
@@ -769,6 +769,30 @@
     }
   },
   "recentDecisions": [
+    {
+      "symbol": "STRKUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "多空分歧大且主动买盘缺失，虽有超跌可能但缺乏趋势信号，暂行观望。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T14:01:19.085Z"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "marketType": "NONE",
+      "action": "HOLD",
+      "leverage": 1,
+      "confidence": 40,
+      "reason": "技术面跌破MA20且趋势偏弱，大户多空比持平显示缺乏明确方向，建议观望等待企稳信号。",
+      "riskPassed": true,
+      "riskNotes": [],
+      "execResult": "观望 / 风控拦截，未开仓",
+      "at": "2027-01-02T14:00:55.205Z"
+    },
     {
       "symbol": "PUMPUSDT",
       "marketType": "NONE",
@@ -1233,30 +1257,6 @@
       "riskNotes": [],
       "execResult": "观望 / 风控拦截，未开仓",
       "at": "2027-01-02T10:50:36.341Z"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 40,
-      "reason": "大跌后处于均线上方但成交低迷，多空力量均衡，缺乏明确交易信号。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:41:19.995Z"
-    },
-    {
-      "symbol": "ADAUSDT",
-      "marketType": "NONE",
-      "action": "HOLD",
-      "leverage": 1,
-      "confidence": 50,
-      "reason": "多空分歧较大，价格失守MA20且持仓量回落，暂无明确方向，建议观望。",
-      "riskPassed": true,
-      "riskNotes": [],
-      "execResult": "观望 / 风控拦截，未开仓",
-      "at": "2027-01-02T10:41:02.351Z"
     }
   ]
 }
